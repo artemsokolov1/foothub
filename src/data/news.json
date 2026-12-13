@@ -1,36 +1,36 @@
 {
-  "date": "2026-11-19",
+  "date": "2026-12-13",
   "source": "Спорт-Экспресс",
   "items": [
     {
-      "title": "ФИФА запустила систему анонимных сообщений судей и футболистов о договорных матчах",
-      "url": "https://www.sport-express.ru/football/foreign/news/fifa-zapustila-sistemu-anonimnyh-soobscheniy-sudey-i-futbolistov-o-dogovornyh-matchah-2476545/",
-      "source": "Спорт-Экспресс",
-      "hours": 0.3
-    },
-    {
-      "title": "Скородумов рассказал, зачем организовал встречу Соболева с арбитром Перезвой",
-      "url": "https://www.sport-express.ru/football/rus_d1/news/skorodumov-rasskazal-zachem-organizoval-vstrechu-soboleva-s-arbitrom-perezvoy-2476541/",
+      "title": "Источник: Артета готов сделать все возможное, чтобы «Арсенал» подписал Ольмо",
+      "url": "https://www.sport-express.ru/football/england/news/istochnik-arteta-gotov-sdelat-vse-vozmozhnoe-chtoby-arsenal-podpisal-olmo-2485779/",
       "source": "Спорт-Экспресс",
       "hours": 0.4
     },
     {
-      "title": "Скородумов признал, что считал молчание арбитров согласием на получение денег",
-      "url": "https://www.sport-express.ru/football/rus_d1/news/skorodumov-priznal-chto-schital-molchanie-arbitrov-soglasiem-na-poluchenie-deneg-2476540/",
+      "title": "Агент экс-форварда «Зенита» Азмуна сообщил о начале переговоров с «Локомотивом»",
+      "url": "https://www.sport-express.ru/football/rfpl/news/agent-eks-forvarda-zenita-azmuna-soobschil-o-nachale-peregovorov-s-lokomotivom-2485775/",
       "source": "Спорт-Экспресс",
-      "hours": 0.6
+      "hours": 0.8
     },
     {
-      "title": "Алексей Миранчук: «Не понимаю хайпа вокруг GTA, хотя в детстве все рубились в нее»",
-      "url": "https://www.sport-express.ru/cybersport/esports/news/aleksey-miranchuk-ne-ponimayu-haypa-vokrug-gta-hotya-v-detstve-vse-rubilis-v-nee-2476535/",
-      "source": "Спорт-Экспресс",
-      "hours": 0.9
-    },
-    {
-      "title": "Скородумов рассказал, как предлагал судье Танашеву два миллиона рублей за помощь «Торпедо»",
-      "url": "https://www.sport-express.ru/football/rus_d1/news/skorodumov-rasskazal-kak-predlagal-sude-tanashevu-dva-milliona-rubley-za-pomosch-torpedo-2476534/",
+      "title": "«Лацио» — «Рома»: во сколько начало матча Серии А, где смотреть трансляцию",
+      "url": "https://www.sport-express.ru/football/italy/news/lacio-roma-vo-skolko-nachalo-matcha-serii-a-gde-smotret-translyaciyu-13-dekabrya-2026-2485621/",
       "source": "Спорт-Экспресс",
       "hours": 1.0
+    },
+    {
+      "title": "«Наполи» — «Милан»: во сколько начало матча Серии А, где смотреть трансляцию",
+      "url": "https://www.sport-express.ru/football/italy/news/napoli-milan-vo-skolko-nachalo-matcha-serii-a-gde-smotret-translyaciyu-13-dekabrya-2026-2485623/",
+      "source": "Спорт-Экспресс",
+      "hours": 1.5
+    },
+    {
+      "title": "Смородская: «В первой части чемпионата ни одна команда не впечатлила своей игрой»",
+      "url": "https://www.sport-express.ru/football/rfpl/news/smorodskaya-v-pervoy-chasti-chempionata-ni-odna-komanda-ne-vpechatlila-svoey-igroy-2485762/",
+      "source": "Спорт-Экспресс",
+      "hours": 2.0
     }
   ]
 }
