@@ -431,6 +431,26 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://foothub.ru/football/14-12-2026-atalanta-bc-genoa</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://foothub.ru/football/14-12-2026-espanyol-celta-vigo</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://foothub.ru/football/14-12-2026-hull-city-tottenham-hotspur</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://foothub.ru/football/14-12-2026-juventus-monza</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://foothub.ru/football/19-11-2026-corinthians-botafogo</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
