@@ -2,15 +2,6 @@
   "date": "2026-12-14",
   "items": [
     {
-      "match_id": "liq-1797247800-Prestige Esport-Natus Vincere Junior",
-      "league": "CS2",
-      "home": "Prestige Esport",
-      "away": "Natus Vincere Junior",
-      "start_time": 1797247800,
-      "format": "",
-      "kind": "csgo"
-    },
-    {
       "match_id": "liq-1797256800-Fnatic-VELQOR",
       "league": "CS2",
       "home": "Fnatic",
@@ -69,6 +60,15 @@
       "league": "CS2",
       "home": "HEROIC",
       "away": "PURE",
+      "start_time": 1797422400,
+      "format": "",
+      "kind": "csgo"
+    },
+    {
+      "match_id": "liq-1797422400-IC Esports-ILLYRIANS",
+      "league": "CS2",
+      "home": "IC Esports",
+      "away": "ILLYRIANS",
       "start_time": 1797422400,
       "format": "",
       "kind": "csgo"

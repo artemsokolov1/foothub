@@ -98,14 +98,6 @@
         "slug": "liq-1797328800-MARKnLARRY-TYLOO"
       },
       {
-        "home": "Prestige Esport",
-        "away": "Natus Vincere Junior",
-        "kickoff": "14:30",
-        "league": "",
-        "game": "CS2",
-        "slug": "liq-1797247800-Prestige Esport-Natus Vincere Junior"
-      },
-      {
         "home": "HOTU",
         "away": "9INE",
         "kickoff": "15:00",
@@ -120,6 +112,14 @@
         "league": "",
         "game": "CS2",
         "slug": "liq-1797422400-HEROIC-PURE"
+      },
+      {
+        "home": "IC Esports",
+        "away": "ILLYRIANS",
+        "kickoff": "15:00",
+        "league": "",
+        "game": "CS2",
+        "slug": "liq-1797422400-IC Esports-ILLYRIANS"
       },
       {
         "home": "Fnatic",
