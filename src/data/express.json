@@ -12,7 +12,7 @@
         "home": "Аталанта",
         "away": "Дженоа",
         "kickoff": "20:30",
-        "league": "Сери́я А",
+        "league": "Серия А",
         "game": "Футбол",
         "slug": "14-12-2026-atalanta-bc-genoa",
         "page": "/football/14-12-2026-atalanta-bc-genoa",
@@ -23,7 +23,7 @@
         "home": "Ювентус",
         "away": "Монца",
         "kickoff": "22:45",
-        "league": "Сери́я А",
+        "league": "Серия А",
         "game": "Футбол",
         "slug": "14-12-2026-juventus-monza",
         "page": "/football/14-12-2026-juventus-monza",
@@ -61,7 +61,16 @@
     "source": "api-football",
     "source_url": "",
     "parlays": [],
-    "matches": []
+    "matches": [
+      {
+        "home": "Оттава",
+        "away": "Баффало",
+        "kickoff": "22:00",
+        "league": "NHL",
+        "game": "Хоккей",
+        "slug": "14-12-2026-ottava-baffalo"
+      }
+    ]
   },
   "esports": {
     "date": "2026-12-14",
