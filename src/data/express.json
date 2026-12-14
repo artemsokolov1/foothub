@@ -70,6 +70,71 @@
     "source": "api-football",
     "source_url": "",
     "parlays": [],
-    "matches": []
+    "matches": [
+      {
+        "home": "Alliance",
+        "away": "Coinstep United",
+        "kickoff": "12:00",
+        "league": "",
+        "game": "CS2",
+        "slug": "liq-1797411600-Alliance-Coinstep United"
+      },
+      {
+        "home": "MARKnLARRY",
+        "away": "TYLOO",
+        "kickoff": "13:00",
+        "league": "",
+        "game": "CS2",
+        "slug": "liq-1797328800-MARKnLARRY-TYLOO"
+      },
+      {
+        "home": "Prestige Esport",
+        "away": "Natus Vincere Junior",
+        "kickoff": "14:30",
+        "league": "",
+        "game": "CS2",
+        "slug": "liq-1797247800-Prestige Esport-Natus Vincere Junior"
+      },
+      {
+        "home": "HOTU",
+        "away": "9INE",
+        "kickoff": "15:00",
+        "league": "",
+        "game": "CS2",
+        "slug": "liq-1797422400-HOTU-9INE"
+      },
+      {
+        "home": "HEROIC",
+        "away": "PURE",
+        "kickoff": "15:00",
+        "league": "",
+        "game": "CS2",
+        "slug": "liq-1797422400-HEROIC-PURE"
+      },
+      {
+        "home": "Fnatic",
+        "away": "VELQOR",
+        "kickoff": "17:00",
+        "league": "",
+        "game": "CS2",
+        "slug": "liq-1797256800-Fnatic-VELQOR"
+      },
+      {
+        "home": "Team Nemesis",
+        "away": "Sökerorg",
+        "kickoff": "17:00",
+        "league": "",
+        "game": "CS2",
+        "slug": "liq-1797256800-Team Nemesis-Sökerorg"
+      },
+      {
+        "home": "Young TigeRES",
+        "away": "Magic",
+        "kickoff": "17:00",
+        "league": "",
+        "game": "CS2",
+        "slug": "liq-1797256800-Young TigeRES-Magic"
+      }
+    ]
   }
 }
