@@ -716,6 +716,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://foothub.ru/hockey/14-12-2026-ottava-baffalo</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://foothub.ru/hockey/19-11-2026-barskazan-spartakmoscow</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>

@@ -34,7 +34,7 @@
         "home": "Халл Сити",
         "away": "Тоттенхэм",
         "kickoff": "23:00",
-        "league": "Премьер-лига",
+        "league": "Английская Премьер-лига",
         "game": "Футбол",
         "slug": "14-12-2026-hull-city-tottenham-hotspur",
         "page": "/football/14-12-2026-hull-city-tottenham-hotspur",
@@ -68,7 +68,8 @@
         "kickoff": "22:00",
         "league": "NHL",
         "game": "Хоккей",
-        "slug": "14-12-2026-ottava-baffalo"
+        "slug": "14-12-2026-ottava-baffalo",
+        "page": "/hockey/14-12-2026-ottava-baffalo"
       }
     ]
   },

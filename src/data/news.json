@@ -3,34 +3,34 @@
   "source": "Спорт-Экспресс",
   "items": [
     {
+      "title": "Гришин: «Игдисамова нужно убирать, он не управляет командой»",
+      "url": "https://www.sport-express.ru/football/rfpl/news/grishin-igdisamova-nuzhno-ubirat-on-ne-upravlyaet-komandoy-2486121/",
+      "source": "Спорт-Экспресс",
+      "hours": 1.2
+    },
+    {
+      "title": "Матч за Суперкубок России состоится 10 июля 2027 года",
+      "url": "https://www.sport-express.ru/football/rus_cup/news/match-za-superkubok-rossii-po-futbolu-sostoitsya-10-iyulya-2027-goda-2486114/",
+      "source": "Спорт-Экспресс",
+      "hours": 1.8
+    },
+    {
+      "title": "Сезон РПЛ-2027/28 пройдет с 18 июля 2027 года по 21 мая 2028-го",
+      "url": "https://www.sport-express.ru/football/rfpl/news/sezon-rpl-2027-28-proydet-s-18-iyulya-2027-goda-po-21-maya-2028-go-2486113/",
+      "source": "Спорт-Экспресс",
+      "hours": 2.0
+    },
+    {
+      "title": "РФС утвердил календарь сезона-2027/28, чемпионат России стартует 18 июля",
+      "url": "https://www.sport-express.ru/football/rfpl/news/rfs-utverdil-kalendar-sezona-2027-28-chempionat-rossii-startuet-18-iyulya-2027-2486108/",
+      "source": "Спорт-Экспресс",
+      "hours": 2.1
+    },
+    {
       "title": "Пять игроков «Зенита» вошли в символическую сборную группового этапа пути РПЛ FONBET Кубка России",
       "url": "https://www.sport-express.ru/football/rus_cup/news/pyat-igrokov-zenita-voshli-v-simvolicheskuyu-sbornuyu-gruppovogo-etapa-puti-rpl-fonbet-kubka-rossii-2486100/",
       "source": "Спорт-Экспресс",
-      "hours": 0.6
-    },
-    {
-      "title": "Ещенко назвал Глушенкова и Карпукаса лучшими игроками РПЛ на данный момент",
-      "url": "https://www.sport-express.ru/football/rfpl/news/eschenko-nazval-glushenkova-i-karpukasa-luchshimi-igrokami-rpl-na-dannyy-moment-2486093/",
-      "source": "Спорт-Экспресс",
-      "hours": 1.0
-    },
-    {
-      "title": "Тренеров «Балтики» и «Оренбурга» судьи наказывали чаще других",
-      "url": "https://www.sport-express.ru/football/rfpl/news/trenerov-baltiki-i-orenburga-sudi-nakazyvali-chasche-drugih-2486074/",
-      "source": "Спорт-Экспресс",
-      "hours": 2.3
-    },
-    {
-      "title": "«Астон Вилла» заинтересована в трансфере Галлахера из «Тоттенхэма»",
-      "url": "https://www.sport-express.ru/football/transfers/news/aston-villa-zainteresovana-v-transfere-gallahera-iz-tottenhema-2486068/",
-      "source": "Спорт-Экспресс",
-      "hours": 2.8
-    },
-    {
-      "title": "Игроки «Реала» поздравили Бернарду Силву с его первым голом в Ла лиге",
-      "url": "https://www.sport-express.ru/football/spain/news/igroki-reala-pozdravili-bernardu-silvu-s-ego-pervym-golom-v-la-lige-2486043/",
-      "source": "Спорт-Экспресс",
-      "hours": 5.2
+      "hours": 2.6
     }
   ]
 }
