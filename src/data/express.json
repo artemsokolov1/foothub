@@ -1,80 +1,25 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "football": {
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "kind": "football",
     "slug": "",
     "source": "api-football",
     "source_url": "",
     "parlays": [],
-    "matches": [
-      {
-        "home": "Аталанта",
-        "away": "Дженоа",
-        "kickoff": "20:30",
-        "league": "Серия А",
-        "game": "Футбол",
-        "slug": "14-12-2026-atalanta-bc-genoa",
-        "page": "/football/14-12-2026-atalanta-bc-genoa",
-        "pick": "Аталанта победит",
-        "odd": 1.8
-      },
-      {
-        "home": "Ювентус",
-        "away": "Монца",
-        "kickoff": "22:45",
-        "league": "Серия А",
-        "game": "Футбол",
-        "slug": "14-12-2026-juventus-monza",
-        "page": "/football/14-12-2026-juventus-monza",
-        "pick": "тотал больше 2.5",
-        "odd": 1.68
-      },
-      {
-        "home": "Халл Сити",
-        "away": "Тоттенхэм",
-        "kickoff": "23:00",
-        "league": "Английская Премьер-лига",
-        "game": "Футбол",
-        "slug": "14-12-2026-hull-city-tottenham-hotspur",
-        "page": "/football/14-12-2026-hull-city-tottenham-hotspur",
-        "pick": "Тоттенхэм победит",
-        "odd": 1.86
-      },
-      {
-        "home": "Эспаньол",
-        "away": "Сельта",
-        "kickoff": "23:00",
-        "league": "Ла Лига",
-        "game": "Футбол",
-        "slug": "14-12-2026-espanyol-celta-vigo",
-        "page": "/football/14-12-2026-espanyol-celta-vigo",
-        "pick": "тотал меньше 2.5",
-        "odd": 1.73
-      }
-    ]
+    "matches": []
   },
   "hockey": {
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "kind": "hockey",
     "slug": "",
     "source": "api-football",
     "source_url": "",
     "parlays": [],
-    "matches": [
-      {
-        "home": "Оттава",
-        "away": "Баффало",
-        "kickoff": "22:00",
-        "league": "NHL",
-        "game": "Хоккей",
-        "slug": "14-12-2026-ottava-baffalo",
-        "page": "/hockey/14-12-2026-ottava-baffalo"
-      }
-    ]
+    "matches": []
   },
   "esports": {
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "kind": "esports",
     "slug": "",
     "source": "api-football",
@@ -122,28 +67,28 @@
         "slug": "liq-1797422400-IC Esports-ILLYRIANS"
       },
       {
+        "home": "EYEBALLERS",
+        "away": "BRB SHOOTERS",
+        "kickoff": "16:00",
+        "league": "",
+        "game": "CS2",
+        "slug": "liq-1797426000-EYEBALLERS-BRB SHOOTERS"
+      },
+      {
         "home": "Fnatic",
-        "away": "VELQOR",
+        "away": "Metizport",
         "kickoff": "17:00",
         "league": "",
         "game": "CS2",
-        "slug": "liq-1797256800-Fnatic-VELQOR"
+        "slug": "liq-1797429600-Fnatic-Metizport"
       },
       {
         "home": "Team Nemesis",
-        "away": "Sökerorg",
-        "kickoff": "17:00",
-        "league": "",
-        "game": "CS2",
-        "slug": "liq-1797256800-Team Nemesis-Sökerorg"
-      },
-      {
-        "home": "Young TigeRES",
         "away": "Magic",
         "kickoff": "17:00",
         "league": "",
         "game": "CS2",
-        "slug": "liq-1797256800-Young TigeRES-Magic"
+        "slug": "liq-1797429600-Team Nemesis-Magic"
       }
     ]
   }

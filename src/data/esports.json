@@ -1,33 +1,6 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "items": [
-    {
-      "match_id": "liq-1797256800-Fnatic-VELQOR",
-      "league": "CS2",
-      "home": "Fnatic",
-      "away": "VELQOR",
-      "start_time": 1797256800,
-      "format": "Bo3",
-      "kind": "csgo"
-    },
-    {
-      "match_id": "liq-1797256800-Team Nemesis-Sökerorg",
-      "league": "CS2",
-      "home": "Team Nemesis",
-      "away": "Sökerorg",
-      "start_time": 1797256800,
-      "format": "Bo3",
-      "kind": "csgo"
-    },
-    {
-      "match_id": "liq-1797256800-Young TigeRES-Magic",
-      "league": "CS2",
-      "home": "Young TigeRES",
-      "away": "Magic",
-      "start_time": 1797256800,
-      "format": "Bo3",
-      "kind": "csgo"
-    },
     {
       "match_id": "liq-1797328800-MARKnLARRY-TYLOO",
       "league": "CS2",
@@ -71,6 +44,33 @@
       "away": "ILLYRIANS",
       "start_time": 1797422400,
       "format": "",
+      "kind": "csgo"
+    },
+    {
+      "match_id": "liq-1797426000-EYEBALLERS-BRB SHOOTERS",
+      "league": "CS2",
+      "home": "EYEBALLERS",
+      "away": "BRB SHOOTERS",
+      "start_time": 1797426000,
+      "format": "",
+      "kind": "csgo"
+    },
+    {
+      "match_id": "liq-1797429600-Fnatic-Metizport",
+      "league": "CS2",
+      "home": "Fnatic",
+      "away": "Metizport",
+      "start_time": 1797429600,
+      "format": "Bo3",
+      "kind": "csgo"
+    },
+    {
+      "match_id": "liq-1797429600-Team Nemesis-Magic",
+      "league": "CS2",
+      "home": "Team Nemesis",
+      "away": "Magic",
+      "start_time": 1797429600,
+      "format": "Bo3",
       "kind": "csgo"
     }
   ]
