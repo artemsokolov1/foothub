@@ -3,34 +3,34 @@
   "source": "Спорт-Экспресс",
   "items": [
     {
-      "title": "«Монако» продлил контракт с Бруннером до 2030 года",
-      "url": "https://www.sport-express.ru/football/france/news/monako-prodlil-kontrakt-s-brunnerom-do-2030-goda-2486874/",
+      "title": "Футболисты «Эспаньола» вышли на матч с «Сельтой» с собаками из приюта",
+      "url": "https://www.sport-express.ru/football/spain/news/futbolisty-espanola-prinyali-uchastie-v-blagotvoritelnoy-akcii-i-vyshli-na-match-s-seltoy-s-sobakami-iz-priyuta-2486921/",
+      "source": "Спорт-Экспресс",
+      "hours": 0.1
+    },
+    {
+      "title": "Агент Головина: «К Саше есть стабильный интерес не только из России, но его мысли сосредоточены на «Монако»",
+      "url": "https://www.sport-express.ru/football/transfers/news/agent-golovina-k-sashe-est-stabilnyy-interes-ne-tolko-iz-rossii-no-ego-mysli-sosredotocheny-na-monako-2486913/",
+      "source": "Спорт-Экспресс",
+      "hours": 0.4
+    },
+    {
+      "title": "ФИФА отклонила призывы расследовать планы по продаже части прав на ЧМ",
+      "url": "https://www.sport-express.ru/football/world/news/fifa-otklonila-prizyvy-rassledovat-plany-po-prodazhe-chasti-prav-na-chm-2486914/",
+      "source": "Спорт-Экспресс",
+      "hours": 0.4
+    },
+    {
+      "title": "Агент Жиго сообщил, что не ведет переговоры о возможном трансфере защитника в «Родину»",
+      "url": "https://www.sport-express.ru/football/rfpl/news/agent-zhigo-soobschil-chto-ne-vedet-peregovory-o-vozmozhnom-transfere-zaschitnika-v-rodinu-2486910/",
       "source": "Спорт-Экспресс",
       "hours": 0.5
     },
     {
-      "title": "Лактионов назначен главным тренером «Волгаря»",
-      "url": "https://www.sport-express.ru/football/rus_d2/news/laktionov-naznachen-glavnym-trenerom-volgarya-2486873/",
-      "source": "Спорт-Экспресс",
-      "hours": 0.6
-    },
-    {
-      "title": "Леонченко считает, что «Торпедо» получило слишком жесткую санкцию от КДК",
-      "url": "https://www.sport-express.ru/football/rus_d1/news/leonchenko-schitaet-chto-torpedo-poluchilo-slishkom-zhestkuyu-sankciyu-ot-kdk-2486871/",
+      "title": "Глейзеры не заинтересованы в продаже «Манчестер Юнайтед», несмотря на интерес из Саудовской Аравии",
+      "url": "https://www.sport-express.ru/football/england/news/gleyzery-ne-zainteresovany-v-prodazhe-manchester-yunayted-nesmotrya-na-interes-iz-saudovskoy-aravii-2486906/",
       "source": "Спорт-Экспресс",
       "hours": 0.7
-    },
-    {
-      "title": "«Арсенал» продлил контракт с защитником Тимбером",
-      "url": "https://www.sport-express.ru/football/england/news/arsenal-prodlil-kontrakt-s-zaschitnikom-timberom-2486867/",
-      "source": "Спорт-Экспресс",
-      "hours": 0.9
-    },
-    {
-      "title": "Гришин: «Для меня Глебов — лучший игрок РПЛ, без него трудно сейчас представить «Динамо»",
-      "url": "https://www.sport-express.ru/football/rfpl/news/grishin-dlya-menya-glebov-luchshiy-igrok-rpl-bez-nego-trudno-seychas-predstavit-dinamo-2486865/",
-      "source": "Спорт-Экспресс",
-      "hours": 1.0
     }
   ]
 }

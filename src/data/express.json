@@ -25,6 +25,71 @@
     "source": "api-football",
     "source_url": "",
     "parlays": [],
-    "matches": []
+    "matches": [
+      {
+        "home": "DENDELE CS",
+        "away": "Turma do Pagode",
+        "kickoff": "01:00",
+        "league": "",
+        "game": "CS2",
+        "slug": "liq-1797458400-DENDELE CS-Turma do Pagode"
+      },
+      {
+        "home": "BARCA esports",
+        "away": "Imperial Esports",
+        "kickoff": "01:00",
+        "league": "",
+        "game": "CS2",
+        "slug": "liq-1797544800-BARCA esports-Imperial Esports"
+      },
+      {
+        "home": "NEXVOID",
+        "away": "TYLOO",
+        "kickoff": "13:00",
+        "league": "",
+        "game": "CS2",
+        "slug": "liq-1797501600-NEXVOID-TYLOO"
+      },
+      {
+        "home": "EYEBALLERS",
+        "away": "BRB SHOOTERS",
+        "kickoff": "16:00",
+        "league": "",
+        "game": "CS2",
+        "slug": "liq-1797426000-EYEBALLERS-BRB SHOOTERS"
+      },
+      {
+        "home": "Fnatic",
+        "away": "Metizport",
+        "kickoff": "17:00",
+        "league": "",
+        "game": "CS2",
+        "slug": "liq-1797429600-Fnatic-Metizport"
+      },
+      {
+        "home": "Team Nemesis",
+        "away": "Magic",
+        "kickoff": "17:00",
+        "league": "",
+        "game": "CS2",
+        "slug": "liq-1797429600-Team Nemesis-Magic"
+      },
+      {
+        "home": "Eternal Fire",
+        "away": "WOPA Esport",
+        "kickoff": "18:30",
+        "league": "",
+        "game": "CS2",
+        "slug": "liq-1797435000-Eternal Fire-WOPA Esport"
+      },
+      {
+        "home": "B8",
+        "away": "Hype Tech",
+        "kickoff": "18:30",
+        "league": "",
+        "game": "CS2",
+        "slug": "liq-1797435000-B8-Hype Tech"
+      }
+    ]
   }
 }
