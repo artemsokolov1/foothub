@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "football": {
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "kind": "football",
     "slug": "",
     "source": "api-football",
@@ -10,7 +10,7 @@
     "matches": []
   },
   "hockey": {
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "kind": "hockey",
     "slug": "",
     "source": "api-football",
@@ -19,7 +19,7 @@
     "matches": []
   },
   "esports": {
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "kind": "esports",
     "slug": "",
     "source": "api-football",
@@ -33,6 +33,14 @@
         "league": "",
         "game": "CS2",
         "slug": "liq-1797411600-Alliance-Coinstep United"
+      },
+      {
+        "home": "Lynn Vision Gaming",
+        "away": "Ex-Alter Ego",
+        "kickoff": "13:00",
+        "league": "",
+        "game": "CS2",
+        "slug": "liq-1797415200-Lynn Vision Gaming-Ex-Alter Ego"
       },
       {
         "home": "HOTU",
@@ -81,14 +89,6 @@
         "league": "",
         "game": "CS2",
         "slug": "liq-1797429600-Team Nemesis-Magic"
-      },
-      {
-        "home": "Eternal Fire",
-        "away": "WOPA Esport",
-        "kickoff": "18:30",
-        "league": "",
-        "game": "CS2",
-        "slug": "liq-1797435000-Eternal Fire-WOPA Esport"
       }
     ]
   }
