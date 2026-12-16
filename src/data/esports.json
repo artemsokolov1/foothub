@@ -2,15 +2,6 @@
   "date": "2026-12-16",
   "items": [
     {
-      "match_id": "liq-1797411600-Alliance-Coinstep United",
-      "league": "CS2",
-      "home": "Alliance",
-      "away": "Coinstep United",
-      "start_time": 1797411600,
-      "format": "",
-      "kind": "csgo"
-    },
-    {
       "match_id": "liq-1797415200-Lynn Vision Gaming-Ex-Alter Ego",
       "league": "CS2",
       "home": "Lynn Vision Gaming",
@@ -71,6 +62,15 @@
       "away": "Magic",
       "start_time": 1797429600,
       "format": "Bo3",
+      "kind": "csgo"
+    },
+    {
+      "match_id": "liq-1797435000-Eternal Fire-WOPA Esport",
+      "league": "CS2",
+      "home": "Eternal Fire",
+      "away": "WOPA Esport",
+      "start_time": 1797435000,
+      "format": "",
       "kind": "csgo"
     }
   ]

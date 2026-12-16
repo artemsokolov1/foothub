@@ -27,14 +27,6 @@
     "parlays": [],
     "matches": [
       {
-        "home": "Alliance",
-        "away": "Coinstep United",
-        "kickoff": "12:00",
-        "league": "",
-        "game": "CS2",
-        "slug": "liq-1797411600-Alliance-Coinstep United"
-      },
-      {
         "home": "Lynn Vision Gaming",
         "away": "Ex-Alter Ego",
         "kickoff": "13:00",
@@ -89,6 +81,14 @@
         "league": "",
         "game": "CS2",
         "slug": "liq-1797429600-Team Nemesis-Magic"
+      },
+      {
+        "home": "Eternal Fire",
+        "away": "WOPA Esport",
+        "kickoff": "18:30",
+        "league": "",
+        "game": "CS2",
+        "slug": "liq-1797435000-Eternal Fire-WOPA Esport"
       }
     ]
   }
