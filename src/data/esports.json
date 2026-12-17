@@ -2,33 +2,6 @@
   "date": "2026-12-17",
   "items": [
     {
-      "match_id": "liq-1797501600-NEXVOID-TYLOO",
-      "league": "CS2",
-      "home": "NEXVOID",
-      "away": "TYLOO",
-      "start_time": 1797501600,
-      "format": "Bo3",
-      "kind": "csgo"
-    },
-    {
-      "match_id": "liq-1797505200-M80-ZOTIX",
-      "league": "CS2",
-      "home": "M80",
-      "away": "ZOTIX",
-      "start_time": 1797505200,
-      "format": "",
-      "kind": "csgo"
-    },
-    {
-      "match_id": "liq-1797505200-ABT Esports-SAW",
-      "league": "CS2",
-      "home": "ABT Esports",
-      "away": "SAW",
-      "start_time": 1797505200,
-      "format": "",
-      "kind": "csgo"
-    },
-    {
       "match_id": "liq-1797508800-ENVY-Eternal Fire",
       "league": "CS2",
       "home": "ENVY",
@@ -70,6 +43,33 @@
       "home": "IC Esports",
       "away": "WhiteBIT Team",
       "start_time": 1797534000,
+      "format": "",
+      "kind": "csgo"
+    },
+    {
+      "match_id": "liq-1797534000-HEROIC-BBL Esports",
+      "league": "CS2",
+      "home": "HEROIC",
+      "away": "BBL Esports",
+      "start_time": 1797534000,
+      "format": "",
+      "kind": "csgo"
+    },
+    {
+      "match_id": "liq-1797544800-BARCA esports-Imperial Esports",
+      "league": "CS2",
+      "home": "BARCA esports",
+      "away": "Imperial Esports",
+      "start_time": 1797544800,
+      "format": "Bo3",
+      "kind": "csgo"
+    },
+    {
+      "match_id": "liq-1797584400-Acend-Natus Vincere Junior",
+      "league": "CS2",
+      "home": "Acend",
+      "away": "Natus Vincere Junior",
+      "start_time": 1797584400,
       "format": "",
       "kind": "csgo"
     }

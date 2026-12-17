@@ -118,28 +118,20 @@
     "parlays": [],
     "matches": [
       {
-        "home": "NEXVOID",
-        "away": "TYLOO",
-        "kickoff": "13:00",
+        "home": "BARCA esports",
+        "away": "Imperial Esports",
+        "kickoff": "01:00",
         "league": "",
         "game": "CS2",
-        "slug": "liq-1797501600-NEXVOID-TYLOO"
+        "slug": "liq-1797544800-BARCA esports-Imperial Esports"
       },
       {
-        "home": "M80",
-        "away": "ZOTIX",
-        "kickoff": "14:00",
+        "home": "Acend",
+        "away": "Natus Vincere Junior",
+        "kickoff": "12:00",
         "league": "",
         "game": "CS2",
-        "slug": "liq-1797505200-M80-ZOTIX"
-      },
-      {
-        "home": "ABT Esports",
-        "away": "SAW",
-        "kickoff": "14:00",
-        "league": "",
-        "game": "CS2",
-        "slug": "liq-1797505200-ABT Esports-SAW"
+        "slug": "liq-1797584400-Acend-Natus Vincere Junior"
       },
       {
         "home": "ENVY",
@@ -180,6 +172,14 @@
         "league": "",
         "game": "CS2",
         "slug": "liq-1797534000-IC Esports-WhiteBIT Team"
+      },
+      {
+        "home": "HEROIC",
+        "away": "BBL Esports",
+        "kickoff": "22:00",
+        "league": "",
+        "game": "CS2",
+        "slug": "liq-1797534000-HEROIC-BBL Esports"
       }
     ]
   }
