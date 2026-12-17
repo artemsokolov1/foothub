@@ -1,36 +1,36 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "source": "Спорт-Экспресс",
   "items": [
     {
-      "title": "Футболисты «Эспаньола» вышли на матч с «Сельтой» с собаками из приюта",
-      "url": "https://www.sport-express.ru/football/spain/news/futbolisty-espanola-prinyali-uchastie-v-blagotvoritelnoy-akcii-i-vyshli-na-match-s-seltoy-s-sobakami-iz-priyuta-2486921/",
+      "title": "Источник: «Челси» снова хочет подписать Ману Коне из «Ромы»",
+      "url": "https://www.sport-express.ru/football/transfers/news/istochnik-chelsi-snova-hochet-podpisat-manu-kone-iz-romy-2487161/",
       "source": "Спорт-Экспресс",
-      "hours": 0.1
+      "hours": 0.3
     },
     {
-      "title": "Агент Головина: «К Саше есть стабильный интерес не только из России, но его мысли сосредоточены на «Монако»",
-      "url": "https://www.sport-express.ru/football/transfers/news/agent-golovina-k-sashe-est-stabilnyy-interes-ne-tolko-iz-rossii-no-ego-mysli-sosredotocheny-na-monako-2486913/",
-      "source": "Спорт-Экспресс",
-      "hours": 0.4
-    },
-    {
-      "title": "ФИФА отклонила призывы расследовать планы по продаже части прав на ЧМ",
-      "url": "https://www.sport-express.ru/football/world/news/fifa-otklonila-prizyvy-rassledovat-plany-po-prodazhe-chasti-prav-na-chm-2486914/",
-      "source": "Спорт-Экспресс",
-      "hours": 0.4
-    },
-    {
-      "title": "Агент Жиго сообщил, что не ведет переговоры о возможном трансфере защитника в «Родину»",
-      "url": "https://www.sport-express.ru/football/rfpl/news/agent-zhigo-soobschil-chto-ne-vedet-peregovory-o-vozmozhnom-transfere-zaschitnika-v-rodinu-2486910/",
+      "title": "Мактоминей получил рассечение в матче «Наполи» — «Фиорентина»",
+      "url": "https://www.sport-express.ru/football/italy/news/poluzaschitnik-skott-maktominey-poluchil-rassechenie-v-matche-napoli-fiorentina-2487159/",
       "source": "Спорт-Экспресс",
       "hours": 0.5
     },
     {
-      "title": "Глейзеры не заинтересованы в продаже «Манчестер Юнайтед», несмотря на интерес из Саудовской Аравии",
-      "url": "https://www.sport-express.ru/football/england/news/gleyzery-ne-zainteresovany-v-prodazhe-manchester-yunayted-nesmotrya-na-interes-iz-saudovskoy-aravii-2486906/",
+      "title": "The Telegraph: «Арсенал» пока не начал переговоры о продлении контрактов с Хаверцем и Эдегором",
+      "url": "https://www.sport-express.ru/football/england/news/the-telegraph-arsenal-poka-ne-nachal-peregovory-o-prodlenii-kontraktov-s-havercem-i-edegorom-2487150/",
       "source": "Спорт-Экспресс",
-      "hours": 0.7
+      "hours": 1.3
+    },
+    {
+      "title": "«Халл Сити» хочет подписать Сане",
+      "url": "https://www.sport-express.ru/football/transfers/news/hall-siti-hochet-podpisat-sane-2487141/",
+      "source": "Спорт-Экспресс",
+      "hours": 2.1
+    },
+    {
+      "title": "Аллегри о матче с «Фиорентиной» в Кубке Италии: «Не думаю, что «Наполи» сыграл плохо»",
+      "url": "https://www.sport-express.ru/football/italy/news/allegri-o-matche-s-fiorentinoy-v-kubke-italii-ne-dumayu-chto-napoli-sygral-ploho-2487140/",
+      "source": "Спорт-Экспресс",
+      "hours": 2.3
     }
   ]
 }

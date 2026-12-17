@@ -451,6 +451,36 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://foothub.ru/football/17-12-2026-ajax-getafe</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://foothub.ru/football/17-12-2026-fc-lugano-sint-truiden</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://foothub.ru/football/17-12-2026-fk-jablonec-fc-iberia-1999</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://foothub.ru/football/17-12-2026-inter-club-d-escaldes-agf-aarhus</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://foothub.ru/football/17-12-2026-panathinaikos-fc-brighton-and-hove-albion</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://foothub.ru/football/17-12-2026-universitatea-craiova-fc-copenhagen</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://foothub.ru/football/19-11-2026-corinthians-botafogo</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>

@@ -1,60 +1,6 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "items": [
-    {
-      "match_id": "liq-1797426000-EYEBALLERS-BRB SHOOTERS",
-      "league": "CS2",
-      "home": "EYEBALLERS",
-      "away": "BRB SHOOTERS",
-      "start_time": 1797426000,
-      "format": "",
-      "kind": "csgo"
-    },
-    {
-      "match_id": "liq-1797429600-Fnatic-Metizport",
-      "league": "CS2",
-      "home": "Fnatic",
-      "away": "Metizport",
-      "start_time": 1797429600,
-      "format": "Bo3",
-      "kind": "csgo"
-    },
-    {
-      "match_id": "liq-1797429600-Team Nemesis-Magic",
-      "league": "CS2",
-      "home": "Team Nemesis",
-      "away": "Magic",
-      "start_time": 1797429600,
-      "format": "Bo3",
-      "kind": "csgo"
-    },
-    {
-      "match_id": "liq-1797435000-Eternal Fire-WOPA Esport",
-      "league": "CS2",
-      "home": "Eternal Fire",
-      "away": "WOPA Esport",
-      "start_time": 1797435000,
-      "format": "",
-      "kind": "csgo"
-    },
-    {
-      "match_id": "liq-1797435000-B8-Hype Tech",
-      "league": "CS2",
-      "home": "B8",
-      "away": "Hype Tech",
-      "start_time": 1797435000,
-      "format": "",
-      "kind": "csgo"
-    },
-    {
-      "match_id": "liq-1797458400-DENDELE CS-Turma do Pagode",
-      "league": "CS2",
-      "home": "DENDELE CS",
-      "away": "Turma do Pagode",
-      "start_time": 1797458400,
-      "format": "Bo3",
-      "kind": "csgo"
-    },
     {
       "match_id": "liq-1797501600-NEXVOID-TYLOO",
       "league": "CS2",
@@ -65,12 +11,66 @@
       "kind": "csgo"
     },
     {
-      "match_id": "liq-1797544800-BARCA esports-Imperial Esports",
+      "match_id": "liq-1797505200-M80-ZOTIX",
       "league": "CS2",
-      "home": "BARCA esports",
-      "away": "Imperial Esports",
-      "start_time": 1797544800,
+      "home": "M80",
+      "away": "ZOTIX",
+      "start_time": 1797505200,
+      "format": "",
+      "kind": "csgo"
+    },
+    {
+      "match_id": "liq-1797505200-ABT Esports-SAW",
+      "league": "CS2",
+      "home": "ABT Esports",
+      "away": "SAW",
+      "start_time": 1797505200,
+      "format": "",
+      "kind": "csgo"
+    },
+    {
+      "match_id": "liq-1797508800-ENVY-Eternal Fire",
+      "league": "CS2",
+      "home": "ENVY",
+      "away": "Eternal Fire",
+      "start_time": 1797508800,
+      "format": "",
+      "kind": "csgo"
+    },
+    {
+      "match_id": "liq-1797508800-Monte-B8",
+      "league": "CS2",
+      "home": "Monte",
+      "away": "B8",
+      "start_time": 1797508800,
+      "format": "",
+      "kind": "csgo"
+    },
+    {
+      "match_id": "liq-1797516000-Fnatic-Magic",
+      "league": "CS2",
+      "home": "Fnatic",
+      "away": "Magic",
+      "start_time": 1797516000,
       "format": "Bo3",
+      "kind": "csgo"
+    },
+    {
+      "match_id": "liq-1797521400-PURE-HOTU",
+      "league": "CS2",
+      "home": "PURE",
+      "away": "HOTU",
+      "start_time": 1797521400,
+      "format": "",
+      "kind": "csgo"
+    },
+    {
+      "match_id": "liq-1797534000-IC Esports-WhiteBIT Team",
+      "league": "CS2",
+      "home": "IC Esports",
+      "away": "WhiteBIT Team",
+      "start_time": 1797534000,
+      "format": "",
       "kind": "csgo"
     }
   ]
