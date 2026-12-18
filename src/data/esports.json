@@ -2,15 +2,6 @@
   "date": "2026-12-18",
   "items": [
     {
-      "match_id": "liq-1797588000-Ex-Alter Ego-TYLOO",
-      "league": "CS2",
-      "home": "Ex-Alter Ego",
-      "away": "TYLOO",
-      "start_time": 1797588000,
-      "format": "Bo5",
-      "kind": "csgo"
-    },
-    {
       "match_id": "liq-1797595200-Luminosity Gaming-HOTU",
       "league": "CS2",
       "home": "Luminosity Gaming",
@@ -71,6 +62,15 @@
       "away": "BARCA esports",
       "start_time": 1797631200,
       "format": "Bo5",
+      "kind": "csgo"
+    },
+    {
+      "match_id": "liq-1797652800-Lynn Vision Gaming-100RA",
+      "league": "CS2",
+      "home": "Lynn Vision Gaming",
+      "away": "100RA",
+      "start_time": 1797652800,
+      "format": "",
       "kind": "csgo"
     }
   ]
