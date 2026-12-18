@@ -2,15 +2,6 @@
   "date": "2026-12-18",
   "items": [
     {
-      "match_id": "liq-1797595200-Luminosity Gaming-HOTU",
-      "league": "CS2",
-      "home": "Luminosity Gaming",
-      "away": "HOTU",
-      "start_time": 1797595200,
-      "format": "",
-      "kind": "csgo"
-    },
-    {
       "match_id": "liq-1797607800-IC Esports-B8",
       "league": "CS2",
       "home": "IC Esports",
@@ -43,7 +34,7 @@
       "home": "Magic",
       "away": "Fnatic",
       "start_time": 1797616800,
-      "format": "Bo5",
+      "format": "",
       "kind": "csgo"
     },
     {
@@ -61,7 +52,7 @@
       "home": "DENDELE CS",
       "away": "BARCA esports",
       "start_time": 1797631200,
-      "format": "Bo5",
+      "format": "",
       "kind": "csgo"
     },
     {
@@ -70,6 +61,15 @@
       "home": "Lynn Vision Gaming",
       "away": "100RA",
       "start_time": 1797652800,
+      "format": "",
+      "kind": "csgo"
+    },
+    {
+      "match_id": "liq-1797696000-9z Team-LA FALCONETA",
+      "league": "CS2",
+      "home": "9z Team",
+      "away": "LA FALCONETA",
+      "start_time": 1797696000,
       "format": "",
       "kind": "csgo"
     }

@@ -84,14 +84,6 @@
         "slug": "liq-1797652800-Lynn Vision Gaming-100RA"
       },
       {
-        "home": "Luminosity Gaming",
-        "away": "HOTU",
-        "kickoff": "15:00",
-        "league": "",
-        "game": "CS2",
-        "slug": "liq-1797595200-Luminosity Gaming-HOTU"
-      },
-      {
         "home": "IC Esports",
         "away": "B8",
         "kickoff": "18:30",
@@ -106,6 +98,14 @@
         "league": "",
         "game": "CS2",
         "slug": "liq-1797607800-HEROIC-WOPA Esport"
+      },
+      {
+        "home": "9z Team",
+        "away": "LA FALCONETA",
+        "kickoff": "19:00",
+        "league": "",
+        "game": "CS2",
+        "slug": "liq-1797696000-9z Team-LA FALCONETA"
       },
       {
         "home": "WhiteBIT Academy",
