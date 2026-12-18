@@ -2,15 +2,6 @@
   "date": "2026-12-18",
   "items": [
     {
-      "match_id": "liq-1797584400-Acend-Natus Vincere Junior",
-      "league": "CS2",
-      "home": "Acend",
-      "away": "Natus Vincere Junior",
-      "start_time": 1797584400,
-      "format": "",
-      "kind": "csgo"
-    },
-    {
       "match_id": "liq-1797588000-Ex-Alter Ego-TYLOO",
       "league": "CS2",
       "home": "Ex-Alter Ego",
@@ -71,6 +62,15 @@
       "away": "EYEBALLERS",
       "start_time": 1797622200,
       "format": "",
+      "kind": "csgo"
+    },
+    {
+      "match_id": "liq-1797631200-DENDELE CS-BARCA esports",
+      "league": "CS2",
+      "home": "DENDELE CS",
+      "away": "BARCA esports",
+      "start_time": 1797631200,
+      "format": "Bo5",
       "kind": "csgo"
     }
   ]
