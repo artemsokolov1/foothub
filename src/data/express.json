@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "football": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "kind": "football",
     "slug": "",
     "source": "api-football",
@@ -9,122 +9,64 @@
     "parlays": [],
     "matches": [
       {
-        "home": "Интер Эскальде",
-        "away": "Аагер",
-        "kickoff": "23:00",
-        "league": "Лига конференций",
+        "home": "Фрозиноне",
+        "away": "Лацио",
+        "kickoff": "20:30",
+        "league": "Серия А",
         "game": "Футбол",
-        "slug": "17-12-2026-inter-club-d-escaldes-agf-aarhus",
-        "page": "/football/17-12-2026-inter-club-d-escaldes-agf-aarhus",
-        "pick": "Аагер победит",
-        "odd": 1.49
+        "slug": "18-12-2026-frosinone-lazio",
+        "page": "/football/18-12-2026-frosinone-lazio",
+        "pick": "Лацио победит",
+        "odd": 2.07
       },
       {
-        "home": "Монако",
-        "away": "Lincoln Red Imps FC",
-        "kickoff": "23:00",
-        "league": "Лига конференций",
+        "home": "Бавария",
+        "away": "Вердер",
+        "kickoff": "22:30",
+        "league": "Бундеслига",
         "game": "Футбол",
-        "slug": "17-12-2026-as-monaco-lincoln-red-imps-fc"
+        "slug": "18-12-2026-bayern-munich-werder-bremen"
       },
       {
-        "home": "Аякс",
-        "away": "Хетафе",
-        "kickoff": "23:00",
-        "league": "Лига конференций",
+        "home": "Лечче",
+        "away": "Интер Милан",
+        "kickoff": "22:45",
+        "league": "Серия А",
         "game": "Футбол",
-        "slug": "17-12-2026-ajax-getafe",
-        "page": "/football/17-12-2026-ajax-getafe",
-        "pick": "Аякс победит",
-        "odd": 1.43
-      },
-      {
-        "home": "Аталанта",
-        "away": "Мьельбю",
-        "kickoff": "23:00",
-        "league": "Лига конференций",
-        "game": "Футбол",
-        "slug": "17-12-2026-atalanta-bc-mj-llby-aif"
-      },
-      {
-        "home": "Панатинаикос",
-        "away": "Брайтон и Хов",
-        "kickoff": "23:00",
-        "league": "Лига конференций",
-        "game": "Футбол",
-        "slug": "17-12-2026-panathinaikos-fc-brighton-and-hove-albion",
-        "page": "/football/17-12-2026-panathinaikos-fc-brighton-and-hove-albion",
-        "pick": "Брайтон и Хов победит",
-        "odd": 1.86
-      },
-      {
-        "home": "Университатя Крайова",
-        "away": "Копенгаген",
-        "kickoff": "23:00",
-        "league": "Лига конференций",
-        "game": "Футбол",
-        "slug": "17-12-2026-universitatea-craiova-fc-copenhagen",
-        "page": "/football/17-12-2026-universitatea-craiova-fc-copenhagen",
+        "slug": "18-12-2026-lecce-inter-milan",
+        "page": "/football/18-12-2026-lecce-inter-milan",
         "pick": "тотал больше 2.5",
-        "odd": 1.93
-      },
-      {
-        "home": "Яблонец",
-        "away": "Иберия 1999",
-        "kickoff": "23:00",
-        "league": "Лига конференций",
-        "game": "Футбол",
-        "slug": "17-12-2026-fk-jablonec-fc-iberia-1999",
-        "page": "/football/17-12-2026-fk-jablonec-fc-iberia-1999",
-        "pick": "Яблонец победит",
-        "odd": 1.42
-      },
-      {
-        "home": "Твенте",
-        "away": "Кайрат",
-        "kickoff": "23:00",
-        "league": "Лига конференций",
-        "game": "Футбол",
-        "slug": "17-12-2026-fc-twente-enschede-fc-kairat"
-      },
-      {
-        "home": "Лугано",
-        "away": "Синт-Трюйден",
-        "kickoff": "23:00",
-        "league": "Лига конференций",
-        "game": "Футбол",
-        "slug": "17-12-2026-fc-lugano-sint-truiden",
-        "page": "/football/17-12-2026-fc-lugano-sint-truiden",
-        "pick": "тотал больше 2.5",
-        "odd": 1.52
+        "odd": 1.46
       }
     ]
   },
   "hockey": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "kind": "hockey",
-    "slug": "",
-    "source": "api-football",
-    "source_url": "",
-    "parlays": [],
-    "matches": []
-  },
-  "esports": {
-    "date": "2026-12-17",
-    "kind": "esports",
     "slug": "",
     "source": "api-football",
     "source_url": "",
     "parlays": [],
     "matches": [
       {
-        "home": "BARCA esports",
-        "away": "Imperial Esports",
-        "kickoff": "01:00",
-        "league": "",
-        "game": "CS2",
-        "slug": "liq-1797544800-BARCA esports-Imperial Esports"
-      },
+        "home": "Оттава",
+        "away": "Чикаго",
+        "kickoff": "21:00",
+        "league": "NHL",
+        "game": "Хоккей",
+        "slug": "18-12-2026-ottava-chikago",
+        "page": "/hockey/18-12-2026-ottava-chikago"
+      }
+    ]
+  },
+  "esports": {
+    "date": "2026-12-18",
+    "kind": "esports",
+    "slug": "",
+    "source": "api-football",
+    "source_url": "",
+    "parlays": [],
+    "matches": [
       {
         "home": "Acend",
         "away": "Natus Vincere Junior",
@@ -134,52 +76,60 @@
         "slug": "liq-1797584400-Acend-Natus Vincere Junior"
       },
       {
-        "home": "ENVY",
-        "away": "Eternal Fire",
-        "kickoff": "15:30",
+        "home": "Ex-Alter Ego",
+        "away": "TYLOO",
+        "kickoff": "13:00",
         "league": "",
         "game": "CS2",
-        "slug": "liq-1797510600-ENVY-Eternal Fire"
+        "slug": "liq-1797588000-Ex-Alter Ego-TYLOO"
       },
       {
-        "home": "Monte",
-        "away": "B8",
-        "kickoff": "15:30",
-        "league": "",
-        "game": "CS2",
-        "slug": "liq-1797510600-Monte-B8"
-      },
-      {
-        "home": "Fnatic",
-        "away": "Magic",
-        "kickoff": "17:00",
-        "league": "",
-        "game": "CS2",
-        "slug": "liq-1797516000-Fnatic-Magic"
-      },
-      {
-        "home": "PURE",
+        "home": "Luminosity Gaming",
         "away": "HOTU",
-        "kickoff": "18:30",
+        "kickoff": "15:00",
         "league": "",
         "game": "CS2",
-        "slug": "liq-1797521400-PURE-HOTU"
+        "slug": "liq-1797595200-Luminosity Gaming-HOTU"
       },
       {
         "home": "IC Esports",
-        "away": "WhiteBIT Team",
-        "kickoff": "22:00",
+        "away": "B8",
+        "kickoff": "18:30",
         "league": "",
         "game": "CS2",
-        "slug": "liq-1797534000-IC Esports-WhiteBIT Team"
+        "slug": "liq-1797607800-IC Esports-B8"
       },
       {
         "home": "HEROIC",
-        "away": "BBL Esports",
-        "kickoff": "22:00",
+        "away": "WOPA Esport",
+        "kickoff": "18:30",
         "league": "",
         "game": "CS2",
-        "slug": "liq-1797534000-HEROIC-BBL Esports"
+        "slug": "liq-1797607800-HEROIC-WOPA Esport"
+      },
+      {
+        "home": "WhiteBIT Academy",
+        "away": "SAW",
+        "kickoff": "21:00",
+        "league": "",
+        "game": "CS2",
+        "slug": "liq-1797616800-WhiteBIT Academy-SAW"
+      },
+      {
+        "home": "Magic",
+        "away": "Fnatic",
+        "kickoff": "21:00",
+        "league": "",
+        "game": "CS2",
+        "slug": "liq-1797616800-Magic-Fnatic"
+      },
+      {
+        "home": "Alliance",
+        "away": "EYEBALLERS",
+        "kickoff": "22:30",
+        "league": "",
+        "game": "CS2",
+        "slug": "liq-1797622200-Alliance-EYEBALLERS"
       }
     ]
   }
