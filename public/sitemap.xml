@@ -506,6 +506,46 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://foothub.ru/football/19-12-2026-ac-milan-como</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://foothub.ru/football/19-12-2026-as-roma-juventus</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://foothub.ru/football/19-12-2026-bournemouth-coventry-city</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://foothub.ru/football/19-12-2026-leeds-united-fulham</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://foothub.ru/football/19-12-2026-liverpool-tottenham-hotspur</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://foothub.ru/football/19-12-2026-manchester-city-hull-city</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://foothub.ru/football/19-12-2026-rb-leipzig-borussia-dortmund</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://foothub.ru/football/19-12-2026-valencia-espanyol</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://foothub.ru/football/20-11-2026-athleticclub-espanyol</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -777,6 +817,21 @@
   </url>
   <url>
     <loc>https://foothub.ru/hockey/19-11-2026-niznekamsk-skastpetersburg</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://foothub.ru/hockey/19-12-2026-edmonton-yuta</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://foothub.ru/hockey/19-12-2026-florida-kalgari</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://foothub.ru/hockey/19-12-2026-nyudzhersi-boston</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>

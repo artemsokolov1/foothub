@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "football": {
-    "date": "2026-12-18",
+    "date": "2026-12-19",
     "kind": "football",
     "slug": "",
     "source": "api-football",
@@ -9,39 +9,105 @@
     "parlays": [],
     "matches": [
       {
-        "home": "Фрозиноне",
-        "away": "Лацио",
-        "kickoff": "20:30",
+        "home": "Манчестер Сити",
+        "away": "Халл Сити",
+        "kickoff": "18:00",
+        "league": "Английская Премьер-лига",
+        "game": "Футбол",
+        "slug": "19-12-2026-manchester-city-hull-city",
+        "page": "/football/19-12-2026-manchester-city-hull-city",
+        "pick": "тотал больше 2.5",
+        "odd": 1.4
+      },
+      {
+        "home": "Борнмут",
+        "away": "Ковентри Сити",
+        "kickoff": "18:00",
+        "league": "Английская Премьер-лига",
+        "game": "Футбол",
+        "slug": "19-12-2026-bournemouth-coventry-city",
+        "page": "/football/19-12-2026-bournemouth-coventry-city",
+        "pick": "Борнмут победит",
+        "odd": 1.4
+      },
+      {
+        "home": "Лидс Юнайтед",
+        "away": "Фулхэм",
+        "kickoff": "18:00",
+        "league": "Английская Премьер-лига",
+        "game": "Футбол",
+        "slug": "19-12-2026-leeds-united-fulham",
+        "page": "/football/19-12-2026-leeds-united-fulham",
+        "pick": "Лидс Юнайтед победит",
+        "odd": 1.86
+      },
+      {
+        "home": "Валенсия",
+        "away": "Эспаньол",
+        "kickoff": "18:15",
+        "league": "Ла Лига",
+        "game": "Футбол",
+        "slug": "19-12-2026-valencia-espanyol",
+        "page": "/football/19-12-2026-valencia-espanyol",
+        "pick": "тотал меньше 2.5",
+        "odd": 1.73
+      },
+      {
+        "home": "Милан",
+        "away": "Комо",
+        "kickoff": "20:00",
         "league": "Серия А",
         "game": "Футбол",
-        "slug": "18-12-2026-frosinone-lazio",
-        "page": "/football/18-12-2026-frosinone-lazio",
-        "pick": "Лацио победит",
-        "odd": 2.07
+        "slug": "19-12-2026-ac-milan-como",
+        "page": "/football/19-12-2026-ac-milan-como",
+        "pick": "тотал больше 2.5",
+        "odd": 1.76
       },
       {
-        "home": "Бавария",
-        "away": "Вердер",
-        "kickoff": "22:30",
+        "home": "Ливерпуль",
+        "away": "Тоттенхэм",
+        "kickoff": "20:30",
+        "league": "Английская Премьер-лига",
+        "game": "Футбол",
+        "slug": "19-12-2026-liverpool-tottenham-hotspur",
+        "page": "/football/19-12-2026-liverpool-tottenham-hotspur",
+        "pick": "Ливерпуль победит",
+        "odd": 1.86
+      },
+      {
+        "home": "РБ Лейпциг",
+        "away": "Боруссия",
+        "kickoff": "20:30",
         "league": "Бундеслига",
         "game": "Футбол",
-        "slug": "18-12-2026-bayern-munich-werder-bremen"
+        "slug": "19-12-2026-rb-leipzig-borussia-dortmund",
+        "page": "/football/19-12-2026-rb-leipzig-borussia-dortmund",
+        "pick": "РБ Лейпциг победит",
+        "odd": 1.76
       },
       {
-        "home": "Лечче",
-        "away": "Интер Милан",
+        "home": "Рома",
+        "away": "Ювентус",
         "kickoff": "22:45",
         "league": "Серия А",
         "game": "Футбол",
-        "slug": "18-12-2026-lecce-inter-milan",
-        "page": "/football/18-12-2026-lecce-inter-milan",
+        "slug": "19-12-2026-as-roma-juventus",
+        "page": "/football/19-12-2026-as-roma-juventus",
         "pick": "тотал больше 2.5",
-        "odd": 1.46
+        "odd": 1.68
+      },
+      {
+        "home": "Барселона",
+        "away": "Реал Сосьедад",
+        "kickoff": "23:00",
+        "league": "Ла Лига",
+        "game": "Футбол",
+        "slug": "19-12-2026-barcelona-real-sociedad"
       }
     ]
   },
   "hockey": {
-    "date": "2026-12-18",
+    "date": "2026-12-19",
     "kind": "hockey",
     "slug": "",
     "source": "api-football",
@@ -49,18 +115,36 @@
     "parlays": [],
     "matches": [
       {
-        "home": "Оттава",
-        "away": "Чикаго",
+        "home": "Нью-Джерси",
+        "away": "Бостон",
+        "kickoff": "20:00",
+        "league": "NHL",
+        "game": "Хоккей",
+        "slug": "19-12-2026-nyudzhersi-boston",
+        "page": "/hockey/19-12-2026-nyudzhersi-boston"
+      },
+      {
+        "home": "Флорида",
+        "away": "Калгари",
         "kickoff": "21:00",
         "league": "NHL",
         "game": "Хоккей",
-        "slug": "18-12-2026-ottava-chikago",
-        "page": "/hockey/18-12-2026-ottava-chikago"
+        "slug": "19-12-2026-florida-kalgari",
+        "page": "/hockey/19-12-2026-florida-kalgari"
+      },
+      {
+        "home": "Эдмонтон",
+        "away": "Юта",
+        "kickoff": "23:30",
+        "league": "NHL",
+        "game": "Хоккей",
+        "slug": "19-12-2026-edmonton-yuta",
+        "page": "/hockey/19-12-2026-edmonton-yuta"
       }
     ]
   },
   "esports": {
-    "date": "2026-12-18",
+    "date": "2026-12-19",
     "kind": "esports",
     "slug": "",
     "source": "api-football",
@@ -68,36 +152,36 @@
     "parlays": [],
     "matches": [
       {
-        "home": "DENDELE CS",
-        "away": "BARCA esports",
-        "kickoff": "01:00",
+        "home": "Lynn Vision Gaming",
+        "away": "DQZS",
+        "kickoff": "06:00",
         "league": "",
         "game": "CS2",
-        "slug": "liq-1797631200-DENDELE CS-BARCA esports"
+        "slug": "liq-1798167600-Lynn Vision Gaming-DQZS"
       },
       {
-        "home": "Lynn Vision Gaming",
-        "away": "100RA",
-        "kickoff": "07:00",
+        "home": "Natus Vincere Junior",
+        "away": "QUAZAR",
+        "kickoff": "14:30",
         "league": "",
         "game": "CS2",
-        "slug": "liq-1797652800-Lynn Vision Gaming-100RA"
+        "slug": "liq-1797766200-Natus Vincere Junior-QUAZAR"
+      },
+      {
+        "home": "EYEBALLERS",
+        "away": "Kappa Bar",
+        "kickoff": "16:00",
+        "league": "",
+        "game": "CS2",
+        "slug": "liq-1797685200-EYEBALLERS-Kappa Bar"
       },
       {
         "home": "IC Esports",
-        "away": "B8",
+        "away": "HEROIC",
         "kickoff": "18:30",
         "league": "",
         "game": "CS2",
-        "slug": "liq-1797607800-IC Esports-B8"
-      },
-      {
-        "home": "HEROIC",
-        "away": "WOPA Esport",
-        "kickoff": "18:30",
-        "league": "",
-        "game": "CS2",
-        "slug": "liq-1797607800-HEROIC-WOPA Esport"
+        "slug": "liq-1797694200-IC Esports-HEROIC"
       },
       {
         "home": "9z Team",
@@ -108,28 +192,12 @@
         "slug": "liq-1797696000-9z Team-LA FALCONETA"
       },
       {
-        "home": "WhiteBIT Academy",
-        "away": "SAW",
-        "kickoff": "21:00",
-        "league": "",
-        "game": "CS2",
-        "slug": "liq-1797616800-WhiteBIT Academy-SAW"
-      },
-      {
-        "home": "Magic",
-        "away": "Fnatic",
-        "kickoff": "21:00",
-        "league": "",
-        "game": "CS2",
-        "slug": "liq-1797616800-Magic-Fnatic"
-      },
-      {
         "home": "Alliance",
-        "away": "EYEBALLERS",
-        "kickoff": "22:30",
+        "away": "Johnny Speeds",
+        "kickoff": "20:00",
         "league": "",
         "game": "CS2",
-        "slug": "liq-1797622200-Alliance-EYEBALLERS"
+        "slug": "liq-1797699600-Alliance-Johnny Speeds"
       }
     ]
   }

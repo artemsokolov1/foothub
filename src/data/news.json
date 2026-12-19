@@ -1,36 +1,36 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "source": "Спорт-Экспресс",
   "items": [
     {
-      "title": "Агент Тюкавина заявил, что не предлагал «Галатасараю» купить нападающего",
-      "url": "https://www.sport-express.ru/football/rfpl/news/agent-tyukavina-zayavil-chto-ne-predlagal-galatasarayu-kupit-napadayuschego-2487670/",
+      "title": "Английский тренер Джонсон возглавил «Нью-Йорк Сити»",
+      "url": "https://www.sport-express.ru/football/mls/news/angliyskiy-trener-dzhonson-vozglavil-nyu-york-siti-2487906/",
+      "source": "Спорт-Экспресс",
+      "hours": 0.3
+    },
+    {
+      "title": "Источник: «Зениту» предложили нападающего сборной Эквадора Арройо",
+      "url": "https://www.sport-express.ru/football/rfpl/news/istochnik-zenitu-predlozhili-napadayuschego-sbornoy-ekvadora-arroyo-2487902/",
       "source": "Спорт-Экспресс",
       "hours": 0.5
     },
     {
-      "title": "Тимощук посоветовал Глушенкову ставить интересы «Зенита» выше личных",
-      "url": "https://www.sport-express.ru/football/rfpl/news/timoschuk-posovetoval-glushenkovu-stavit-interesy-zenita-vyshe-lichnyh-2487665/",
-      "source": "Спорт-Экспресс",
-      "hours": 0.8
-    },
-    {
-      "title": "Карасев удобен хозяевам, Левников — гостям. Кого чаще наказывают судьи РПЛ?",
-      "url": "https://www.sport-express.ru/football/rfpl/news/karasev-udoben-hozyaevam-levnikov-gostyam-kogo-chasche-nakazyvayut-sudi-rpl-2487652/",
+      "title": "«Ванкувер» обыграл «Нью-Инглэнд» и впервые в истории стал чемпионом МЛС",
+      "url": "https://www.sport-express.ru/football/mls/news/vankuver-nyu-inglend-schet-1-0-rezultat-finalnogo-matcha-mls-19-dekabrya-202-2487898/",
       "source": "Спорт-Экспресс",
       "hours": 1.0
     },
     {
-      "title": "УЕФА объявил претендентов на награды лучшим судьям года",
-      "url": "https://www.sport-express.ru/football/foreign/news/uefa-obyavil-pretendentov-na-nagrady-luchshim-sudyam-goda-2487661/",
+      "title": "«Нью-Йорк Сити» назначил Ли Джонсона главным тренером",
+      "url": "https://www.sport-express.ru/football/mls/news/nyu-york-siti-naznachil-li-dzhonsona-glavnym-trenerom-2487879/",
       "source": "Спорт-Экспресс",
-      "hours": 1.0
+      "hours": 4.4
     },
     {
-      "title": "Дортмундская «Боруссия» продлила контракт с Вальдемаром Антоном до 2030 года",
-      "url": "https://www.sport-express.ru/football/germany/news/dortmundskaya-borussiya-prodlila-kontrakt-s-valdemarom-antonom-do-2030-goda-2487651/",
+      "title": "Пипер: «Сразу понимали, что выездной матч против «Баварии» — одно из самых сложных испытаний»",
+      "url": "https://www.sport-express.ru/football/germany/news/piper-srazu-ponimali-chto-vyezdnoy-match-protiv-bavarii-odno-iz-samyh-slozhnyh-ispytaniy-2487870/",
       "source": "Спорт-Экспресс",
-      "hours": 1.7
+      "hours": 5.1
     }
   ]
 }
