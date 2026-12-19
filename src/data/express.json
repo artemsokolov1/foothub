@@ -152,12 +152,12 @@
     "parlays": [],
     "matches": [
       {
-        "home": "Lynn Vision Gaming",
-        "away": "DQZS",
-        "kickoff": "06:00",
+        "home": "FlyQuest",
+        "away": "BC.Game Esports",
+        "kickoff": "10:00",
         "league": "",
         "game": "CS2",
-        "slug": "liq-1798167600-Lynn Vision Gaming-DQZS"
+        "slug": "liq-1797750000-FlyQuest-BC.Game Esports"
       },
       {
         "home": "Natus Vincere Junior",
@@ -166,6 +166,14 @@
         "league": "",
         "game": "CS2",
         "slug": "liq-1797766200-Natus Vincere Junior-QUAZAR"
+      },
+      {
+        "home": "100RA",
+        "away": "Lynn Vision Gaming",
+        "kickoff": "14:45",
+        "league": "",
+        "game": "CS2",
+        "slug": "liq-1797680700-100RA-Lynn Vision Gaming"
       },
       {
         "home": "B8",
