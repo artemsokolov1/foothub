@@ -2,6 +2,15 @@
   "date": "2026-12-19",
   "items": [
     {
+      "match_id": "liq-1797681600-B8-HOTU",
+      "league": "CS2",
+      "home": "B8",
+      "away": "HOTU",
+      "start_time": 1797681600,
+      "format": "",
+      "kind": "csgo"
+    },
+    {
       "match_id": "liq-1797685200-EYEBALLERS-Kappa Bar",
       "league": "CS2",
       "home": "EYEBALLERS",
