@@ -2,24 +2,6 @@
   "date": "2026-12-19",
   "items": [
     {
-      "match_id": "liq-1797680700-100RA-Lynn Vision Gaming",
-      "league": "CS2",
-      "home": "100RA",
-      "away": "Lynn Vision Gaming",
-      "start_time": 1797680700,
-      "format": "",
-      "kind": "csgo"
-    },
-    {
-      "match_id": "liq-1797681600-B8-HOTU",
-      "league": "CS2",
-      "home": "B8",
-      "away": "HOTU",
-      "start_time": 1797681600,
-      "format": "",
-      "kind": "csgo"
-    },
-    {
       "match_id": "liq-1797685200-EYEBALLERS-Kappa Bar",
       "league": "CS2",
       "home": "EYEBALLERS",
@@ -70,6 +52,15 @@
       "home": "Natus Vincere Junior",
       "away": "QUAZAR",
       "start_time": 1797766200,
+      "format": "",
+      "kind": "csgo"
+    },
+    {
+      "match_id": "liq-1798167600-Lynn Vision Gaming-DQZS",
+      "league": "CS2",
+      "home": "Lynn Vision Gaming",
+      "away": "DQZS",
+      "start_time": 1798167600,
       "format": "",
       "kind": "csgo"
     }
