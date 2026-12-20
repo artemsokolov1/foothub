@@ -491,21 +491,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/19-11-2026-corinthians-botafogo</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://foothub.ru/football/19-11-2026-gremio-bahia</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://foothub.ru/football/19-11-2026-vascodagama-internacional</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://foothub.ru/football/19-12-2026-ac-milan-como</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -552,6 +537,46 @@
   </url>
   <url>
     <loc>https://foothub.ru/football/20-11-2026-saopaulo-fluminense</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://foothub.ru/football/20-12-2026-alav-s-elche-cf</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://foothub.ru/football/20-12-2026-arsenal-manchester-united</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://foothub.ru/football/20-12-2026-atalanta-bc-napoli</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://foothub.ru/football/20-12-2026-celta-vigo-atl-tico-madrid</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://foothub.ru/football/20-12-2026-fc-schalke-04-borussia-monchengladbach</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://foothub.ru/football/20-12-2026-genoa-udinese</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://foothub.ru/football/20-12-2026-getafe-levante</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://foothub.ru/football/20-12-2026-union-berlin-tsg-hoffenheim</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -806,21 +831,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/hockey/19-11-2026-barskazan-spartakmoscow</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://foothub.ru/hockey/19-11-2026-magnitogorsk-tractorchelyabinsk</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://foothub.ru/hockey/19-11-2026-niznekamsk-skastpetersburg</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://foothub.ru/hockey/19-12-2026-edmonton-yuta</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -832,6 +842,16 @@
   </url>
   <url>
     <loc>https://foothub.ru/hockey/19-12-2026-nyudzhersi-boston</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://foothub.ru/hockey/20-12-2026-boston-filadelfiya</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://foothub.ru/hockey/20-12-2026-chikago-ottava</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>

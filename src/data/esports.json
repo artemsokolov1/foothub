@@ -1,48 +1,21 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "items": [
-    {
-      "match_id": "liq-1797685200-EYEBALLERS-Kappa Bar",
-      "league": "CS2",
-      "home": "EYEBALLERS",
-      "away": "Kappa Bar",
-      "start_time": 1797685200,
-      "format": "",
-      "kind": "csgo"
-    },
-    {
-      "match_id": "liq-1797694200-IC Esports-HEROIC",
-      "league": "CS2",
-      "home": "IC Esports",
-      "away": "HEROIC",
-      "start_time": 1797694200,
-      "format": "",
-      "kind": "csgo"
-    },
-    {
-      "match_id": "liq-1797696000-9z Team-LA FALCONETA",
-      "league": "CS2",
-      "home": "9z Team",
-      "away": "LA FALCONETA",
-      "start_time": 1797696000,
-      "format": "",
-      "kind": "csgo"
-    },
-    {
-      "match_id": "liq-1797699600-Alliance-Johnny Speeds",
-      "league": "CS2",
-      "home": "Alliance",
-      "away": "Johnny Speeds",
-      "start_time": 1797699600,
-      "format": "",
-      "kind": "csgo"
-    },
     {
       "match_id": "liq-1797750000-FlyQuest-BC.Game Esports",
       "league": "CS2",
       "home": "FlyQuest",
       "away": "BC.Game Esports",
       "start_time": 1797750000,
+      "format": "",
+      "kind": "csgo"
+    },
+    {
+      "match_id": "liq-1797764400-IC Esports-B8",
+      "league": "CS2",
+      "home": "IC Esports",
+      "away": "B8",
+      "start_time": 1797764400,
       "format": "",
       "kind": "csgo"
     },
@@ -61,6 +34,15 @@
       "home": "Lynn Vision Gaming",
       "away": "DQZS",
       "start_time": 1798167600,
+      "format": "",
+      "kind": "csgo"
+    },
+    {
+      "match_id": "liq-1798210800-Team Nemesis-Young27",
+      "league": "CS2",
+      "home": "Team Nemesis",
+      "away": "Young27",
+      "start_time": 1798210800,
       "format": "",
       "kind": "csgo"
     }
