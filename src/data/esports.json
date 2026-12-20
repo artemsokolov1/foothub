@@ -2,29 +2,11 @@
   "date": "2026-12-20",
   "items": [
     {
-      "match_id": "liq-1797760800-TYLOO-BC.Game Esports",
-      "league": "CS2",
-      "home": "TYLOO",
-      "away": "BC.Game Esports",
-      "start_time": 1797760800,
-      "format": "",
-      "kind": "csgo"
-    },
-    {
-      "match_id": "liq-1797764400-IC Esports-B8",
+      "match_id": "liq-1797775200-IC Esports-B8",
       "league": "CS2",
       "home": "IC Esports",
       "away": "B8",
-      "start_time": 1797764400,
-      "format": "",
-      "kind": "csgo"
-    },
-    {
-      "match_id": "liq-1797766200-Natus Vincere Junior-QUAZAR",
-      "league": "CS2",
-      "home": "Natus Vincere Junior",
-      "away": "QUAZAR",
-      "start_time": 1797766200,
+      "start_time": 1797775200,
       "format": "",
       "kind": "csgo"
     },
