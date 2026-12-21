@@ -3,34 +3,34 @@
   "source": "Спорт-Экспресс",
   "items": [
     {
-      "title": "Орлов: «Глушенкова не перевоспитать. Ну какая ему Европа!»",
-      "url": "https://www.sport-express.ru/football/rfpl/news/orlov-glushenkova-ne-perevospitat-nu-kakaya-emu-evropa-2488574/",
+      "title": "Романо сообщил о переходе Ришарлисона из «Тоттенхэма» в «Трабзонспор»",
+      "url": "https://www.sport-express.ru/football/turkey/news/romano-soobschil-o-perehode-risharlisona-iz-tottenhema-v-trabzonspor-2488584/",
       "source": "Спорт-Экспресс",
-      "hours": 0.6
+      "hours": 0.2
     },
     {
-      "title": "Месси о победе на ЧМ-2022: «Это был главный подарок, который я мог сделать отцу»",
-      "url": "https://www.sport-express.ru/football/world/2022/news/messi-o-pobede-na-chm-2022-eto-byl-glavnyy-podarok-kotoryy-ya-mog-sdelat-otcu-2488571/",
+      "title": "Орлов: «Мантуан вообще не защитник! Денисов вряд ли усилит «Зенит»",
+      "url": "https://www.sport-express.ru/football/rfpl/news/orlov-mantuan-voobsche-ne-zaschitnik-denisov-vryad-li-usilit-zenit-2488580/",
+      "source": "Спорт-Экспресс",
+      "hours": 0.4
+    },
+    {
+      "title": "Источник: несколько клубов АПЛ планируют подать совместную жалобу на судейство и ВАР",
+      "url": "https://www.sport-express.ru/football/england/news/istochnik-neskolko-klubov-apl-planiruyut-podat-sovmestnuyu-zhalobu-na-sudeystvo-i-var-2488579/",
+      "source": "Спорт-Экспресс",
+      "hours": 0.4
+    },
+    {
+      "title": "Орлов: «Аршавин был похитрее Глушенкова! Это же ленинградский парень»",
+      "url": "https://www.sport-express.ru/football/rfpl/news/orlov-arshavin-byl-pohitree-glushenkova-eto-zhe-leningradskiy-paren-2488578/",
+      "source": "Спорт-Экспресс",
+      "hours": 0.7
+    },
+    {
+      "title": "Мать бывшего футболиста «Зенита» Аршавина стала жертвой мошенников",
+      "url": "https://www.sport-express.ru/football/rfpl/news/mat-byvshego-futbolista-zenita-arshavina-stala-zhertvoy-moshennikov-2488575/",
       "source": "Спорт-Экспресс",
       "hours": 0.8
-    },
-    {
-      "title": "Орлов: «Глушенков ярче Барко! Максим разнообразнее и эффективнее»",
-      "url": "https://www.sport-express.ru/football/rfpl/news/orlov-glushenkov-yarche-barko-maksim-raznoobraznee-i-effektivnee-2488567/",
-      "source": "Спорт-Экспресс",
-      "hours": 0.9
-    },
-    {
-      "title": "В «Ростове» сообщили, что не ведут переговоры со «Спартаком» по поводу Мелехина",
-      "url": "https://www.sport-express.ru/football/rfpl/news/v-rostove-soobschili-chto-ne-vedut-peregovory-so-spartakom-po-povodu-melehina-2488564/",
-      "source": "Спорт-Экспресс",
-      "hours": 1.2
-    },
-    {
-      "title": "Орлов: «Один Головин не сделает «Спартак» главным претендентом на чемпионство»",
-      "url": "https://www.sport-express.ru/football/rfpl/news/orlov-odin-golovin-ne-sdelaet-spartak-glavnym-pretendentom-na-chempionstvo-2488566/",
-      "source": "Спорт-Экспресс",
-      "hours": 1.2
     }
   ]
 }
