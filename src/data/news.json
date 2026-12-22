@@ -3,34 +3,34 @@
   "source": "Спорт-Экспресс",
   "items": [
     {
-      "title": "Президент «Лацио» Лотито перед матчем за Суперкубок Италии: «Цели не объявляют — их просто достигают»",
-      "url": "https://www.sport-express.ru/football/italy/news/prezident-lacio-lotito-pered-matchem-za-superkubok-italii-celi-ne-obyavlyayut-ih-prosto-dostigayut-2488814/",
+      "title": "Дегтярев: «РФС пора задуматься о дорожной карте возможного перехода в Азию»",
+      "url": "https://www.sport-express.ru/football/rusteam/news/mihail-degtyarev-rfs-pora-zadumatsya-o-dorozhnoy-karte-vozmozhnogo-perehoda-v-aziyu-2488857/",
       "source": "Спорт-Экспресс",
-      "hours": 0.1
+      "hours": 0.2
     },
     {
-      "title": "Caughtoffside: «Арсенал» и «Манчестер Сити» претендуют на защитника «Фейеноорда» Рида",
-      "url": "https://www.sport-express.ru/football/transfers/news/caughtoffside-arsenal-i-manchester-siti-pretenduyut-na-zaschitnika-feyenoorda-rida-2488808/",
+      "title": "Свищев призвал Чеферина перейти от слов к делу после заявления об отстранении российских спортсменов",
+      "url": "https://www.sport-express.ru/football/euro/news/svischev-prizval-cheferina-pereyti-ot-slov-k-delu-posle-zayavleniya-ob-otstranenii-rossiyskih-sportsmenov-2488856/",
+      "source": "Спорт-Экспресс",
+      "hours": 0.3
+    },
+    {
+      "title": "Алонсо ответил Невиллу, который назвал игроков «Челси» наивными и незрелыми",
+      "url": "https://www.sport-express.ru/football/england/news/alonso-otvetil-nevillu-kotoryy-nazval-igrokov-chelsi-naivnymi-i-nezrelymi-2488851/",
       "source": "Спорт-Экспресс",
       "hours": 0.6
     },
     {
-      "title": "Источник: «Арсенал» заинтересован в полузащитнике «Порту» Фрохольдте",
-      "url": "https://www.sport-express.ru/football/transfers/news/istochnik-arsenal-zainteresovan-v-poluzaschitnike-portu-froholdte-2488796/",
+      "title": "В «Ростове» рассказали о планах на зимнее трансферное окно",
+      "url": "https://www.sport-express.ru/football/rfpl/news/v-rostove-rasskazali-o-planah-na-zimnee-transfernoe-okno-2488849/",
       "source": "Спорт-Экспресс",
-      "hours": 1.7
+      "hours": 1.0
     },
     {
-      "title": "ESPN: «Барселона» в 2027 году снова переедет на Олимпийский стадион из-за установки крыши на «Камп Ноу»",
-      "url": "https://www.sport-express.ru/football/spain/news/espn-barselona-v-2027-godu-snova-pereedet-na-olimpiyskiy-stadion-iz-za-ustanovki-kryshi-na-kamp-nou-2488794/",
+      "title": "Sport.es: «Барселоне» может потребоваться 300 миллионов евро на переход Холанна",
+      "url": "https://www.sport-express.ru/football/spain/news/barselone-mozhet-potrebovatsya-300-millionov-evro-na-perehod-holanna-2488847/",
       "source": "Спорт-Экспресс",
-      "hours": 1.8
-    },
-    {
-      "title": "Жереми Доку оштрафовали за превышение скорости в Англии",
-      "url": "https://www.sport-express.ru/football/england/news/napadayuschego-manchester-siti-zheremi-doku-oshtrafovali-za-prevyshenie-skorosti-v-anglii-2488793/",
-      "source": "Спорт-Экспресс",
-      "hours": 2.0
+      "hours": 1.3
     }
   ]
 }
