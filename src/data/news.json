@@ -3,34 +3,34 @@
   "source": "Спорт-Экспресс",
   "items": [
     {
+      "title": "Геркус: «Россия нужна Азиатской конфедерации, мы сделаем ее сильнее. УЕФА мы не нужны»",
+      "url": "https://www.sport-express.ru/football/rusteam/news/gerkus-rossiya-nuzhna-aziatskoy-konfederacii-my-sdelaem-ee-silnee-uefa-my-ne-nuzhny-2488898/",
+      "source": "Спорт-Экспресс",
+      "hours": 0.5
+    },
+    {
+      "title": "«Динамо» предлагает за Костова 12 миллионов евро и еще 2 — бонусами",
+      "url": "https://www.sport-express.ru/football/transfers/news/dinamo-predlagaet-za-kostova-12-millionov-evro-i-esche-2-bonusami-2488899/",
+      "source": "Спорт-Экспресс",
+      "hours": 0.6
+    },
+    {
+      "title": "Бердыев озвучил задачу от руководства «Локомотива» на весеннюю часть сезона РПЛ",
+      "url": "https://www.sport-express.ru/football/rfpl/news/berdyev-ozvuchil-zadachu-ot-rukovodstva-lokomotiva-na-vesennyuyu-chast-sezona-rpl-2488897/",
+      "source": "Спорт-Экспресс",
+      "hours": 0.7
+    },
+    {
+      "title": "Бердыев о назначении в «Локомотив»: «Президент «Турана» сдержал слово отпустить меня в случае возникновения серьезного предложения из России»",
+      "url": "https://www.sport-express.ru/football/rfpl/news/kurban-berdyev-rasskazal-podrobnosti-naznacheniya-v-lokomotiv-2488895/",
+      "source": "Спорт-Экспресс",
+      "hours": 0.9
+    },
+    {
       "title": "Семин о переходе РФС в Азию: «Как можно участвовать в чемпионате Азии, если ФИФА принимает решение по допуску?»",
       "url": "https://www.sport-express.ru/football/rusteam/news/semin-o-perehode-rfs-v-aziyu-kak-mozhno-uchastvovat-v-chempionate-azii-esli-fifa-prinimaet-reshenie-po-dopusku-2488892/",
       "source": "Спорт-Экспресс",
-      "hours": 0.2
-    },
-    {
-      "title": "Агент Азмуна: «Мы предложили Сердара ЦСКА»",
-      "url": "https://www.sport-express.ru/football/rfpl/news/agent-azmuna-my-predlozhili-serdara-cska-2488891/",
-      "source": "Спорт-Экспресс",
-      "hours": 0.3
-    },
-    {
-      "title": "«Црвена Звезда» не рассматривает продажу Костова. «Динамо» сделало предложение сербам",
-      "url": "https://www.sport-express.ru/football/transfers/news/crvena-zvezda-ne-rassmatrivaet-prodazhu-kostova-dinamo-sdelalo-predlozhenie-serbam-2488889/",
-      "source": "Спорт-Экспресс",
-      "hours": 0.5
-    },
-    {
-      "title": "Головин возглавил рейтинг игроков «Монако» по оценкам Nice-Matin с начала сезона",
-      "url": "https://www.sport-express.ru/football/france/news/golovin-vozglavil-reyting-igrokov-monako-po-ocenkam-nice-matin-s-nachala-sezona-2488888/",
-      "source": "Спорт-Экспресс",
-      "hours": 0.5
-    },
-    {
-      "title": "Источник: Ханси Флик попросил «Барселону» сделать все для покупки защитника «Сити» Гвардиола",
-      "url": "https://www.sport-express.ru/football/spain/news/hansi-flik-poprosil-barselonu-sdelat-vse-dlya-pokupki-zaschitnika-siti-yoshko-gvardiola-2488885/",
-      "source": "Спорт-Экспресс",
-      "hours": 0.8
+      "hours": 1.1
     }
   ]
 }
