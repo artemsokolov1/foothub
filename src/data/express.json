@@ -22,25 +22,119 @@
     "date": "2026-12-23",
     "kind": "esports",
     "slug": "",
-    "source": "api-football",
+    "source": "esports",
     "source_url": "",
     "parlays": [],
     "matches": [
       {
+        "home": "Rostikfacekid Club",
+        "away": "Stray Club",
+        "game": "Dota 2",
+        "kickoff": "22:00",
+        "startTime": 1798052400,
+        "league": "WINLINE Star Series Season 5",
+        "format": "Bo3",
+        "source": "Liquipedia",
+        "slug": "dota-1798052400-Rostikfacekid Club-Stray Club"
+      },
+      {
+        "home": "Cooman Club",
+        "away": "Rostik999 Club",
+        "game": "Dota 2",
+        "kickoff": "22:00",
+        "startTime": 1798052400,
+        "league": "WINLINE Star Series Season 5",
+        "format": "Bo3",
+        "source": "Liquipedia",
+        "slug": "dota-1798052400-Cooman Club-Rostik999 Club"
+      },
+      {
+        "home": "Team Spirit Academy",
+        "away": "4Pirates",
+        "game": "Dota 2",
+        "kickoff": "11:00",
+        "startTime": 1798099200,
+        "league": "CIS Battle 5",
+        "format": "Bo3",
+        "source": "Liquipedia",
+        "slug": "dota-1798099200-Team Spirit Academy-4Pirates"
+      },
+      {
+        "home": "RISE",
+        "away": "V",
+        "game": "Dota 2",
+        "kickoff": "13:00",
+        "startTime": 1798106400,
+        "league": "EPL Masters IV",
+        "format": "Bo3",
+        "source": "Liquipedia",
+        "slug": "dota-1798106400-RISE-V"
+      },
+      {
+        "home": "Yellow Submarine",
+        "away": "4Pirates",
+        "game": "Dota 2",
+        "kickoff": "14:00",
+        "startTime": 1798110000,
+        "league": "CIS Battle 5",
+        "format": "Bo3",
+        "source": "Liquipedia",
+        "slug": "dota-1798110000-Yellow Submarine-4Pirates"
+      },
+      {
+        "home": "LEGION",
+        "away": "Yellow Submarine",
+        "game": "Dota 2",
+        "kickoff": "16:00",
+        "startTime": 1798117200,
+        "league": "EPL Masters IV",
+        "format": "Bo3",
+        "source": "Liquipedia",
+        "slug": "dota-1798117200-LEGION-Yellow Submarine"
+      },
+      {
+        "home": "GPK Club",
+        "away": "Rostikfacekid Club",
+        "game": "Dota 2",
+        "kickoff": "16:00",
+        "startTime": 1798117200,
+        "league": "WINLINE Star Series Season 5",
+        "format": "Bo3",
+        "source": "Liquipedia",
+        "slug": "dota-1798117200-GPK Club-Rostikfacekid Club"
+      },
+      {
+        "home": "Koma Club",
+        "away": "Cooman Club",
+        "game": "Dota 2",
+        "kickoff": "16:00",
+        "startTime": 1798117200,
+        "league": "WINLINE Star Series Season 5",
+        "format": "Bo3",
+        "source": "Liquipedia",
+        "slug": "dota-1798117200-Koma Club-Cooman Club"
+      },
+      {
         "home": "Lynn Vision Gaming",
         "away": "DQZS",
-        "kickoff": "06:00",
-        "league": "",
         "game": "CS2",
-        "slug": "liq-1798167600-Lynn Vision Gaming-DQZS"
+        "kickoff": "06:00",
+        "startTime": 1798167600,
+        "league": "VOID Masters 2026",
+        "format": "Bo3",
+        "source": "Liquipedia",
+        "slug": "cs2-1798167600-Lynn Vision Gaming-DQZS"
       },
       {
         "home": "Team Nemesis",
         "away": "Young27",
-        "kickoff": "18:00",
-        "league": "",
         "game": "CS2",
-        "slug": "liq-1798210800-Team Nemesis-Young27"
+        "kickoff": "18:00",
+        "startTime": 1798210800,
+        "league": "CyberClash Season 3",
+        "format": "Bo3",
+        "source": "Liquipedia",
+        "slug": "cs2-1798210800-Team Nemesis-Young27"
       }
     ]
   }

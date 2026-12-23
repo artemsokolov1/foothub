@@ -4,6 +4,7 @@ import { motion } from "framer-motion";
  * Обычные матчи дня с витрины stavka — отдельно от экспресса.
  */
 function kickoffMinutes(match) {
+  if (match.startTime) return match.startTime / 60;
   const text = String(match?.kickoff || "");
   const [hours, minutes] = text.replace(".", ":").split(":");
   const hour = Number.parseInt(hours, 10);
@@ -41,9 +42,17 @@ export default function MatchesOfDay({ matches, title = "Матчи дня" }) {
                 <p className="text-[10px] font-bold tracking-widest text-neon uppercase">
                   {match.game || "Матч"}
                   {match.league ? ` · ${match.league}` : ""}
+                  {match.format ? ` · ${match.format}` : ""}
                 </p>
                 {match.kickoff ? (
                   <span className="shrink-0 text-xs font-semibold text-white/40">
+                    {match.startTime && (
+                      <span className="block text-right text-white/80">
+                        {new Date(match.startTime * 1000).toLocaleDateString("ru-RU", {
+                          day: "numeric", month: "short", timeZone: "Europe/Moscow",
+                        })}
+                      </span>
+                    )}
                     {match.kickoff} МСК
                   </span>
                 ) : null}

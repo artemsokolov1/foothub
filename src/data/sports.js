@@ -19,6 +19,6 @@ export const SPORTS = [
     path: "/esports",
     title: "Киберспорт",
     accent: "CS2 и Dota",
-    blurb: "Топовые матчи CS2 и Dota. Ролики по киберу пока не собираем.",
+    blurb: "Расписание CS2 и Dota 2 на ближайшие семь дней.",
   },
 ];

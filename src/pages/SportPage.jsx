@@ -1,4 +1,4 @@
-import { useEffect } from "react";
+import { useEffect, useState } from "react";
 import { motion } from "framer-motion";
 import { Link, Navigate } from "react-router-dom";
 import ExpressOfDay, { formatDate, sportBlock } from "../components/ExpressOfDay";
@@ -24,11 +24,11 @@ const COPY = {
     empty: "Хоккейных матчей и экспресса на сегодня пока нет. Как появятся — страница обновится сама.",
   },
   esports: {
-    badge: "CS2 и Dota",
+    badge: "CS2 и Dota 2",
     title: "Киберспорт",
-    accent: "сегодня",
-    lead: "Матчи дня и экспресс.",
-    empty: "Киберматчей на сегодня пока нет. Как появятся — страница обновится сама.",
+    accent: "на неделе",
+    lead: "Ближайшие матчи CS2 и Dota 2. Время московское.",
+    empty: "В ближайшие семь дней пока нет подтверждённых встреч. Расписание обновляется автоматически.",
   },
 };
 
@@ -38,7 +38,15 @@ export default function SportPage({ kind }) {
   const meta = COPY[kind];
   const data = sportBlock(kind);
   const parlays = Array.isArray(data.parlays) ? data.parlays : [];
-  const matches = Array.isArray(data.matches) ? data.matches : [];
+  const cyber = kind === "esports";
+  const [now, setNow] = useState(Date.now);
+  useEffect(() => {
+    if (!cyber) return;
+    const timer = setInterval(() => setNow(Date.now()), 60000);
+    return () => clearInterval(timer);
+  }, [cyber]);
+  const matches = (Array.isArray(data.matches) ? data.matches : [])
+    .filter((m) => !cyber || m.startTime * 1000 > now);
   const dateLabel = formatDate(data.date);
 
   useEffect(() => {
@@ -84,12 +92,26 @@ export default function SportPage({ kind }) {
           >
             {meta.lead}
           </motion.p>
-          {dateLabel ? (
+          {dateLabel && !cyber ? (
             <p className="mt-3 text-sm font-semibold text-white/40">на {dateLabel}</p>
           ) : null}
         </section>
 
-        <MatchesOfDay matches={matches} />
+        {cyber ? (
+          <>
+            {["CS2", "Dota 2"].map((game) => (
+              <MatchesOfDay key={game} title={game} matches={matches.filter((m) => m.game === game)} />
+            ))}
+            {matches.length > 0 && (
+              <p className="mx-auto max-w-6xl px-4 pb-8 text-sm text-white/60 sm:px-6">
+                Источники расписания · {" "}
+                <a className="underline" href="https://liquipedia.net/counterstrike/Liquipedia:Matches">Liquipedia CS2</a>
+                {" · "}<a className="underline" href="https://liquipedia.net/dota2/Liquipedia:Matches">Liquipedia Dota 2</a>
+                {matches.some((m) => m.source === "stavka") && " · Ставка ТВ"}
+              </p>
+            )}
+          </>
+        ) : <MatchesOfDay matches={matches} />}
         {parlays.length ? (
           <ExpressOfDay data={data} kicker="Экспресс" accent="дня" />
         ) : null}
