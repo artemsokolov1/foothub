@@ -2,15 +2,6 @@
   "date": "2026-12-23",
   "items": [
     {
-      "match_id": "liq-1798016400-Fire Flux Esports-Natus Vincere Junior",
-      "league": "CS2",
-      "home": "Fire Flux Esports",
-      "away": "Natus Vincere Junior",
-      "start_time": 1798016400,
-      "format": "",
-      "kind": "csgo"
-    },
-    {
       "match_id": "liq-1798167600-Lynn Vision Gaming-DQZS",
       "league": "CS2",
       "home": "Lynn Vision Gaming",
