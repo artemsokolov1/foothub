@@ -581,36 +581,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/22-11-2026-acmilan-frosinone</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://foothub.ru/football/22-11-2026-atalanta-inter</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://foothub.ru/football/22-11-2026-getafe-atleticomadrid</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://foothub.ru/football/22-11-2026-lorient-rennes</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://foothub.ru/football/22-11-2026-marseille-lemans</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://foothub.ru/football/22-11-2026-werderbremen-hamburgersv</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://foothub.ru/football/23-11-2026-internacional-vitoria</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>

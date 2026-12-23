@@ -1,36 +1,36 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "source": "Спорт-Экспресс",
   "items": [
     {
-      "title": "Геркус: «Россия нужна Азиатской конфедерации, мы сделаем ее сильнее. УЕФА мы не нужны»",
-      "url": "https://www.sport-express.ru/football/rusteam/news/gerkus-rossiya-nuzhna-aziatskoy-konfederacii-my-sdelaem-ee-silnee-uefa-my-ne-nuzhny-2488898/",
+      "title": "Талалаев: «Футбол «Балтики» часто называют простым. Я бы заменил «простоту» на «эффективность»",
+      "url": "https://www.sport-express.ru/football/rfpl/news/talalaev-futbol-baltiki-chasto-nazyvayut-prostym-ya-by-zamenil-prostotu-na-effektivnost-2489125/",
+      "source": "Спорт-Экспресс",
+      "hours": 0.2
+    },
+    {
+      "title": "Талалаев: «В профессиональном плане победа над «Динамо» особенно дорога»",
+      "url": "https://www.sport-express.ru/football/rfpl/news/talalaev-v-professionalnom-plane-pobeda-nad-dinamo-osobenno-doroga-2489120/",
       "source": "Спорт-Экспресс",
       "hours": 0.5
     },
     {
-      "title": "«Динамо» предлагает за Костова 12 миллионов евро и еще 2 — бонусами",
-      "url": "https://www.sport-express.ru/football/transfers/news/dinamo-predlagaet-za-kostova-12-millionov-evro-i-esche-2-bonusami-2488899/",
-      "source": "Спорт-Экспресс",
-      "hours": 0.6
-    },
-    {
-      "title": "Бердыев озвучил задачу от руководства «Локомотива» на весеннюю часть сезона РПЛ",
-      "url": "https://www.sport-express.ru/football/rfpl/news/berdyev-ozvuchil-zadachu-ot-rukovodstva-lokomotiva-na-vesennyuyu-chast-sezona-rpl-2488897/",
+      "title": "Талалаев: «Некоторые называют меня неудобным тренером. А я просто требую одинаковой отдачи от всех»",
+      "url": "https://www.sport-express.ru/football/rfpl/news/talalaev-nekotorye-nazyvayut-menya-neudobnym-trenerom-a-ya-prosto-trebuyu-odinakovoy-otdachi-ot-vseh-2489116/",
       "source": "Спорт-Экспресс",
       "hours": 0.7
     },
     {
-      "title": "Бердыев о назначении в «Локомотив»: «Президент «Турана» сдержал слово отпустить меня в случае возникновения серьезного предложения из России»",
-      "url": "https://www.sport-express.ru/football/rfpl/news/kurban-berdyev-rasskazal-podrobnosti-naznacheniya-v-lokomotiv-2488895/",
+      "title": "Талалаев: «Хиль на прежний уровень пока так и не вышел»",
+      "url": "https://www.sport-express.ru/football/rfpl/news/talalaev-hil-na-prezhniy-uroven-poka-tak-i-ne-vyshel-2489114/",
       "source": "Спорт-Экспресс",
-      "hours": 0.9
+      "hours": 1.0
     },
     {
-      "title": "Семин о переходе РФС в Азию: «Как можно участвовать в чемпионате Азии, если ФИФА принимает решение по допуску?»",
-      "url": "https://www.sport-express.ru/football/rusteam/news/semin-o-perehode-rfs-v-aziyu-kak-mozhno-uchastvovat-v-chempionate-azii-esli-fifa-prinimaet-reshenie-po-dopusku-2488892/",
+      "title": "Талалаев: «После ухода Андраде, Титкова и Бориско «Балтике» не хватает лидера»",
+      "url": "https://www.sport-express.ru/football/rfpl/news/talalaev-posle-uhoda-andrade-titkova-i-borisko-baltike-ne-hvataet-lidera-2489111/",
       "source": "Спорт-Экспресс",
-      "hours": 1.1
+      "hours": 1.2
     }
   ]
 }
