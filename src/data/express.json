@@ -27,28 +27,6 @@
     "parlays": [],
     "matches": [
       {
-        "home": "Rostikfacekid Club",
-        "away": "Stray Club",
-        "game": "Dota 2",
-        "kickoff": "22:00",
-        "startTime": 1798052400,
-        "league": "WINLINE Star Series Season 5",
-        "format": "Bo3",
-        "source": "Liquipedia",
-        "slug": "dota-1798052400-Rostikfacekid Club-Stray Club"
-      },
-      {
-        "home": "Cooman Club",
-        "away": "Rostik999 Club",
-        "game": "Dota 2",
-        "kickoff": "22:00",
-        "startTime": 1798052400,
-        "league": "WINLINE Star Series Season 5",
-        "format": "Bo3",
-        "source": "Liquipedia",
-        "slug": "dota-1798052400-Cooman Club-Rostik999 Club"
-      },
-      {
         "home": "Team Spirit Academy",
         "away": "4Pirates",
         "game": "Dota 2",
@@ -113,6 +91,28 @@
         "format": "Bo3",
         "source": "Liquipedia",
         "slug": "dota-1798117200-Koma Club-Cooman Club"
+      },
+      {
+        "home": "MODUS",
+        "away": "ggsel",
+        "game": "Dota 2",
+        "kickoff": "17:00",
+        "startTime": 1798120800,
+        "league": "CIS Battle 5",
+        "format": "Bo3",
+        "source": "Liquipedia",
+        "slug": "dota-1798120800-MODUS-ggsel"
+      },
+      {
+        "home": "Froglings",
+        "away": "Kalmychata",
+        "game": "Dota 2",
+        "kickoff": "19:00",
+        "startTime": 1798128000,
+        "league": "EPL Masters IV",
+        "format": "Bo3",
+        "source": "Liquipedia",
+        "slug": "dota-1798128000-Froglings-Kalmychata"
       },
       {
         "home": "Lynn Vision Gaming",

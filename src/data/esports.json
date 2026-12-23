@@ -2,30 +2,6 @@
   "date": "2026-12-23",
   "items": [
     {
-      "match_id": "dota-1798052400-Rostikfacekid Club-Stray Club",
-      "start_time": 1798052400,
-      "home": "Rostikfacekid Club",
-      "away": "Stray Club",
-      "league": "WINLINE Star Series Season 5",
-      "format": "Bo3",
-      "source": "Liquipedia",
-      "radiant": "Rostikfacekid Club",
-      "dire": "Stray Club",
-      "kind": "dota2"
-    },
-    {
-      "match_id": "dota-1798052400-Cooman Club-Rostik999 Club",
-      "start_time": 1798052400,
-      "home": "Cooman Club",
-      "away": "Rostik999 Club",
-      "league": "WINLINE Star Series Season 5",
-      "format": "Bo3",
-      "source": "Liquipedia",
-      "radiant": "Cooman Club",
-      "dire": "Rostik999 Club",
-      "kind": "dota2"
-    },
-    {
       "match_id": "dota-1798099200-Team Spirit Academy-4Pirates",
       "start_time": 1798099200,
       "home": "Team Spirit Academy",
@@ -95,6 +71,30 @@
       "source": "Liquipedia",
       "radiant": "Koma Club",
       "dire": "Cooman Club",
+      "kind": "dota2"
+    },
+    {
+      "match_id": "dota-1798120800-MODUS-ggsel",
+      "start_time": 1798120800,
+      "home": "MODUS",
+      "away": "ggsel",
+      "league": "CIS Battle 5",
+      "format": "Bo3",
+      "source": "Liquipedia",
+      "radiant": "MODUS",
+      "dire": "ggsel",
+      "kind": "dota2"
+    },
+    {
+      "match_id": "dota-1798128000-Froglings-Kalmychata",
+      "start_time": 1798128000,
+      "home": "Froglings",
+      "away": "Kalmychata",
+      "league": "EPL Masters IV",
+      "format": "Bo3",
+      "source": "Liquipedia",
+      "radiant": "Froglings",
+      "dire": "Kalmychata",
       "kind": "dota2"
     },
     {
