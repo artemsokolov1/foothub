@@ -2,18 +2,6 @@
   "date": "2026-12-24",
   "items": [
     {
-      "match_id": "dota-1798099200-Team Spirit Academy-4Pirates",
-      "start_time": 1798099200,
-      "home": "Team Spirit Academy",
-      "away": "4Pirates",
-      "league": "CIS Battle 5",
-      "format": "Bo3",
-      "source": "Liquipedia",
-      "radiant": "Team Spirit Academy",
-      "dire": "4Pirates",
-      "kind": "dota2"
-    },
-    {
       "match_id": "dota-1798106400-RISE-V",
       "start_time": 1798106400,
       "home": "RISE",
@@ -95,6 +83,18 @@
       "source": "Liquipedia",
       "radiant": "Froglings",
       "dire": "Kalmychata",
+      "kind": "dota2"
+    },
+    {
+      "match_id": "dota-1798128000-GPK Club-Stray Club",
+      "start_time": 1798128000,
+      "home": "GPK Club",
+      "away": "Stray Club",
+      "league": "WINLINE Star Series Season 5",
+      "format": "Bo3",
+      "source": "Liquipedia",
+      "radiant": "GPK Club",
+      "dire": "Stray Club",
       "kind": "dota2"
     },
     {

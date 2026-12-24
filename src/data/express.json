@@ -27,17 +27,6 @@
     "parlays": [],
     "matches": [
       {
-        "home": "Team Spirit Academy",
-        "away": "4Pirates",
-        "game": "Dota 2",
-        "kickoff": "11:00",
-        "startTime": 1798099200,
-        "league": "CIS Battle 5",
-        "format": "Bo3",
-        "source": "Liquipedia",
-        "slug": "dota-1798099200-Team Spirit Academy-4Pirates"
-      },
-      {
         "home": "RISE",
         "away": "V",
         "game": "Dota 2",
@@ -113,6 +102,17 @@
         "format": "Bo3",
         "source": "Liquipedia",
         "slug": "dota-1798128000-Froglings-Kalmychata"
+      },
+      {
+        "home": "GPK Club",
+        "away": "Stray Club",
+        "game": "Dota 2",
+        "kickoff": "19:00",
+        "startTime": 1798128000,
+        "league": "WINLINE Star Series Season 5",
+        "format": "Bo3",
+        "source": "Liquipedia",
+        "slug": "dota-1798128000-GPK Club-Stray Club"
       },
       {
         "home": "Lynn Vision Gaming",
