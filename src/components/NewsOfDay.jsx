@@ -1,4 +1,5 @@
 import { motion } from "framer-motion";
+import { moscowDate, useClock } from "../moscow";
 import news from "../data/news.json";
 
 /**
@@ -9,6 +10,7 @@ import news from "../data/news.json";
  * их своими словами мы не будем, а отдавать без ссылки нечестно.
  */
 export default function NewsOfDay({ limit = 6 }) {
+  if (news?.date !== moscowDate(useClock())) return null;
   const items = Array.isArray(news?.items) ? news.items.slice(0, limit) : [];
   if (!items.length) return null;
 

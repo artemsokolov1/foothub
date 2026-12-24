@@ -7,21 +7,21 @@ import Header from "../components/Header";
 import MatchesOfDay from "../components/MatchesOfDay";
 import NewsOfDay from "../components/NewsOfDay";
 
+import { moscowDate, useClock } from "../moscow";
+
 const COPY = {
   football: {
     badge: "Футбол",
     title: "Футбол",
     accent: "сегодня",
-    lead: "Матчи дня и экспресс.",
-    empty: "Футбольных матчей на сегодня пока нет. Как появятся — страница обновится сама.",
+    lead: "Расписание матчей по московскому времени.",
   },
   hockey: {
     // Не «КХЛ»: раздел не ограничен одной лигой — НХЛ и другие тоже.
     badge: "Хоккей",
     title: "Хоккей",
     accent: "сегодня",
-    lead: "Матчи дня и экспресс.",
-    empty: "Хоккейных матчей и экспресса на сегодня пока нет. Как появятся — страница обновится сама.",
+    lead: "Расписание матчей по московскому времени.",
   },
   esports: {
     badge: "CS2 и Dota 2",
@@ -37,17 +37,40 @@ const HOME_TITLE = "FootHub — бонусы букмекеров и прогн�
 export default function SportPage({ kind }) {
   const meta = COPY[kind];
   const data = sportBlock(kind);
-  const parlays = Array.isArray(data.parlays) ? data.parlays : [];
   const cyber = kind === "esports";
-  const [now, setNow] = useState(Date.now);
+  const now = useClock();
+  const today = moscowDate(now);
+  const [calendar, setCalendar] = useState({});
   useEffect(() => {
-    if (!cyber) return;
-    const timer = setInterval(() => setNow(Date.now()), 60000);
-    return () => clearInterval(timer);
-  }, [cyber]);
-  const matches = (Array.isArray(data.matches) ? data.matches : [])
-    .filter((m) => !cyber || m.startTime * 1000 > now);
-  const dateLabel = formatDate(data.date);
+    if (cyber) return;
+    const controller = new AbortController();
+    async function refresh() {
+      try {
+        const response = await fetch("/calendar.json", { cache: "no-cache", signal: controller.signal });
+        if (response.ok) setCalendar(await response.json());
+      } catch {
+        // При потере сети оставляем загруженное расписание.
+      }
+    }
+    refresh();
+    const timer = setInterval(refresh, 15 * 60 * 1000);
+    return () => {
+      controller.abort();
+      clearInterval(timer);
+    };
+  }, [cyber, today]);
+
+  const current = cyber || data.date === today;
+  const parlays = current && Array.isArray(data.parlays) ? data.parlays : [];
+  const main = current && Array.isArray(data.matches) ? data.matches : [];
+  const reserve = !cyber && Array.isArray(calendar?.[kind])
+    ? calendar[kind].filter((m) => Number.isFinite(m.startTime) && m.startTime * 1000 > now)
+    : [];
+  const matches = cyber ? main.filter((m) => m.startTime * 1000 > now)
+    : main.length ? main : reserve.filter((m) => moscowDate(m.startTime * 1000) === today);
+  const upcoming = reserve.filter((m) => moscowDate(m.startTime * 1000) > today)
+    .sort((a,b) => a.startTime - b.startTime).slice(0, 8);
+  const dateLabel = formatDate(today);
 
   useEffect(() => {
     if (!meta) return undefined;
@@ -116,18 +139,20 @@ export default function SportPage({ kind }) {
           <ExpressOfDay data={data} kicker="Экспресс" accent="дня" />
         ) : null}
 
-        {kind === "football" ? <NewsOfDay limit={4} /> : null}
-
         {empty ? (
           <section className="mx-auto max-w-6xl px-4 pb-16 sm:px-6">
             <p className="rounded-2xl border border-white/8 bg-ink-900/80 px-5 py-6 text-base text-white/60">
-              {meta.empty}
+              {cyber ? meta.empty : "На сегодня в расписании пока нет подтверждённых матчей."}
             </p>
             <Link to="/" className="mt-5 inline-flex min-h-11 items-center text-sm font-extrabold text-neon">
               На главную
             </Link>
           </section>
         ) : null}
+        {empty && upcoming.length > 0 && (
+          <MatchesOfDay title="Ближайшие матчи" matches={upcoming} />
+        )}
+        {kind === "football" ? <NewsOfDay limit={4} /> : null}
       </main>
       <Footer />
     </div>
