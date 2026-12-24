@@ -11,6 +11,14 @@
     {
       "startTime": 1798297200,
       "kickoff": "18:00",
+      "home": "Эвертон",
+      "away": "Сандерленд",
+      "league": "АПЛ",
+      "game": "Футбол"
+    },
+    {
+      "startTime": 1798297200,
+      "kickoff": "18:00",
       "home": "Ипсвич Таун",
       "away": "Брентфорд",
       "league": "АПЛ",
@@ -21,14 +29,6 @@
       "kickoff": "18:00",
       "home": "Тоттенхэм",
       "away": "Борнмут",
-      "league": "АПЛ",
-      "game": "Футбол"
-    },
-    {
-      "startTime": 1798297200,
-      "kickoff": "18:00",
-      "home": "Эвертон",
-      "away": "Сандерленд",
       "league": "АПЛ",
       "game": "Футбол"
     },
@@ -87,9 +87,33 @@
       "away": "Арсенал",
       "league": "АПЛ",
       "game": "Футбол"
+    },
+    {
+      "startTime": 1798480800,
+      "kickoff": "21:00",
+      "home": "CS Marítimo",
+      "away": "Sporting Clube de Braga",
+      "league": "Португалия",
+      "game": "Футбол"
+    },
+    {
+      "startTime": 1798483500,
+      "kickoff": "21:45",
+      "home": "Gil Vicente",
+      "away": "Arouca",
+      "league": "Португалия",
+      "game": "Футбол"
+    },
+    {
+      "startTime": 1798490700,
+      "kickoff": "23:45",
+      "home": "Porto",
+      "away": "CD Nacional",
+      "league": "Португалия",
+      "game": "Футбол"
     }
   ],
-  "footballDate": "2026-12-24",
+  "footballDate": "2026-12-25",
   "hockey": [
     {
       "startTime": 1798326000,
@@ -186,7 +210,63 @@
       "away": "Филадельфия",
       "league": "NHL",
       "game": "Хоккей"
+    },
+    {
+      "startTime": 1798408800,
+      "kickoff": "01:00",
+      "home": "Сент-Луис",
+      "away": "Нью-Йорк Рейнджерс",
+      "league": "NHL",
+      "game": "Хоккей"
+    },
+    {
+      "startTime": 1798412400,
+      "kickoff": "02:00",
+      "home": "Коламбус",
+      "away": "Эдмонтон",
+      "league": "NHL",
+      "game": "Хоккей"
+    },
+    {
+      "startTime": 1798416000,
+      "kickoff": "03:00",
+      "home": "Монреаль",
+      "away": "Даллас",
+      "league": "NHL",
+      "game": "Хоккей"
+    },
+    {
+      "startTime": 1798416000,
+      "kickoff": "03:00",
+      "home": "Нью-Джерси",
+      "away": "Бостон",
+      "league": "NHL",
+      "game": "Хоккей"
+    },
+    {
+      "startTime": 1798416000,
+      "kickoff": "03:00",
+      "home": "Нью-Йорк Айлендерс",
+      "away": "Оттава",
+      "league": "NHL",
+      "game": "Хоккей"
+    },
+    {
+      "startTime": 1798419600,
+      "kickoff": "04:00",
+      "home": "Анахайм",
+      "away": "Колорадо",
+      "league": "NHL",
+      "game": "Хоккей"
+    },
+    {
+      "startTime": 1798484400,
+      "kickoff": "22:00",
+      "home": "Миннесота",
+      "away": "Вегас",
+      "league": "NHL",
+      "game": "Хоккей"
     }
   ],
-  "hockeyDate": "2026-12-24"
+  "hockeyDate": "2026-12-25"
 }
