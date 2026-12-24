@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "items": [
     {
       "match_id": "dota-1798171200-Yangon Galacticos-Cloud Rising",
@@ -38,8 +38,20 @@
       "kind": "dota2"
     },
     {
-      "match_id": "dota-1798192800-V-Yellow Submarine",
+      "match_id": "dota-1798192800-RISE-LEGION",
       "start_time": 1798192800,
+      "home": "RISE",
+      "away": "LEGION",
+      "league": "EPL Masters IV",
+      "format": "Bo3",
+      "source": "Liquipedia",
+      "radiant": "RISE",
+      "dire": "LEGION",
+      "kind": "dota2"
+    },
+    {
+      "match_id": "dota-1798203600-V-Yellow Submarine",
+      "start_time": 1798203600,
       "home": "V",
       "away": "Yellow Submarine",
       "league": "EPL Masters IV",
@@ -50,15 +62,15 @@
       "kind": "dota2"
     },
     {
-      "match_id": "dota-1798214400-RISE-LEGION",
+      "match_id": "dota-1798214400-Kalmychata-Natus Vincere",
       "start_time": 1798214400,
-      "home": "RISE",
-      "away": "LEGION",
+      "home": "Kalmychata",
+      "away": "Natus Vincere",
       "league": "EPL Masters IV",
       "format": "Bo3",
       "source": "Liquipedia",
-      "radiant": "RISE",
-      "dire": "LEGION",
+      "radiant": "Kalmychata",
+      "dire": "Natus Vincere",
       "kind": "dota2"
     },
     {
@@ -83,18 +95,6 @@
       "source": "Liquipedia",
       "radiant": "Zero Tenacity",
       "dire": "Monaspa",
-      "kind": "dota2"
-    },
-    {
-      "match_id": "dota-1798261200-Cloud Rising-Team Resilience",
-      "start_time": 1798261200,
-      "home": "Cloud Rising",
-      "away": "Team Resilience",
-      "league": "ESL Challenger CN S4",
-      "format": "Bo3",
-      "source": "Liquipedia",
-      "radiant": "Cloud Rising",
-      "dire": "Team Resilience",
       "kind": "dota2"
     },
     {

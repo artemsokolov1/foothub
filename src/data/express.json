@@ -19,7 +19,7 @@
     "matches": []
   },
   "esports": {
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "kind": "esports",
     "slug": "",
     "source": "esports",
@@ -71,15 +71,26 @@
         "slug": "dota-1798185600-Team Spirit Academy-ggsel"
       },
       {
-        "home": "V",
-        "away": "Yellow Submarine",
+        "home": "RISE",
+        "away": "LEGION",
         "game": "Dota 2",
         "kickoff": "13:00",
         "startTime": 1798192800,
         "league": "EPL Masters IV",
         "format": "Bo3",
         "source": "Liquipedia",
-        "slug": "dota-1798192800-V-Yellow Submarine"
+        "slug": "dota-1798192800-RISE-LEGION"
+      },
+      {
+        "home": "V",
+        "away": "Yellow Submarine",
+        "game": "Dota 2",
+        "kickoff": "16:00",
+        "startTime": 1798203600,
+        "league": "EPL Masters IV",
+        "format": "Bo3",
+        "source": "Liquipedia",
+        "slug": "dota-1798203600-V-Yellow Submarine"
       },
       {
         "home": "Team Nemesis",
@@ -93,15 +104,15 @@
         "slug": "cs2-1798210800-Team Nemesis-Young27"
       },
       {
-        "home": "RISE",
-        "away": "LEGION",
+        "home": "Kalmychata",
+        "away": "Natus Vincere",
         "game": "Dota 2",
         "kickoff": "19:00",
         "startTime": 1798214400,
         "league": "EPL Masters IV",
         "format": "Bo3",
         "source": "Liquipedia",
-        "slug": "dota-1798214400-RISE-LEGION"
+        "slug": "dota-1798214400-Kalmychata-Natus Vincere"
       },
       {
         "home": "Yellow Submarine",
@@ -124,17 +135,6 @@
         "format": "Bo3",
         "source": "Liquipedia",
         "slug": "dota-1798218000-Zero Tenacity-Monaspa"
-      },
-      {
-        "home": "Cloud Rising",
-        "away": "Team Resilience",
-        "game": "Dota 2",
-        "kickoff": "08:00",
-        "startTime": 1798261200,
-        "league": "ESL Challenger CN S4",
-        "format": "Bo3",
-        "source": "Liquipedia",
-        "slug": "dota-1798261200-Cloud Rising-Team Resilience"
       }
     ]
   }
