@@ -27,15 +27,15 @@
     "parlays": [],
     "matches": [
       {
-        "home": "RISE",
-        "away": "LEGION",
+        "home": "RyVex Esports",
+        "away": "Resp Gaming",
         "game": "Dota 2",
-        "kickoff": "13:00",
-        "startTime": 1798192800,
-        "league": "EPL Masters IV",
+        "kickoff": "14:30",
+        "startTime": 1798198200,
+        "league": "EPL World SEA S21",
         "format": "Bo3",
         "source": "Liquipedia",
-        "slug": "dota-1798192800-RISE-LEGION"
+        "slug": "dota-1798198200-RyVex Esports-Resp Gaming"
       },
       {
         "home": "V",

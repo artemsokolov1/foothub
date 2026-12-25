@@ -2,15 +2,15 @@
   "date": "2026-12-25",
   "items": [
     {
-      "match_id": "dota-1798192800-RISE-LEGION",
-      "start_time": 1798192800,
-      "home": "RISE",
-      "away": "LEGION",
-      "league": "EPL Masters IV",
+      "match_id": "dota-1798198200-RyVex Esports-Resp Gaming",
+      "start_time": 1798198200,
+      "home": "RyVex Esports",
+      "away": "Resp Gaming",
+      "league": "EPL World SEA S21",
       "format": "Bo3",
       "source": "Liquipedia",
-      "radiant": "RISE",
-      "dire": "LEGION",
+      "radiant": "RyVex Esports",
+      "dire": "Resp Gaming",
       "kind": "dota2"
     },
     {
