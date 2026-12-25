@@ -27,17 +27,6 @@
     "parlays": [],
     "matches": [
       {
-        "home": "Yangon Galacticos",
-        "away": "Cloud Rising",
-        "game": "Dota 2",
-        "kickoff": "07:00",
-        "startTime": 1798171200,
-        "league": "EPL World SEA S21",
-        "format": "Bo3",
-        "source": "Liquipedia",
-        "slug": "dota-1798171200-Yangon Galacticos-Cloud Rising"
-      },
-      {
         "home": "Direborn Esports",
         "away": "RyVex Esports",
         "game": "Dota 2",
@@ -124,6 +113,17 @@
         "format": "Bo3",
         "source": "Liquipedia",
         "slug": "dota-1798218000-Zero Tenacity-Monaspa"
+      },
+      {
+        "home": "Froglings",
+        "away": "CyberHero",
+        "game": "Dota 2",
+        "kickoff": "22:00",
+        "startTime": 1798225200,
+        "league": "EPL Masters IV",
+        "format": "Bo3",
+        "source": "Liquipedia",
+        "slug": "dota-1798225200-Froglings-CyberHero"
       }
     ]
   }

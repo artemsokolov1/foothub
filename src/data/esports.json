@@ -2,18 +2,6 @@
   "date": "2026-12-25",
   "items": [
     {
-      "match_id": "dota-1798171200-Yangon Galacticos-Cloud Rising",
-      "start_time": 1798171200,
-      "home": "Yangon Galacticos",
-      "away": "Cloud Rising",
-      "league": "EPL World SEA S21",
-      "format": "Bo3",
-      "source": "Liquipedia",
-      "radiant": "Yangon Galacticos",
-      "dire": "Cloud Rising",
-      "kind": "dota2"
-    },
-    {
       "match_id": "dota-1798182000-Direborn Esports-RyVex Esports",
       "start_time": 1798182000,
       "home": "Direborn Esports",
@@ -95,6 +83,18 @@
       "source": "Liquipedia",
       "radiant": "Zero Tenacity",
       "dire": "Monaspa",
+      "kind": "dota2"
+    },
+    {
+      "match_id": "dota-1798225200-Froglings-CyberHero",
+      "start_time": 1798225200,
+      "home": "Froglings",
+      "away": "CyberHero",
+      "league": "EPL Masters IV",
+      "format": "Bo3",
+      "source": "Liquipedia",
+      "radiant": "Froglings",
+      "dire": "CyberHero",
       "kind": "dota2"
     },
     {
