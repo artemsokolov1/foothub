@@ -27,17 +27,6 @@
     "parlays": [],
     "matches": [
       {
-        "home": "Team Spirit Academy",
-        "away": "ggsel",
-        "game": "Dota 2",
-        "kickoff": "11:00",
-        "startTime": 1798185600,
-        "league": "CIS Battle 5",
-        "format": "Bo3",
-        "source": "Liquipedia",
-        "slug": "dota-1798185600-Team Spirit Academy-ggsel"
-      },
-      {
         "home": "RISE",
         "away": "LEGION",
         "game": "Dota 2",
@@ -124,6 +113,17 @@
         "format": "Bo3",
         "source": "Liquipedia",
         "slug": "dota-1798261200-Cloud Rising-Team Resilience"
+      },
+      {
+        "home": "Xtreme Gaming",
+        "away": "Team Tidebound",
+        "game": "Dota 2",
+        "kickoff": "11:00",
+        "startTime": 1798272000,
+        "league": "ESL Challenger CN S4",
+        "format": "Bo3",
+        "source": "Liquipedia",
+        "slug": "dota-1798272000-Xtreme Gaming-Team Tidebound"
       }
     ]
   }

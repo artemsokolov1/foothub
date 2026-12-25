@@ -2,18 +2,6 @@
   "date": "2026-12-25",
   "items": [
     {
-      "match_id": "dota-1798185600-Team Spirit Academy-ggsel",
-      "start_time": 1798185600,
-      "home": "Team Spirit Academy",
-      "away": "ggsel",
-      "league": "CIS Battle 5",
-      "format": "Bo3",
-      "source": "Liquipedia",
-      "radiant": "Team Spirit Academy",
-      "dire": "ggsel",
-      "kind": "dota2"
-    },
-    {
       "match_id": "dota-1798192800-RISE-LEGION",
       "start_time": 1798192800,
       "home": "RISE",
@@ -95,6 +83,18 @@
       "source": "Liquipedia",
       "radiant": "Cloud Rising",
       "dire": "Team Resilience",
+      "kind": "dota2"
+    },
+    {
+      "match_id": "dota-1798272000-Xtreme Gaming-Team Tidebound",
+      "start_time": 1798272000,
+      "home": "Xtreme Gaming",
+      "away": "Team Tidebound",
+      "league": "ESL Challenger CN S4",
+      "format": "Bo3",
+      "source": "Liquipedia",
+      "radiant": "Xtreme Gaming",
+      "dire": "Team Tidebound",
       "kind": "dota2"
     },
     {
