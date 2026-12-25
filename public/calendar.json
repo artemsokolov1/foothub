@@ -11,14 +11,6 @@
     {
       "startTime": 1798297200,
       "kickoff": "18:00",
-      "home": "Фулхэм",
-      "away": "Брайтон",
-      "league": "АПЛ",
-      "game": "Футбол"
-    },
-    {
-      "startTime": 1798297200,
-      "kickoff": "18:00",
       "home": "Тоттенхэм",
       "away": "Борнмут",
       "league": "АПЛ",
@@ -37,6 +29,14 @@
       "kickoff": "18:00",
       "home": "Ипсвич Таун",
       "away": "Брентфорд",
+      "league": "АПЛ",
+      "game": "Футбол"
+    },
+    {
+      "startTime": 1798297200,
+      "kickoff": "18:00",
+      "home": "Фулхэм",
+      "away": "Брайтон",
       "league": "АПЛ",
       "game": "Футбол"
     },
@@ -111,10 +111,122 @@
       "away": "CD Nacional",
       "league": "Португалия",
       "game": "Футбол"
+    },
+    {
+      "startTime": 1798569900,
+      "kickoff": "21:45",
+      "home": "Casa Pia AC",
+      "away": "Famalicão",
+      "league": "Португалия",
+      "game": "Футбол"
+    },
+    {
+      "startTime": 1798572600,
+      "kickoff": "22:30",
+      "home": "Тоттенхэм",
+      "away": "Брайтон",
+      "league": "АПЛ",
+      "game": "Футбол"
+    },
+    {
+      "startTime": 1798572600,
+      "kickoff": "22:30",
+      "home": "Халл Сити",
+      "away": "Лидс",
+      "league": "АПЛ",
+      "game": "Футбол"
+    },
+    {
+      "startTime": 1798575300,
+      "kickoff": "23:15",
+      "home": "Эвертон",
+      "away": "Манчестер Сити",
+      "league": "АПЛ",
+      "game": "Футбол"
+    },
+    {
+      "startTime": 1798577100,
+      "kickoff": "23:45",
+      "home": "Sport Lisboa e Benfica",
+      "away": "Sporting Clube de Portugal",
+      "league": "Португалия",
+      "game": "Футбол"
     }
   ],
-  "footballDate": "2026-12-25",
+  "footballDate": "2026-12-26",
   "hockey": [
+    {
+      "startTime": 1798284600,
+      "kickoff": "14:30",
+      "home": "Салават Юлаев",
+      "away": "Автомобилист",
+      "league": "КХЛ",
+      "game": "Хоккей",
+      "line1x2": {
+        "values": [
+          2.35,
+          4.2,
+          2.55
+        ],
+        "book": "Фонбет",
+        "checked": 1798232887
+      },
+      "source": "sports"
+    },
+    {
+      "startTime": 1798290000,
+      "kickoff": "16:00",
+      "home": "Лада",
+      "away": "Торпедо",
+      "league": "КХЛ",
+      "game": "Хоккей",
+      "line1x2": {
+        "values": [
+          5.0,
+          4.9,
+          1.46
+        ],
+        "book": "Бетсити",
+        "checked": 1798232889
+      },
+      "source": "sports"
+    },
+    {
+      "startTime": 1798291800,
+      "kickoff": "16:30",
+      "home": "Локомотив",
+      "away": "Спартак",
+      "league": "КХЛ",
+      "game": "Хоккей",
+      "line1x2": {
+        "values": [
+          1.8,
+          4.1,
+          3.95
+        ],
+        "book": "Фонбет",
+        "checked": 1798232890
+      },
+      "source": "sports"
+    },
+    {
+      "startTime": 1798293600,
+      "kickoff": "17:00",
+      "home": "Северсталь",
+      "away": "ЦСКА",
+      "league": "КХЛ",
+      "game": "Хоккей",
+      "line1x2": {
+        "values": [
+          3.2,
+          4.0,
+          2.05
+        ],
+        "book": "Фонбет",
+        "checked": 1798232891
+      },
+      "source": "sports"
+    },
     {
       "startTime": 1798326000,
       "kickoff": "02:00",
@@ -266,7 +378,55 @@
       "away": "Вегас",
       "league": "NHL",
       "game": "Хоккей"
+    },
+    {
+      "startTime": 1798502400,
+      "kickoff": "03:00",
+      "home": "Баффало",
+      "away": "Детройт",
+      "league": "NHL",
+      "game": "Хоккей"
+    },
+    {
+      "startTime": 1798502400,
+      "kickoff": "03:00",
+      "home": "Флорида",
+      "away": "Нэшвилл",
+      "league": "NHL",
+      "game": "Хоккей"
+    },
+    {
+      "startTime": 1798502400,
+      "kickoff": "03:00",
+      "home": "Вашингтон",
+      "away": "Эдмонтон",
+      "league": "NHL",
+      "game": "Хоккей"
+    },
+    {
+      "startTime": 1798502400,
+      "kickoff": "03:00",
+      "home": "Каролина",
+      "away": "Тампа-Бэй",
+      "league": "NHL",
+      "game": "Хоккей"
+    },
+    {
+      "startTime": 1798502400,
+      "kickoff": "03:00",
+      "home": "Виннипег",
+      "away": "Сан-Хосе",
+      "league": "NHL",
+      "game": "Хоккей"
+    },
+    {
+      "startTime": 1798511400,
+      "kickoff": "05:30",
+      "home": "Ванкувер",
+      "away": "Лос-Анджелес",
+      "league": "NHL",
+      "game": "Хоккей"
     }
   ],
-  "hockeyDate": "2026-12-25"
+  "hockeyDate": "2026-12-26"
 }
