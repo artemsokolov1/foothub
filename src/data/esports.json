@@ -2,18 +2,6 @@
   "date": "2026-12-25",
   "items": [
     {
-      "match_id": "dota-1798203600-V-Yellow Submarine",
-      "start_time": 1798203600,
-      "home": "V",
-      "away": "Yellow Submarine",
-      "league": "EPL Masters IV",
-      "format": "Bo3",
-      "source": "Liquipedia",
-      "radiant": "V",
-      "dire": "Yellow Submarine",
-      "kind": "dota2"
-    },
-    {
       "match_id": "dota-1798214400-Kalmychata-Natus Vincere",
       "start_time": 1798214400,
       "home": "Kalmychata",
@@ -95,6 +83,18 @@
       "source": "Liquipedia",
       "radiant": "Direborn Esports",
       "dire": "Yangon Galacticos",
+      "kind": "dota2"
+    },
+    {
+      "match_id": "dota-1798272000-Xtreme Gaming-Team Tidebound",
+      "start_time": 1798272000,
+      "home": "Xtreme Gaming",
+      "away": "Team Tidebound",
+      "league": "ESL Challenger CN S4",
+      "format": "Bo3",
+      "source": "Liquipedia",
+      "radiant": "Xtreme Gaming",
+      "dire": "Team Tidebound",
       "kind": "dota2"
     },
     {
