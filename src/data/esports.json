@@ -2,18 +2,6 @@
   "date": "2026-12-25",
   "items": [
     {
-      "match_id": "dota-1798198200-RyVex Esports-Resp Gaming",
-      "start_time": 1798198200,
-      "home": "RyVex Esports",
-      "away": "Resp Gaming",
-      "league": "EPL World SEA S21",
-      "format": "Bo3",
-      "source": "Liquipedia",
-      "radiant": "RyVex Esports",
-      "dire": "Resp Gaming",
-      "kind": "dota2"
-    },
-    {
       "match_id": "dota-1798203600-V-Yellow Submarine",
       "start_time": 1798203600,
       "home": "V",
@@ -95,6 +83,18 @@
       "source": "Liquipedia",
       "radiant": "Cloud Rising",
       "dire": "Team Resilience",
+      "kind": "dota2"
+    },
+    {
+      "match_id": "dota-1798268400-Direborn Esports-Yangon Galacticos",
+      "start_time": 1798268400,
+      "home": "Direborn Esports",
+      "away": "Yangon Galacticos",
+      "league": "EPL World SEA S21",
+      "format": "Bo3",
+      "source": "Liquipedia",
+      "radiant": "Direborn Esports",
+      "dire": "Yangon Galacticos",
       "kind": "dota2"
     },
     {

@@ -27,17 +27,6 @@
     "parlays": [],
     "matches": [
       {
-        "home": "RyVex Esports",
-        "away": "Resp Gaming",
-        "game": "Dota 2",
-        "kickoff": "14:30",
-        "startTime": 1798198200,
-        "league": "EPL World SEA S21",
-        "format": "Bo3",
-        "source": "Liquipedia",
-        "slug": "dota-1798198200-RyVex Esports-Resp Gaming"
-      },
-      {
         "home": "V",
         "away": "Yellow Submarine",
         "game": "Dota 2",
@@ -124,6 +113,17 @@
         "format": "Bo3",
         "source": "Liquipedia",
         "slug": "dota-1798261200-Cloud Rising-Team Resilience"
+      },
+      {
+        "home": "Direborn Esports",
+        "away": "Yangon Galacticos",
+        "game": "Dota 2",
+        "kickoff": "10:00",
+        "startTime": 1798268400,
+        "league": "EPL World SEA S21",
+        "format": "Bo3",
+        "source": "Liquipedia",
+        "slug": "dota-1798268400-Direborn Esports-Yangon Galacticos"
       }
     ]
   }
