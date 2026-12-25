@@ -6,812 +6,747 @@
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football</loc>
+    <loc>https://foothub.ru/football/</loc>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/hockey</loc>
+    <loc>https://foothub.ru/hockey/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/esports</loc>
+    <loc>https://foothub.ru/esports/</loc>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/games</loc>
+    <loc>https://foothub.ru/games/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/games/yesno</loc>
+    <loc>https://foothub.ru/games/yesno/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/games/dice</loc>
+    <loc>https://foothub.ru/games/dice/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/games/winner</loc>
+    <loc>https://foothub.ru/games/winner/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/01-12-2026-coventry-city-ipswich-town</loc>
+    <loc>https://foothub.ru/football/01-12-2026-coventry-city-ipswich-town/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/02-12-2026-aston-villa-everton</loc>
+    <loc>https://foothub.ru/football/02-12-2026-aston-villa-everton/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/02-12-2026-brentford-arsenal</loc>
+    <loc>https://foothub.ru/football/02-12-2026-brentford-arsenal/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/02-12-2026-chelsea-crystal-palace</loc>
+    <loc>https://foothub.ru/football/02-12-2026-chelsea-crystal-palace/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/02-12-2026-hull-city-nottingham-forest</loc>
+    <loc>https://foothub.ru/football/02-12-2026-hull-city-nottingham-forest/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/02-12-2026-liverpool-sunderland</loc>
+    <loc>https://foothub.ru/football/02-12-2026-liverpool-sunderland/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/02-12-2026-manchester-city-leeds-united</loc>
+    <loc>https://foothub.ru/football/02-12-2026-manchester-city-leeds-united/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/02-12-2026-newcastle-united-manchester-united</loc>
+    <loc>https://foothub.ru/football/02-12-2026-newcastle-united-manchester-united/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/03-12-2026-tottenham-hotspur-fulham</loc>
+    <loc>https://foothub.ru/football/03-12-2026-tottenham-hotspur-fulham/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/04-12-2026-alav-s-espanyol</loc>
+    <loc>https://foothub.ru/football/04-12-2026-alav-s-espanyol/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/04-12-2026-bologna-as-roma</loc>
+    <loc>https://foothub.ru/football/04-12-2026-bologna-as-roma/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/04-12-2026-fc-dynamo-makhachkala-kryliya-sovetov</loc>
+    <loc>https://foothub.ru/football/04-12-2026-fc-dynamo-makhachkala-kryliya-sovetov/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/04-12-2026-toulouse-paris-saint-germain</loc>
+    <loc>https://foothub.ru/football/04-12-2026-toulouse-paris-saint-germain/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/05-12-2026-aston-villa-crystal-palace</loc>
+    <loc>https://foothub.ru/football/05-12-2026-aston-villa-crystal-palace/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/05-12-2026-bournemouth-hull-city</loc>
+    <loc>https://foothub.ru/football/05-12-2026-bournemouth-hull-city/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/05-12-2026-brentford-manchester-city</loc>
+    <loc>https://foothub.ru/football/05-12-2026-brentford-manchester-city/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/05-12-2026-chelsea-liverpool</loc>
+    <loc>https://foothub.ru/football/05-12-2026-chelsea-liverpool/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/05-12-2026-leeds-united-ipswich-town</loc>
+    <loc>https://foothub.ru/football/05-12-2026-leeds-united-ipswich-town/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/05-12-2026-manchester-united-coventry-city</loc>
+    <loc>https://foothub.ru/football/05-12-2026-manchester-united-coventry-city/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/05-12-2026-napoli-lecce</loc>
+    <loc>https://foothub.ru/football/05-12-2026-napoli-lecce/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/05-12-2026-nottingham-forest-brighton-and-hove-albion</loc>
+    <loc>https://foothub.ru/football/05-12-2026-nottingham-forest-brighton-and-hove-albion/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/06-12-2026-ac-milan-parma</loc>
+    <loc>https://foothub.ru/football/06-12-2026-ac-milan-parma/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/06-12-2026-athletic-bilbao-real-madrid</loc>
+    <loc>https://foothub.ru/football/06-12-2026-athletic-bilbao-real-madrid/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/06-12-2026-atl-tico-madrid-real-betis</loc>
+    <loc>https://foothub.ru/football/06-12-2026-atl-tico-madrid-real-betis/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/06-12-2026-elversberg-vfb-stuttgart</loc>
+    <loc>https://foothub.ru/football/06-12-2026-elversberg-vfb-stuttgart/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/06-12-2026-getafe-valencia</loc>
+    <loc>https://foothub.ru/football/06-12-2026-getafe-valencia/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/06-12-2026-juventus-udinese</loc>
+    <loc>https://foothub.ru/football/06-12-2026-juventus-udinese/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/06-12-2026-marseille-nice</loc>
+    <loc>https://foothub.ru/football/06-12-2026-marseille-nice/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/06-12-2026-rennes-brest</loc>
+    <loc>https://foothub.ru/football/06-12-2026-rennes-brest/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/06-12-2026-tottenham-hotspur-arsenal</loc>
+    <loc>https://foothub.ru/football/06-12-2026-tottenham-hotspur-arsenal/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/07-12-2026-fiorentina-cagliari</loc>
+    <loc>https://foothub.ru/football/07-12-2026-fiorentina-cagliari/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/07-12-2026-sevilla-m-laga</loc>
+    <loc>https://foothub.ru/football/07-12-2026-sevilla-m-laga/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/07-12-2026-venezia-sassuolo</loc>
+    <loc>https://foothub.ru/football/07-12-2026-venezia-sassuolo/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/08-12-2026-aek-athens-galatasaray</loc>
+    <loc>https://foothub.ru/football/08-12-2026-aek-athens-galatasaray/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/08-12-2026-as-roma-sporting-lisbon</loc>
+    <loc>https://foothub.ru/football/08-12-2026-as-roma-sporting-lisbon/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/08-12-2026-aston-villa-paris-saint-germain</loc>
+    <loc>https://foothub.ru/football/08-12-2026-aston-villa-paris-saint-germain/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/08-12-2026-barcelona-manchester-city</loc>
+    <loc>https://foothub.ru/football/08-12-2026-barcelona-manchester-city/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/08-12-2026-manchester-united-rb-leipzig</loc>
+    <loc>https://foothub.ru/football/08-12-2026-manchester-united-rb-leipzig/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/08-12-2026-napoli-club-brugge</loc>
+    <loc>https://foothub.ru/football/08-12-2026-napoli-club-brugge/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/08-12-2026-viking-fk-feyenoord</loc>
+    <loc>https://foothub.ru/football/08-12-2026-viking-fk-feyenoord/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/09-12-2026-arsenal-real-madrid</loc>
+    <loc>https://foothub.ru/football/09-12-2026-arsenal-real-madrid/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/09-12-2026-borussia-dortmund-inter-milan</loc>
+    <loc>https://foothub.ru/football/09-12-2026-borussia-dortmund-inter-milan/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/09-12-2026-k-slovan-bratislava-shakhtar-donetsk</loc>
+    <loc>https://foothub.ru/football/09-12-2026-k-slovan-bratislava-shakhtar-donetsk/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/09-12-2026-lask-fenerbahce</loc>
+    <loc>https://foothub.ru/football/09-12-2026-lask-fenerbahce/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/09-12-2026-liverpool-porto</loc>
+    <loc>https://foothub.ru/football/09-12-2026-liverpool-porto/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/09-12-2026-psv-eindhoven-atl-tico-madrid</loc>
+    <loc>https://foothub.ru/football/09-12-2026-psv-eindhoven-atl-tico-madrid/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/09-12-2026-rc-lens-bod-glimt</loc>
+    <loc>https://foothub.ru/football/09-12-2026-rc-lens-bod-glimt/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/09-12-2026-real-betis-como</loc>
+    <loc>https://foothub.ru/football/09-12-2026-real-betis-como/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/09-12-2026-vfb-stuttgart-lille</loc>
+    <loc>https://foothub.ru/football/09-12-2026-vfb-stuttgart-lille/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/10-12-2026-ac-milan-sunderland</loc>
+    <loc>https://foothub.ru/football/10-12-2026-ac-milan-sunderland/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/10-12-2026-anderlecht-tsg-hoffenheim</loc>
+    <loc>https://foothub.ru/football/10-12-2026-anderlecht-tsg-hoffenheim/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/10-12-2026-az-alkmaar-sk-sturm-graz</loc>
+    <loc>https://foothub.ru/football/10-12-2026-az-alkmaar-sk-sturm-graz/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/10-12-2026-fc-ararat-armenia-nec-nijmegen</loc>
+    <loc>https://foothub.ru/football/10-12-2026-fc-ararat-armenia-nec-nijmegen/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/10-12-2026-hapoel-be-er-sheva-juventus</loc>
+    <loc>https://foothub.ru/football/10-12-2026-hapoel-be-er-sheva-juventus/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/10-12-2026-jagiellonia-bia-ystok-crystal-palace</loc>
+    <loc>https://foothub.ru/football/10-12-2026-jagiellonia-bia-ystok-crystal-palace/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/10-12-2026-marseille-celta-vigo</loc>
+    <loc>https://foothub.ru/football/10-12-2026-marseille-celta-vigo/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/10-12-2026-omonoia-fc-celtic</loc>
+    <loc>https://foothub.ru/football/10-12-2026-omonoia-fc-celtic/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/10-12-2026-rennes-dinamo-zagreb</loc>
+    <loc>https://foothub.ru/football/10-12-2026-rennes-dinamo-zagreb/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/11-12-2026-auxerre-toulouse</loc>
+    <loc>https://foothub.ru/football/11-12-2026-auxerre-toulouse/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/11-12-2026-elche-cf-sevilla</loc>
+    <loc>https://foothub.ru/football/11-12-2026-elche-cf-sevilla/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/11-12-2026-hamburger-sv-fc-schalke-04</loc>
+    <loc>https://foothub.ru/football/11-12-2026-hamburger-sv-fc-schalke-04/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/11-12-2026-udinese-frosinone</loc>
+    <loc>https://foothub.ru/football/11-12-2026-udinese-frosinone/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/12-12-2026-fulham-brentford</loc>
+    <loc>https://foothub.ru/football/12-12-2026-fulham-brentford/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/12-12-2026-ipswich-town-newcastle-united</loc>
+    <loc>https://foothub.ru/football/12-12-2026-ipswich-town-newcastle-united/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/12-12-2026-lecce-sassuolo</loc>
+    <loc>https://foothub.ru/football/12-12-2026-lecce-sassuolo/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/12-12-2026-liverpool-leeds-united</loc>
+    <loc>https://foothub.ru/football/12-12-2026-liverpool-leeds-united/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/12-12-2026-manchester-city-chelsea</loc>
+    <loc>https://foothub.ru/football/12-12-2026-manchester-city-chelsea/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/12-12-2026-paris-saint-germain-paris-fc</loc>
+    <loc>https://foothub.ru/football/12-12-2026-paris-saint-germain-paris-fc/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/12-12-2026-real-betis-real-racing-club-de-santander</loc>
+    <loc>https://foothub.ru/football/12-12-2026-real-betis-real-racing-club-de-santander/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/12-12-2026-villarreal-rayo-vallecano</loc>
+    <loc>https://foothub.ru/football/12-12-2026-villarreal-rayo-vallecano/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/13-12-2026-coventry-city-aston-villa</loc>
+    <loc>https://foothub.ru/football/13-12-2026-coventry-city-aston-villa/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/13-12-2026-crystal-palace-manchester-united</loc>
+    <loc>https://foothub.ru/football/13-12-2026-crystal-palace-manchester-united/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/13-12-2026-deportivo-la-coru-a-athletic-bilbao</loc>
+    <loc>https://foothub.ru/football/13-12-2026-deportivo-la-coru-a-athletic-bilbao/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/13-12-2026-napoli-ac-milan</loc>
+    <loc>https://foothub.ru/football/13-12-2026-napoli-ac-milan/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/13-12-2026-parma-fiorentina</loc>
+    <loc>https://foothub.ru/football/13-12-2026-parma-fiorentina/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/13-12-2026-real-sociedad-getafe</loc>
+    <loc>https://foothub.ru/football/13-12-2026-real-sociedad-getafe/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/13-12-2026-tsg-hoffenheim-bayern-munich</loc>
+    <loc>https://foothub.ru/football/13-12-2026-tsg-hoffenheim-bayern-munich/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/13-12-2026-werder-bremen-bayer-leverkusen</loc>
+    <loc>https://foothub.ru/football/13-12-2026-werder-bremen-bayer-leverkusen/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/14-12-2026-atalanta-bc-genoa</loc>
+    <loc>https://foothub.ru/football/14-12-2026-atalanta-bc-genoa/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/14-12-2026-espanyol-celta-vigo</loc>
+    <loc>https://foothub.ru/football/14-12-2026-espanyol-celta-vigo/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/14-12-2026-hull-city-tottenham-hotspur</loc>
+    <loc>https://foothub.ru/football/14-12-2026-hull-city-tottenham-hotspur/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/14-12-2026-juventus-monza</loc>
+    <loc>https://foothub.ru/football/14-12-2026-juventus-monza/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/17-12-2026-ajax-getafe</loc>
+    <loc>https://foothub.ru/football/17-12-2026-ajax-getafe/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/17-12-2026-fc-lugano-sint-truiden</loc>
+    <loc>https://foothub.ru/football/17-12-2026-fc-lugano-sint-truiden/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/17-12-2026-fk-jablonec-fc-iberia-1999</loc>
+    <loc>https://foothub.ru/football/17-12-2026-fk-jablonec-fc-iberia-1999/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/17-12-2026-inter-club-d-escaldes-agf-aarhus</loc>
+    <loc>https://foothub.ru/football/17-12-2026-inter-club-d-escaldes-agf-aarhus/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/17-12-2026-panathinaikos-fc-brighton-and-hove-albion</loc>
+    <loc>https://foothub.ru/football/17-12-2026-panathinaikos-fc-brighton-and-hove-albion/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/17-12-2026-universitatea-craiova-fc-copenhagen</loc>
+    <loc>https://foothub.ru/football/17-12-2026-universitatea-craiova-fc-copenhagen/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/18-12-2026-frosinone-lazio</loc>
+    <loc>https://foothub.ru/football/18-12-2026-frosinone-lazio/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/18-12-2026-lecce-inter-milan</loc>
+    <loc>https://foothub.ru/football/18-12-2026-lecce-inter-milan/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/19-12-2026-ac-milan-como</loc>
+    <loc>https://foothub.ru/football/19-12-2026-ac-milan-como/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/19-12-2026-as-roma-juventus</loc>
+    <loc>https://foothub.ru/football/19-12-2026-as-roma-juventus/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/19-12-2026-bournemouth-coventry-city</loc>
+    <loc>https://foothub.ru/football/19-12-2026-bournemouth-coventry-city/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/19-12-2026-leeds-united-fulham</loc>
+    <loc>https://foothub.ru/football/19-12-2026-leeds-united-fulham/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/19-12-2026-liverpool-tottenham-hotspur</loc>
+    <loc>https://foothub.ru/football/19-12-2026-liverpool-tottenham-hotspur/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/19-12-2026-manchester-city-hull-city</loc>
+    <loc>https://foothub.ru/football/19-12-2026-manchester-city-hull-city/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/19-12-2026-rb-leipzig-borussia-dortmund</loc>
+    <loc>https://foothub.ru/football/19-12-2026-rb-leipzig-borussia-dortmund/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/19-12-2026-valencia-espanyol</loc>
+    <loc>https://foothub.ru/football/19-12-2026-valencia-espanyol/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/20-12-2026-alav-s-elche-cf</loc>
+    <loc>https://foothub.ru/football/20-12-2026-alav-s-elche-cf/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/20-12-2026-arsenal-manchester-united</loc>
+    <loc>https://foothub.ru/football/20-12-2026-arsenal-manchester-united/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/20-12-2026-atalanta-bc-napoli</loc>
+    <loc>https://foothub.ru/football/20-12-2026-atalanta-bc-napoli/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/20-12-2026-celta-vigo-atl-tico-madrid</loc>
+    <loc>https://foothub.ru/football/20-12-2026-celta-vigo-atl-tico-madrid/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/20-12-2026-fc-schalke-04-borussia-monchengladbach</loc>
+    <loc>https://foothub.ru/football/20-12-2026-fc-schalke-04-borussia-monchengladbach/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/20-12-2026-genoa-udinese</loc>
+    <loc>https://foothub.ru/football/20-12-2026-genoa-udinese/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/20-12-2026-getafe-levante</loc>
+    <loc>https://foothub.ru/football/20-12-2026-getafe-levante/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/20-12-2026-union-berlin-tsg-hoffenheim</loc>
+    <loc>https://foothub.ru/football/20-12-2026-union-berlin-tsg-hoffenheim/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/21-12-2026-athletic-bilbao-real-betis</loc>
+    <loc>https://foothub.ru/football/21-12-2026-athletic-bilbao-real-betis/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/21-12-2026-chelsea-aston-villa</loc>
+    <loc>https://foothub.ru/football/21-12-2026-chelsea-aston-villa/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/25-11-2026-clubbruggekv-liverpool</loc>
+    <loc>https://foothub.ru/football/26-11-2026-celtavigo-bournemouth/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/25-11-2026-inter-vfbstuttgart</loc>
+    <loc>https://foothub.ru/football/26-11-2026-dinamozagreb-bayerleverkusen/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/25-11-2026-lille-bayernmunchen</loc>
+    <loc>https://foothub.ru/football/26-11-2026-olympiakospiraeus-acmilan/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/25-11-2026-parissaintgermain-asroma</loc>
+    <loc>https://foothub.ru/football/26-11-2026-plzen-benfica/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/25-11-2026-shakhtardonetsk-fenerbahce</loc>
+    <loc>https://foothub.ru/football/27-11-2026-brest-paris-fc/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/25-11-2026-slaviapraha-villarreal</loc>
+    <loc>https://foothub.ru/football/27-11-2026-levante-real-racing-club-de-santander/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/25-11-2026-sportingcp-manchesterunited</loc>
+    <loc>https://foothub.ru/football/27-11-2026-nottingham-forest-chelsea/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/26-11-2026-celtavigo-bournemouth</loc>
+    <loc>https://foothub.ru/football/27-11-2026-venezia-bologna/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/26-11-2026-dinamozagreb-bayerleverkusen</loc>
+    <loc>https://foothub.ru/football/27-11-2026-werder-bremen-borussia-monchengladbach/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/26-11-2026-olympiakospiraeus-acmilan</loc>
+    <loc>https://foothub.ru/football/28-11-2026-elche-cf-atl-tico-madrid/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/26-11-2026-plzen-benfica</loc>
+    <loc>https://foothub.ru/football/28-11-2026-ipswich-town-aston-villa/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/27-11-2026-brest-paris-fc</loc>
+    <loc>https://foothub.ru/football/28-11-2026-leeds-united-coventry-city/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/27-11-2026-levante-real-racing-club-de-santander</loc>
+    <loc>https://foothub.ru/football/28-11-2026-m-laga-athletic-bilbao/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/27-11-2026-nottingham-forest-chelsea</loc>
+    <loc>https://foothub.ru/football/28-11-2026-manchester-united-brentford/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/27-11-2026-venezia-bologna</loc>
+    <loc>https://foothub.ru/football/28-11-2026-torino-lazio/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/27-11-2026-werder-bremen-borussia-monchengladbach</loc>
+    <loc>https://foothub.ru/football/29-11-2026-arsenal-manchester-city/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/28-11-2026-elche-cf-atl-tico-madrid</loc>
+    <loc>https://foothub.ru/football/29-11-2026-borussia-dortmund-bayer-leverkusen/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/28-11-2026-ipswich-town-aston-villa</loc>
+    <loc>https://foothub.ru/football/29-11-2026-celta-vigo-villarreal/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/28-11-2026-leeds-united-coventry-city</loc>
+    <loc>https://foothub.ru/football/29-11-2026-como-juventus/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/28-11-2026-m-laga-athletic-bilbao</loc>
+    <loc>https://foothub.ru/football/29-11-2026-real-sociedad-sevilla/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/28-11-2026-manchester-united-brentford</loc>
+    <loc>https://foothub.ru/football/29-11-2026-toulouse-rennes/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/28-11-2026-torino-lazio</loc>
+    <loc>https://foothub.ru/football/29-11-2026-tsg-hoffenheim-augsburg/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/29-11-2026-arsenal-manchester-city</loc>
+    <loc>https://foothub.ru/football/30-11-2026-cagliari-ac-milan/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/29-11-2026-borussia-dortmund-bayer-leverkusen</loc>
+    <loc>https://foothub.ru/football/30-11-2026-espanyol-getafe/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/29-11-2026-celta-vigo-villarreal</loc>
+    <loc>https://foothub.ru/football/30-11-2026-fc-fakel-voronezh-spartak-moscow/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/29-11-2026-como-juventus</loc>
+    <loc>https://foothub.ru/football/30-11-2026-lecce-atalanta-bc/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/29-11-2026-real-sociedad-sevilla</loc>
+    <loc>https://foothub.ru/hockey/14-12-2026-ottava-baffalo/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/29-11-2026-toulouse-rennes</loc>
+    <loc>https://foothub.ru/hockey/18-12-2026-ottava-chikago/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/29-11-2026-tsg-hoffenheim-augsburg</loc>
+    <loc>https://foothub.ru/hockey/19-12-2026-edmonton-yuta/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/30-11-2026-cagliari-ac-milan</loc>
+    <loc>https://foothub.ru/hockey/19-12-2026-florida-kalgari/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/30-11-2026-espanyol-getafe</loc>
+    <loc>https://foothub.ru/hockey/19-12-2026-nyudzhersi-boston/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/30-11-2026-fc-fakel-voronezh-spartak-moscow</loc>
+    <loc>https://foothub.ru/hockey/20-12-2026-boston-filadelfiya/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/30-11-2026-lecce-atalanta-bc</loc>
+    <loc>https://foothub.ru/hockey/20-12-2026-chikago-ottava/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/hockey/14-12-2026-ottava-baffalo</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://foothub.ru/hockey/18-12-2026-ottava-chikago</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://foothub.ru/hockey/19-12-2026-edmonton-yuta</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://foothub.ru/hockey/19-12-2026-florida-kalgari</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://foothub.ru/hockey/19-12-2026-nyudzhersi-boston</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://foothub.ru/hockey/20-12-2026-boston-filadelfiya</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://foothub.ru/hockey/20-12-2026-chikago-ottava</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://foothub.ru/hockey/21-12-2026-toronto-vashington</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://foothub.ru/hockey/lm-28-08-2026-cska-moscow-hc-dinamo-minsk</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://foothub.ru/hockey/lm-29-08-2026-hc-spartak-moscow-ak-bars-kazan</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://foothub.ru/hockey/lm-30-08-2026-ak-bars-kazan-red-star-kunlun</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://foothub.ru/hockey/lm-30-08-2026-cska-moscow-avtomobilist-yekaterinburg</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://foothub.ru/hockey/lm-30-08-2026-hc-dinamo-minsk-hc-dynamo-moscow</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://foothub.ru/hockey/lm-30-08-2026-hc-spartak-moscow-torpedo-n-novgorod</loc>
+    <loc>https://foothub.ru/hockey/21-12-2026-toronto-vashington/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>

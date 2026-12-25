@@ -108,13 +108,13 @@ export default function Hero() {
         className="mt-10 flex flex-col gap-3 sm:mt-14 sm:flex-row sm:items-center sm:gap-6"
       >
         <Link
-          to="/football"
+          to="/football/"
           className="inline-flex min-h-11 items-center gap-2 text-sm font-semibold text-white/45 transition-colors hover:text-neon"
         >
           Футбол — матчи и экспресс
         </Link>
         <Link
-          to="/games"
+          to="/games/"
           className="inline-flex min-h-11 items-center gap-2 text-sm font-semibold text-white/45 transition-colors hover:text-neon"
         >
           Игры — да/нет, кубик

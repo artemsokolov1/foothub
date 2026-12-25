@@ -1,10 +1,11 @@
 import { motion } from "framer-motion";
 import { Link, NavLink, useLocation } from "react-router-dom";
 import Logo from "./Logo";
+import SiuuuButton from "./SiuuuButton";
 
 function itemClass(active) {
   return (
-    "flex h-11 shrink-0 items-center rounded-xl px-3 text-sm font-extrabold tracking-tight " +
+    "flex h-11 items-center justify-center rounded-xl px-1 text-[13px] font-extrabold tracking-tight sm:px-2 sm:text-sm lg:px-3 " +
     (active ? "bg-white/8 text-neon" : "text-white/70 hover:text-white")
   );
 }
@@ -22,6 +23,7 @@ function Brand({ compact }) {
   return (
     <Link
       to={{ pathname: "/", hash: "" }}
+      aria-label="FootHub, главная"
       className="flex shrink-0 items-center gap-3"
       onClick={(event) => {
         if (pathname === "/" && !hash) {
@@ -53,12 +55,12 @@ function SportNav() {
   return (
     <nav
       aria-label="Разделы"
-      className="nav-scroll flex items-center gap-1 overflow-x-auto sm:justify-end"
+      className="grid grid-cols-4 items-center gap-1 md:flex md:justify-end"
     >
       <NavLink
         to={{ pathname: "/", hash: "" }}
         end
-        className={() => itemClass(home)}
+        className={() => itemClass(home) + " hidden md:flex"}
         onClick={(event) => {
           if (pathname === "/" && !hash) {
             event.preventDefault();
@@ -69,10 +71,10 @@ function SportNav() {
         Главная
       </NavLink>
       <NavLink
-        to="/football"
+        to="/football/"
         className={navClass}
         onClick={(event) => {
-          if (pathname === "/football") {
+          if (pathname === "/football/") {
             event.preventDefault();
             scrollTop();
           }
@@ -81,10 +83,10 @@ function SportNav() {
         Футбол
       </NavLink>
       <NavLink
-        to="/hockey"
+        to="/hockey/"
         className={navClass}
         onClick={(event) => {
-          if (pathname === "/hockey") {
+          if (pathname === "/hockey/") {
             event.preventDefault();
             scrollTop();
           }
@@ -93,10 +95,10 @@ function SportNav() {
         Хоккей
       </NavLink>
       <NavLink
-        to="/esports"
+        to="/esports/"
         className={navClass}
         onClick={(event) => {
-          if (pathname === "/esports") {
+          if (pathname === "/esports/") {
             event.preventDefault();
             scrollTop();
           }
@@ -105,10 +107,10 @@ function SportNav() {
         Кибер
       </NavLink>
       <NavLink
-        to="/games"
+        to="/games/"
         className={navClass}
         onClick={(event) => {
-          if (pathname === "/games") {
+          if (pathname === "/games/") {
             event.preventDefault();
             scrollTop();
           }
@@ -118,7 +120,7 @@ function SportNav() {
       </NavLink>
       <Link
         to="/#bonuses"
-        className={itemClass(bonuses)}
+        className={itemClass(bonuses) + " hidden md:flex"}
         onClick={(event) => {
           if (pathname === "/" && hash === "#bonuses") {
             event.preventDefault();
@@ -153,19 +155,31 @@ export default function Header({ compact = false }) {
           <Brand compact={compact} />
           {compact ? (
             <Link
-              to="/games"
+              to="/games/"
               className="flex h-11 shrink-0 items-center rounded-xl px-3 text-sm font-extrabold text-white/70 hover:text-white"
             >
               ← Назад
             </Link>
           ) : (
-            <div className="hidden min-w-0 flex-1 sm:block">
-              <SportNav />
-            </div>
+            <>
+              <div className="hidden min-w-0 flex-1 md:block">
+                <SportNav />
+              </div>
+              <div className="flex items-center gap-2">
+                <Link
+                  to="/#bonuses"
+                  className="flex h-11 items-center rounded-xl px-2 text-sm font-extrabold text-neon md:hidden"
+                  onClick={() => document.getElementById("bonuses")?.scrollIntoView({ behavior: "smooth" })}
+                >
+                  Бонусы
+                </Link>
+                <SiuuuButton />
+              </div>
+            </>
           )}
         </div>
         {compact ? null : (
-          <div className="mt-1 sm:hidden">
+          <div className="mt-1 md:hidden">
             <SportNav />
           </div>
         )}

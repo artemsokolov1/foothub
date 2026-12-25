@@ -1,6 +1,5 @@
 import { motion } from "framer-motion";
 import { Dices, HelpCircle, Swords } from "lucide-react";
-import { useEffect } from "react";
 import { Link } from "react-router-dom";
 import Footer from "../components/Footer";
 import Header from "../components/Header";
@@ -14,13 +13,6 @@ const ICONS = {
 };
 
 export default function GamesHubPage() {
-  useEffect(() => {
-    document.title = "Игры — FootHub";
-    return () => {
-      document.title = "FootHub — бонусы букмекеров и прогнозы на спорт";
-    };
-  }, []);
-
   return (
     <div className="glow-field flex min-h-screen flex-col">
       <Header />
@@ -66,7 +58,7 @@ export default function GamesHubPage() {
               >
                 <TiltCard className="h-full">
                   <Link
-                    to={`/games/${game.slug}`}
+                    to={`/games/${game.slug}/`}
                     className="edge-glow flex h-full min-h-44 flex-col rounded-2xl border border-white/8 bg-ink-900/80 p-5 transition-all duration-300 hover:-translate-y-1 hover:border-white/15"
                   >
                     <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-neon/15 text-neon">

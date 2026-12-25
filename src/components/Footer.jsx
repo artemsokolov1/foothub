@@ -19,16 +19,16 @@ export default function Footer() {
             <Link to="/" className="flex min-h-11 items-center hover:text-neon">
               Главная
             </Link>
-            <Link to="/football" className="flex min-h-11 items-center hover:text-neon">
+            <Link to="/football/" className="flex min-h-11 items-center hover:text-neon">
               Футбол
             </Link>
-            <Link to="/hockey" className="flex min-h-11 items-center hover:text-neon">
+            <Link to="/hockey/" className="flex min-h-11 items-center hover:text-neon">
               Хоккей
             </Link>
-            <Link to="/esports" className="flex min-h-11 items-center hover:text-neon">
+            <Link to="/esports/" className="flex min-h-11 items-center hover:text-neon">
               Кибер
             </Link>
-            <Link to="/games" className="flex min-h-11 items-center hover:text-neon">
+            <Link to="/games/" className="flex min-h-11 items-center hover:text-neon">
               Игры
             </Link>
             <Link to="/#bonuses" className="flex min-h-11 items-center hover:text-neon">

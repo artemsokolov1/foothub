@@ -1,15 +1,12 @@
 import { useEffect, useRef, useState } from "react";
-import { useLocation } from "react-router-dom";
 
 /**
  * Как в начале: один файл, клик — SIUUU.
  * Серию перезапусков и Web Audio на телефоне Safari ломает — не трогаем.
  */
 export default function SiuuuButton() {
-  const { pathname } = useLocation();
   const audioRef = useRef(null);
   const [yelling, setYelling] = useState(false);
-  const hideOnGame = /^\/games\/.+/.test(pathname);
 
   useEffect(() => {
     const audio = new Audio("/sfx/siuuu.mp3");
@@ -20,8 +17,6 @@ export default function SiuuuButton() {
       audioRef.current = null;
     };
   }, []);
-
-  if (hideOnGame) return null;
 
   async function yell() {
     const audio = audioRef.current;
@@ -41,13 +36,9 @@ export default function SiuuuButton() {
       type="button"
       onClick={yell}
       aria-label="SIUUU"
-      className={`siuuu-btn fixed z-40 flex h-20 w-20 items-end justify-center sm:h-24 sm:w-24 ${
+      className={`siuuu-btn flex h-11 w-11 shrink-0 items-center justify-center rounded-full border border-white/10 bg-white/5 ${
         yelling ? "siuuu-yell" : ""
       }`}
-      style={{
-        right: "max(0.75rem, env(safe-area-inset-right))",
-        bottom: "max(0.75rem, env(safe-area-inset-bottom))",
-      }}
     >
       <img
         src="/ronaldo-siuuu.png"

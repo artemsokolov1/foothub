@@ -32,33 +32,56 @@ const COPY = {
   },
 };
 
-const HOME_TITLE = "FootHub — бонусы букмекеров и прогнозы на спорт";
-
 export default function SportPage({ kind }) {
   const meta = COPY[kind];
   const data = sportBlock(kind);
   const cyber = kind === "esports";
   const now = useClock();
   const today = moscowDate(now);
-  const [calendar, setCalendar] = useState({});
+  const [calendar, setCalendar] = useState(null);
+  const [sync, setSync] = useState("loading");
+  const [lastRead, setLastRead] = useState(null);
+  const [retry, setRetry] = useState(0);
+
   useEffect(() => {
     if (cyber) return;
-    const controller = new AbortController();
+    let active = true;
+    let controller;
     async function refresh() {
+      if (controller) return;
+      setSync("loading");
+      controller = new AbortController();
+      const timeout = setTimeout(() => controller.abort(), 12000);
       try {
         const response = await fetch("/calendar.json", { cache: "no-cache", signal: controller.signal });
-        if (response.ok) setCalendar(await response.json());
+        if (!response.ok) throw new Error("calendar");
+        const payload = await response.json();
+        if (!Array.isArray(payload?.[kind]) ||
+            !payload[kind].every((m) => Number.isFinite(m?.startTime) &&
+              typeof m.home === "string" && typeof m.away === "string")) {
+          throw new Error("calendar format");
+        }
+        if (!active) return;
+        setCalendar((prev) => ({ ...prev, [kind]: payload[kind] }));
+        setLastRead((prev) => ({ ...prev, [kind]: Date.now() }));
+        setSync("ready");
       } catch {
-        // При потере сети оставляем загруженное расписание.
+        if (active) setSync("failed");
+      } finally {
+        clearTimeout(timeout);
+        controller = null;
       }
     }
     refresh();
     const timer = setInterval(refresh, 15 * 60 * 1000);
+    window.addEventListener("online", refresh);
     return () => {
-      controller.abort();
+      active = false;
+      controller?.abort();
       clearInterval(timer);
+      window.removeEventListener("online", refresh);
     };
-  }, [cyber, today]);
+  }, [kind, cyber, today, retry]);
 
   const current = cyber || data.date === today;
   const parlays = current && Array.isArray(data.parlays) ? data.parlays : [];
@@ -71,14 +94,6 @@ export default function SportPage({ kind }) {
   const upcoming = reserve.filter((m) => moscowDate(m.startTime * 1000) > today)
     .sort((a,b) => a.startTime - b.startTime).slice(0, 8);
   const dateLabel = formatDate(today);
-
-  useEffect(() => {
-    if (!meta) return undefined;
-    document.title = `${meta.title} — FootHub`;
-    return () => {
-      document.title = HOME_TITLE;
-    };
-  }, [meta]);
 
   if (!meta) return <Navigate to="/" replace />;
 
@@ -139,7 +154,28 @@ export default function SportPage({ kind }) {
           <ExpressOfDay data={data} kicker="Экспресс" accent="дня" />
         ) : null}
 
-        {empty ? (
+        {!cyber && (sync === "failed" || (sync === "loading" && empty && !calendar?.[kind])) && (
+          <section className="mx-auto max-w-6xl px-4 pb-8 sm:px-6" role="status">
+            {sync === "failed" ? (
+              <div className="rounded-2xl border border-white/10 bg-ink-900/80 px-5 py-4">
+                <p className="font-bold">Не удалось обновить расписание.</p>
+                {lastRead?.[kind] && (
+                  <p className="mt-1 text-sm text-white/65">
+                    Последняя загрузка {new Date(lastRead[kind]).toLocaleString("ru-RU", {
+                      timeZone: "Europe/Moscow", day: "numeric", month: "short", hour: "2-digit", minute: "2-digit",
+                    })} МСК
+                  </p>
+                )}
+                <button type="button" className="mt-2 min-h-11 font-extrabold text-neon"
+                  onClick={() => setRetry((n) => n + 1)}>
+                  Повторить загрузку
+                </button>
+              </div>
+            ) : "Загружаем расписание…"}
+          </section>
+        )}
+
+        {empty && (cyber || sync === "ready") ? (
           <section className="mx-auto max-w-6xl px-4 pb-16 sm:px-6">
             <p className="rounded-2xl border border-white/8 bg-ink-900/80 px-5 py-6 text-base text-white/60">
               {cyber ? meta.empty : "На сегодня в расписании пока нет подтверждённых матчей."}

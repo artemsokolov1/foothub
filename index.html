@@ -20,21 +20,17 @@
           "error",
           function (event) {
             var el = event.target;
-            if (!el || el.tagName !== "SCRIPT" || !el.src) return;
+            if (!el || el.tagName !== "SCRIPT" || el.type !== "module" || !el.src) return;
+            var url = new URL(el.src, document.baseURI);
+            if (url.origin !== location.origin || !url.pathname.startsWith("/assets/index-")) return;
             try {
               if (sessionStorage.getItem(KEY)) return;
               sessionStorage.setItem(KEY, "1");
-            } catch (e) {}
+            } catch (e) { return; }
             location.reload();
           },
           true
         );
-        addEventListener("load", function () {
-          var root = document.getElementById("root");
-          if (root && root.firstChild) {
-            try { sessionStorage.removeItem(KEY); } catch (e) {}
-          }
-        });
       })();
     </script>
 

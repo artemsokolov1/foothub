@@ -1,7 +1,8 @@
 import { defineConfig } from "vite";
 import react from "@vitejs/plugin-react";
 import tailwindcss from "@tailwindcss/vite";
-import { copyFileSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from "node:fs";
+import { ROUTE_META, pagePath, matchPath } from "./src/routes.js";
+import { existsSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 // Tailwind 4 подключается плагином, отдельного конфига и postcss не нужно.
@@ -37,36 +38,6 @@ function dropInternalFiles() {
   };
 }
 
-// Мета-теги разделов. Без них все копии index.html несли один и тот же
-// title и canonical на "/", то есть сами вычёркивали себя из индекса: для
-// поисковика это была одна страница в четырёх адресах. Особенно бьёт по
-// Яндексу — он почти не исполняет JS и видит только эту заготовку.
-const ROUTE_META = {
-  football: {
-    title: "Прогнозы на футбол сегодня — бесплатно | FootHub",
-    description:
-      "Бесплатные прогнозы на футбол на сегодня: матчи дня, ставки экспертов и коэффициенты. Смотри разбор каждого матча и забирай фрибет.",
-    heading: "Прогнозы на футбол сегодня",
-  },
-  hockey: {
-    title: "Прогнозы на хоккей и КХЛ сегодня — бесплатно | FootHub",
-    description:
-      "Бесплатные прогнозы на хоккей: матчи КХЛ на сегодня, ставки и коэффициенты. Разбор каждой игры и бонусы букмекеров.",
-    heading: "Прогнозы на хоккей и КХЛ сегодня",
-  },
-  esports: {
-    title: "Расписание CS2 и Dota 2 на неделю | FootHub",
-    description:
-      "Календарь матчей CS2 и Dota 2 на ближайшие семь дней. Команды, турниры, форматы серий и время начала по Москве.",
-    heading: "Расписание матчей CS2 и Dota 2",
-  },
-  games: {
-    title: "Мини-игры про футбол — играть бесплатно | FootHub",
-    description:
-      "Бесплатные мини-игры про футбол: говорящий Бен, кубик и «кто выиграет». Без регистрации, прямо в браузере. 18+, для развлечения.",
-    heading: "Мини-игры про футбол",
-  },
-};
 
 /**
  * GitHub Pages не умеет rewrite: копии index.html на вложенных путях и 404.
@@ -87,8 +58,8 @@ function notFoundPage(html) {
         </p>
         <p style="display:flex;flex-wrap:wrap;gap:.75rem;margin:0">
           <a href="/" style="padding:.85rem 1.4rem;border-radius:.9rem;background:#b6ff3c;color:#050608;font-weight:800;text-decoration:none">На главную</a>
-          <a href="/football" style="padding:.85rem 1.4rem;border-radius:.9rem;border:1px solid #ffffff24;color:#fff;font-weight:700;text-decoration:none">Прогнозы на футбол</a>
-          <a href="/hockey" style="padding:.85rem 1.4rem;border-radius:.9rem;border:1px solid #ffffff24;color:#fff;font-weight:700;text-decoration:none">Хоккей</a>
+          <a href="/football/" style="padding:.85rem 1.4rem;border-radius:.9rem;border:1px solid #ffffff24;color:#fff;font-weight:700;text-decoration:none">Прогнозы на футбол</a>
+          <a href="/hockey/" style="padding:.85rem 1.4rem;border-radius:.9rem;border:1px solid #ffffff24;color:#fff;font-weight:700;text-decoration:none">Хоккей</a>
         </p>
       </main>`;
   return html
@@ -132,16 +103,35 @@ function prerenderMatches(route) {
         (when ? `<span style="float:right;color:#ffffff66;letter-spacing:0">${when}</span>` : "") +
         `</p><p style="margin:0;font-size:1.05rem;font-weight:800">${title}</p>`;
       return m.page
-        ? `<li><a href="${esc(m.page)}" style="display:block;padding:1rem;border-radius:1rem;border:1px solid #ffffff14;background:#0a0c10cc;color:#eef1f6;text-decoration:none">${inner}</a></li>`
+        ? `<li><a href="${esc(matchPath(m.page))}" style="display:block;padding:1rem;border-radius:1rem;border:1px solid #ffffff14;background:#0a0c10cc;color:#eef1f6;text-decoration:none">${inner}</a></li>`
         : `<li style="padding:1rem;border-radius:1rem;border:1px solid #ffffff14;background:#0a0c10cc">${inner}</li>`;
     })
     .join("");
   return `<ul style="list-style:none;margin:0;padding:0;display:grid;gap:.75rem">${items}</ul>`;
 }
 
+// Архив прогнозов состоит из статических файлов старых выпусков.
+// Меняем только внутренние адреса в итоговой сборке, сохраняя исходный архив.
+function normalizeArchive() {
+  for (const sport of ["football", "hockey", "esports"]) {
+    const dir = join("dist", sport);
+    for (const item of readdirSync(dir, { withFileTypes: true })) {
+      if (!item.isDirectory()) continue;
+      const path = join(dir, item.name, "index.html");
+      if (!existsSync(path)) continue;
+      const source = readFileSync(path, "utf8");
+      const result = source.replace(
+        /((?:href=|content=|"(?:item|url)"\s*:\s*)"(?:https:\/\/foothub\.ru)?\/(?:football|hockey|esports|games)(?:\/[^/"?#\s]+)?)"/g,
+        '$1/"',
+      );
+      if (result !== source) writeFileSync(path, result);
+    }
+  }
+}
+
 function spaFallbacks() {
   const swap = (html, route, meta) => {
-    const url = `https://foothub.ru/${route}`;
+    const url = `https://foothub.ru${pagePath(route)}`;
     return html
       .replace(/<title>[^<]*<\/title>/, `<title>${meta.title}</title>`)
       .replace(
@@ -152,6 +142,8 @@ function spaFallbacks() {
         /(<link rel="canonical" href=")[^"]*(")/,
         `$1${url}$2`,
       )
+      .replace(/(<meta\s+property="og:description"\s+content=")[^"]*(")/, `$1${meta.description}$2`)
+      .replace(/(<meta name="twitter:title" content=")[^"]*(")/, `$1${meta.title}$2`)
       .replace(/(<meta property="og:url" content=")[^"]*(")/, `$1${url}$2`)
       .replace(/(<meta property="og:title" content=")[^"]*(")/, `$1${meta.title}$2`)
       .replace(
@@ -175,12 +167,12 @@ function spaFallbacks() {
       // человек искал счёт матча, а попал на непонятную витрину.
       // noindex обязателен: страница не должна попасть в выдачу сама.
       writeFileSync("dist/404.html", notFoundPage(html));
-      for (const rel of ["games", "games/yesno", "games/dice", "games/winner", "football", "hockey", "esports"]) {
+      for (const [rel, meta] of Object.entries(ROUTE_META)) {
+        if (!rel) continue;
         mkdirSync(join("dist", rel), { recursive: true });
-        const meta = ROUTE_META[rel];
-        if (meta) writeFileSync(join("dist", rel, "index.html"), swap(html, rel, meta));
-        else copyFileSync(index, join("dist", rel, "index.html"));
+        writeFileSync(join("dist", rel, "index.html"), swap(html, rel, meta));
       }
+      normalizeArchive();
     },
   };
 }

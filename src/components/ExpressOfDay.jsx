@@ -1,3 +1,4 @@
+import { matchPath } from "../routes";
 import { motion } from "framer-motion";
 import { Send } from "lucide-react";
 import { CHANNELS } from "../data/bookmakers";
@@ -83,7 +84,7 @@ export default function ExpressOfDay({
         }`}
       >
         {parlays.map((parlay, index) => {
-          const href = parlay.page || "";
+          const href = matchPath(parlay.page);
           const inner = (
             <>
               <div className="flex items-start justify-between gap-3">

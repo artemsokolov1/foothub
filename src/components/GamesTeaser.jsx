@@ -34,7 +34,7 @@ export default function GamesTeaser() {
           return (
             <li key={game.slug}>
               <Link
-                to={`/games/${game.slug}`}
+                to={`/games/${game.slug}/`}
                 className="flex min-h-11 items-center gap-3 rounded-2xl border border-white/8 bg-ink-900/80 px-4 py-4 transition-colors hover:border-neon/35"
               >
                 <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-neon/15 text-neon">
@@ -55,7 +55,7 @@ export default function GamesTeaser() {
       </ul>
 
       <Link
-        to="/games"
+        to="/games/"
         className="mt-5 inline-flex min-h-11 items-center text-sm font-extrabold text-neon"
       >
         Все игры

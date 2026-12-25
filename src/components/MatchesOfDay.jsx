@@ -1,3 +1,4 @@
+import { matchPath } from "../routes";
 import { motion } from "framer-motion";
 import { useClock } from "../moscow";
 
@@ -63,7 +64,7 @@ export default function MatchesOfDay({ matches, title = "Матчи дня" }) {
       </motion.h2>
       <ul className="mt-6 grid grid-cols-1 gap-3 sm:mt-8 sm:grid-cols-2">
         {list.map((match, index) => {
-          const href = match.page || "";
+          const href = matchPath(match.page);
           const inner = (
             <>
               <div className="flex items-baseline justify-between gap-3">
