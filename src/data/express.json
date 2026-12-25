@@ -27,17 +27,6 @@
     "parlays": [],
     "matches": [
       {
-        "home": "Lynn Vision Gaming",
-        "away": "DQZS",
-        "game": "CS2",
-        "kickoff": "06:00",
-        "startTime": 1798167600,
-        "league": "VOID Masters 2026",
-        "format": "Bo3",
-        "source": "Liquipedia",
-        "slug": "cs2-1798167600-Lynn Vision Gaming-DQZS"
-      },
-      {
         "home": "Yangon Galacticos",
         "away": "Cloud Rising",
         "game": "Dota 2",
