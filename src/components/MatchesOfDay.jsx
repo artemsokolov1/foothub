@@ -1,4 +1,31 @@
 import { motion } from "framer-motion";
+import { useClock } from "../moscow";
+
+function MatchPrices({ match, now }) {
+  const line = match.line1x2;
+  const kickoff = match.kickoffEpoch ?? match.startTime;
+  if (!line || !(kickoff * 1000 > now) || !Number.isFinite(line.checked) ||
+      !Array.isArray(line.values) || line.values.length !== 3 ||
+      !line.values.every(x => Number.isFinite(x) && x > 1)) return null;
+  const checked = line.checked * 1000;
+  if (checked > now || now - checked > 3 * 3600000) return null;
+  const stamp = new Date(checked).toLocaleTimeString("ru-RU", {
+    hour: "2-digit", minute: "2-digit", timeZone: "Europe/Moscow",
+  });
+  return (
+    <div className="mt-3">
+      <div className="flex gap-2 text-sm tabular-nums">
+        {["П1", "Х", "П2"].map((name, i) => (
+          <span key={name} className="flex flex-1 items-baseline justify-between rounded-lg bg-white/5 px-2 py-2">
+            <span className="text-xs text-white/65">{name}</span>
+            <strong>{line.values[i].toFixed(2).replace(".", ",")}</strong>
+          </span>
+        ))}
+      </div>
+      <p className="mt-2 text-xs text-white/65">Основное время · {line.book} · {stamp} МСК</p>
+    </div>
+  );
+}
 
 /**
  * Обычные матчи дня с витрины stavka — отдельно от экспресса.
@@ -14,6 +41,7 @@ function kickoffMinutes(match) {
 }
 
 export default function MatchesOfDay({ matches, title = "Матчи дня" }) {
+  const now = useClock();
   const list = Array.isArray(matches)
     ? [...matches].sort((a, b) => kickoffMinutes(a) - kickoffMinutes(b))
     : [];
@@ -60,6 +88,7 @@ export default function MatchesOfDay({ matches, title = "Матчи дня" }) {
               <p className="mt-1 text-lg font-extrabold tracking-tight">
                 {match.home} — {match.away}
               </p>
+              <MatchPrices match={match} now={now} />
               {href ? (
                 <p className="mt-2 text-xs font-bold tracking-wide text-neon/80">
                   Прогноз →
