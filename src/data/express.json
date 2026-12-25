@@ -27,17 +27,6 @@
     "parlays": [],
     "matches": [
       {
-        "home": "Team Nemesis",
-        "away": "Young27",
-        "game": "CS2",
-        "kickoff": "18:00",
-        "startTime": 1798210800,
-        "league": "CyberClash Season 3",
-        "format": "Bo3",
-        "source": "Liquipedia",
-        "slug": "cs2-1798210800-Team Nemesis-Young27"
-      },
-      {
         "home": "Kalmychata",
         "away": "Natus Vincere",
         "game": "Dota 2",
@@ -58,6 +47,28 @@
         "format": "Bo3",
         "source": "Liquipedia",
         "slug": "dota-1798214400-Yellow Submarine-4Pirates"
+      },
+      {
+        "home": "NS Club",
+        "away": "Rostik999 Club",
+        "game": "Dota 2",
+        "kickoff": "19:00",
+        "startTime": 1798214400,
+        "league": "WINLINE Star Series Season 5",
+        "format": "Bo3",
+        "source": "Liquipedia",
+        "slug": "dota-1798214400-NS Club-Rostik999 Club"
+      },
+      {
+        "home": "Team Nemesis",
+        "away": "Young27",
+        "game": "CS2",
+        "kickoff": "19:00",
+        "startTime": 1798214400,
+        "league": "CyberClash Season 3",
+        "format": "Bo3",
+        "source": "Liquipedia",
+        "slug": "cs2-1798214400-Team Nemesis-Young27"
       },
       {
         "home": "Zero Tenacity",
@@ -82,6 +93,17 @@
         "slug": "dota-1798225200-Froglings-CyberHero"
       },
       {
+        "home": "Stariy Bog Club",
+        "away": "Rostikfacekid Club",
+        "game": "Dota 2",
+        "kickoff": "22:00",
+        "startTime": 1798225200,
+        "league": "WINLINE Star Series Season 5",
+        "format": "Bo3",
+        "source": "Liquipedia",
+        "slug": "dota-1798225200-Stariy Bog Club-Rostikfacekid Club"
+      },
+      {
         "home": "Lynn Vision Gaming",
         "away": "Morningstar",
         "game": "CS2",
@@ -93,15 +115,15 @@
         "slug": "cs2-1798254000-Lynn Vision Gaming-Morningstar"
       },
       {
-        "home": "Cloud Rising",
-        "away": "Execration",
+        "home": "Direborn Esports",
+        "away": "Yangon Galacticos",
         "game": "Dota 2",
         "kickoff": "07:00",
         "startTime": 1798257600,
         "league": "EPL World SEA S21",
         "format": "Bo3",
         "source": "Liquipedia",
-        "slug": "dota-1798257600-Cloud Rising-Execration"
+        "slug": "dota-1798257600-Direborn Esports-Yangon Galacticos"
       },
       {
         "home": "Cloud Rising",
@@ -113,28 +135,6 @@
         "format": "Bo3",
         "source": "Liquipedia",
         "slug": "dota-1798261200-Cloud Rising-Team Resilience"
-      },
-      {
-        "home": "Direborn Esports",
-        "away": "Yangon Galacticos",
-        "game": "Dota 2",
-        "kickoff": "10:00",
-        "startTime": 1798268400,
-        "league": "EPL World SEA S21",
-        "format": "Bo3",
-        "source": "Liquipedia",
-        "slug": "dota-1798268400-Direborn Esports-Yangon Galacticos"
-      },
-      {
-        "home": "Xtreme Gaming",
-        "away": "Team Tidebound",
-        "game": "Dota 2",
-        "kickoff": "11:00",
-        "startTime": 1798272000,
-        "league": "ESL Challenger CN S4",
-        "format": "Bo3",
-        "source": "Liquipedia",
-        "slug": "dota-1798272000-Xtreme Gaming-Team Tidebound"
       }
     ]
   }
