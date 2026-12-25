@@ -1,36 +1,36 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-25",
   "source": "Спорт-Экспресс",
   "items": [
     {
-      "title": "Fanatik: «Галатасарай» начал переговоры с «Зенитом» об аренде Аугусто",
-      "url": "https://www.sport-express.ru/football/rfpl/news/fanatik-galatasaray-nachal-peregovory-s-zenitom-ob-arende-augusto-2489270/",
+      "title": "Безуглов: «Во время операции был в сознании: хирург работал, а я смотрел в монитор»",
+      "url": "https://www.sport-express.ru/football/rfpl/news/cska-eduard-bezuglov-rasskazal-chto-byl-v-soznanii-vo-vremya-operacii-posle-infarkta-2489727/",
       "source": "Спорт-Экспресс",
       "hours": 0.1
     },
     {
-      "title": "«Барселона» объявила о продлении контракта с Берналем до 2031 года",
-      "url": "https://www.sport-express.ru/football/spain/news/barselona-obyavila-o-prodlenii-kontrakta-s-bernalem-do-2031-goda-2489267/",
-      "source": "Спорт-Экспресс",
-      "hours": 0.2
-    },
-    {
-      "title": "La Gazzetta dello Sport: «Лечче» рассматривает кандидатуры Умтити, Станковича и Пирло на пост главного тренера",
-      "url": "https://www.sport-express.ru/football/italy/news/la-gazzetta-dello-sport-lechche-rassmatrivaet-kandidatury-umtiti-stankovicha-i-pirlo-na-post-glavnogo-trenera-2489264/",
-      "source": "Спорт-Экспресс",
-      "hours": 0.4
-    },
-    {
-      "title": "«Краснодар» и «Локомотив» проявляют интерес к нападающему сборной Парагвая Бенитесу",
-      "url": "https://www.sport-express.ru/football/rfpl/news/krasnodar-i-lokomotiv-proyavlyayut-interes-k-napadayuschemu-sbornoy-paragvaya-benitesu-2489263/",
+      "title": "Безуглов об инфаркте: «Если бы я был не в Москве, то, скорее всего, сейчас бы мы с вами не разговаривали»",
+      "url": "https://www.sport-express.ru/football/rfpl/news/vrach-cska-eduard-bezuglov-rasskazal-o-perenesennom-infarkte-2489726/",
       "source": "Спорт-Экспресс",
       "hours": 0.5
     },
     {
-      "title": "«Аль-Ахли» — «Аль-Наср»: прогноз и коэффициенты на финал Суперкубка Саудовской Аравии",
-      "url": "https://www.sport-express.ru/football/foreign/news/al-ahli-al-nasr-prognoz-koefficient-i-stavka-na-match-finala-superkubka-saudovskoy-aravii-23-dekabrya-2026-2489202/",
+      "title": "Экс-нападающий «Милана» Робиньо временно вышел из тюрьмы на период новогодних праздников",
+      "url": "https://www.sport-express.ru/football/spain/news/eks-napadayuschiy-milana-robino-vremenno-vyshel-iz-tyurmy-na-period-novogodnih-prazdnikov-2489724/",
       "source": "Спорт-Экспресс",
-      "hours": 0.5
+      "hours": 0.6
+    },
+    {
+      "title": "Председатель совета директоров «Динамо» Ивлев заявил, что команда ведет себя по-чемпионски",
+      "url": "https://www.sport-express.ru/football/rfpl/news/predsedatel-soveta-direktorov-dinamo-ivlev-zayavil-chto-komanda-vedet-sebya-po-chempionski-2489725/",
+      "source": "Спорт-Экспресс",
+      "hours": 0.7
+    },
+    {
+      "title": "The Athletic: «Реал» не собирается досрочно возвращать Мастантуоно из аренды в «Фиорентине»",
+      "url": "https://www.sport-express.ru/football/italy/news/the-athletic-real-ne-sobiraetsya-dosrochno-vozvraschat-mastantuono-iz-arendy-v-fiorentine-2489723/",
+      "source": "Спорт-Экспресс",
+      "hours": 0.9
     }
   ]
 }

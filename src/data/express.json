@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-25",
   "football": {
-    "date": "2026-12-23",
+    "date": "2026-12-25",
     "kind": "football",
     "slug": "",
     "source": "api-football",
@@ -10,7 +10,7 @@
     "matches": []
   },
   "hockey": {
-    "date": "2026-12-23",
+    "date": "2026-12-25",
     "kind": "hockey",
     "slug": "",
     "source": "api-football",

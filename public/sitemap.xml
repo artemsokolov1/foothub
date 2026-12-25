@@ -581,26 +581,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/23-11-2026-internacional-vitoria</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://foothub.ru/football/24-11-2026-arsenal-borussiadortmund</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://foothub.ru/football/24-11-2026-bodoglimt-lasklinz</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://foothub.ru/football/24-11-2026-galatasaray-astonvilla</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://foothub.ru/football/25-11-2026-clubbruggekv-liverpool</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
