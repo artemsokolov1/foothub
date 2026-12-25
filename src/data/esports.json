@@ -2,18 +2,6 @@
   "date": "2026-12-25",
   "items": [
     {
-      "match_id": "dota-1798182000-Direborn Esports-RyVex Esports",
-      "start_time": 1798182000,
-      "home": "Direborn Esports",
-      "away": "RyVex Esports",
-      "league": "EPL World SEA S21",
-      "format": "Bo3",
-      "source": "Liquipedia",
-      "radiant": "Direborn Esports",
-      "dire": "RyVex Esports",
-      "kind": "dota2"
-    },
-    {
       "match_id": "dota-1798185600-Team Spirit Academy-ggsel",
       "start_time": 1798185600,
       "home": "Team Spirit Academy",
@@ -95,6 +83,18 @@
       "source": "Liquipedia",
       "radiant": "Froglings",
       "dire": "CyberHero",
+      "kind": "dota2"
+    },
+    {
+      "match_id": "dota-1798261200-Cloud Rising-Team Resilience",
+      "start_time": 1798261200,
+      "home": "Cloud Rising",
+      "away": "Team Resilience",
+      "league": "ESL Challenger CN S4",
+      "format": "Bo3",
+      "source": "Liquipedia",
+      "radiant": "Cloud Rising",
+      "dire": "Team Resilience",
       "kind": "dota2"
     },
     {

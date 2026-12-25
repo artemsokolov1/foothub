@@ -27,17 +27,6 @@
     "parlays": [],
     "matches": [
       {
-        "home": "Direborn Esports",
-        "away": "RyVex Esports",
-        "game": "Dota 2",
-        "kickoff": "10:00",
-        "startTime": 1798182000,
-        "league": "EPL World SEA S21",
-        "format": "Bo3",
-        "source": "Liquipedia",
-        "slug": "dota-1798182000-Direborn Esports-RyVex Esports"
-      },
-      {
         "home": "Team Spirit Academy",
         "away": "ggsel",
         "game": "Dota 2",
@@ -124,6 +113,17 @@
         "format": "Bo3",
         "source": "Liquipedia",
         "slug": "dota-1798225200-Froglings-CyberHero"
+      },
+      {
+        "home": "Cloud Rising",
+        "away": "Team Resilience",
+        "game": "Dota 2",
+        "kickoff": "08:00",
+        "startTime": 1798261200,
+        "league": "ESL Challenger CN S4",
+        "format": "Bo3",
+        "source": "Liquipedia",
+        "slug": "dota-1798261200-Cloud Rising-Team Resilience"
       }
     ]
   }
