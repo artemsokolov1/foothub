@@ -1,60 +1,6 @@
 {
   "football": [
     {
-      "startTime": 1798207200,
-      "kickoff": "17:00",
-      "home": "Аль-Рамта",
-      "away": "Аль-Вихдат",
-      "league": "Иордания",
-      "game": "Футбол",
-      "source": "sports"
-    },
-    {
-      "startTime": 1798210800,
-      "kickoff": "18:00",
-      "home": "Аль-Иттифак Макаба",
-      "away": "Аль-Али",
-      "league": "Бахрейн",
-      "game": "Футбол",
-      "source": "sports"
-    },
-    {
-      "startTime": 1798210800,
-      "kickoff": "18:00",
-      "home": "Манама",
-      "away": "Аль-Наджма",
-      "league": "Бахрейн",
-      "game": "Футбол",
-      "source": "sports"
-    },
-    {
-      "startTime": 1798210800,
-      "kickoff": "18:00",
-      "home": "Порт Сити",
-      "away": "Сведру Олл Блэкс",
-      "league": "Гана",
-      "game": "Футбол",
-      "source": "sports"
-    },
-    {
-      "startTime": 1798218000,
-      "kickoff": "20:00",
-      "home": "УСМ Алжир",
-      "away": "МК Алжир",
-      "league": "Алжир",
-      "game": "Футбол",
-      "line1x2": {
-        "values": [
-          2.5,
-          2.6,
-          3.25
-        ],
-        "book": "Фонбет",
-        "checked": 1798211285
-      },
-      "source": "sports"
-    },
-    {
       "startTime": 1798288200,
       "kickoff": "15:30",
       "home": "Астон Вилла",
@@ -73,14 +19,6 @@
     {
       "startTime": 1798297200,
       "kickoff": "18:00",
-      "home": "Ипсвич Таун",
-      "away": "Брентфорд",
-      "league": "АПЛ",
-      "game": "Футбол"
-    },
-    {
-      "startTime": 1798297200,
-      "kickoff": "18:00",
       "home": "Тоттенхэм",
       "away": "Борнмут",
       "league": "АПЛ",
@@ -91,6 +29,14 @@
       "kickoff": "18:00",
       "home": "Эвертон",
       "away": "Сандерленд",
+      "league": "АПЛ",
+      "game": "Футбол"
+    },
+    {
+      "startTime": 1798297200,
+      "kickoff": "18:00",
+      "home": "Ипсвич Таун",
+      "away": "Брентфорд",
       "league": "АПЛ",
       "game": "Футбол"
     },
@@ -169,24 +115,6 @@
   ],
   "footballDate": "2026-12-25",
   "hockey": [
-    {
-      "startTime": 1798214400,
-      "kickoff": "19:00",
-      "home": "Нефтехимик",
-      "away": "Ак Барс",
-      "league": "КХЛ",
-      "game": "Хоккей",
-      "line1x2": {
-        "values": [
-          2.7,
-          4.2,
-          2.25
-        ],
-        "book": "Фонбет",
-        "checked": 1798211286
-      },
-      "source": "sports"
-    },
     {
       "startTime": 1798326000,
       "kickoff": "02:00",
