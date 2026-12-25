@@ -2,54 +2,6 @@
   "date": "2026-12-25",
   "items": [
     {
-      "match_id": "dota-1798214400-Kalmychata-Natus Vincere",
-      "start_time": 1798214400,
-      "home": "Kalmychata",
-      "away": "Natus Vincere",
-      "league": "EPL Masters IV",
-      "format": "Bo3",
-      "source": "Liquipedia",
-      "radiant": "Kalmychata",
-      "dire": "Natus Vincere",
-      "kind": "dota2"
-    },
-    {
-      "match_id": "dota-1798214400-Yellow Submarine-4Pirates",
-      "start_time": 1798214400,
-      "home": "Yellow Submarine",
-      "away": "4Pirates",
-      "league": "CIS Battle 5",
-      "format": "Bo3",
-      "source": "Liquipedia",
-      "radiant": "Yellow Submarine",
-      "dire": "4Pirates",
-      "kind": "dota2"
-    },
-    {
-      "match_id": "dota-1798214400-NS Club-Rostik999 Club",
-      "start_time": 1798214400,
-      "home": "NS Club",
-      "away": "Rostik999 Club",
-      "league": "WINLINE Star Series Season 5",
-      "format": "Bo3",
-      "source": "Liquipedia",
-      "radiant": "NS Club",
-      "dire": "Rostik999 Club",
-      "kind": "dota2"
-    },
-    {
-      "match_id": "dota-1798218000-Zero Tenacity-Monaspa",
-      "start_time": 1798218000,
-      "home": "Zero Tenacity",
-      "away": "Monaspa",
-      "league": "CIS Battle 5",
-      "format": "Bo3",
-      "source": "Liquipedia",
-      "radiant": "Zero Tenacity",
-      "dire": "Monaspa",
-      "kind": "dota2"
-    },
-    {
       "match_id": "dota-1798225200-Froglings-CyberHero",
       "start_time": 1798225200,
       "home": "Froglings",
@@ -98,14 +50,40 @@
       "kind": "dota2"
     },
     {
-      "match_id": "cs2-1798214400-Team Nemesis-Young27",
-      "start_time": 1798214400,
-      "home": "Team Nemesis",
-      "away": "Young27",
-      "league": "CyberClash Season 3",
+      "match_id": "dota-1798268400-Cloud Rising-Execration",
+      "start_time": 1798268400,
+      "home": "Cloud Rising",
+      "away": "Execration",
+      "league": "EPL World SEA S21",
       "format": "Bo3",
       "source": "Liquipedia",
-      "kind": "csgo"
+      "radiant": "Cloud Rising",
+      "dire": "Execration",
+      "kind": "dota2"
+    },
+    {
+      "match_id": "dota-1798272000-Legends Gaming-Monaspa",
+      "start_time": 1798272000,
+      "home": "Legends Gaming",
+      "away": "Monaspa",
+      "league": "CIS Battle 5",
+      "format": "Bo3",
+      "source": "Liquipedia",
+      "radiant": "Legends Gaming",
+      "dire": "Monaspa",
+      "kind": "dota2"
+    },
+    {
+      "match_id": "dota-1798272000-Xtreme Gaming-Team Tidebound",
+      "start_time": 1798272000,
+      "home": "Xtreme Gaming",
+      "away": "Team Tidebound",
+      "league": "ESL Challenger CN S4",
+      "format": "Bo3",
+      "source": "Liquipedia",
+      "radiant": "Xtreme Gaming",
+      "dire": "Team Tidebound",
+      "kind": "dota2"
     },
     {
       "match_id": "cs2-1798254000-Lynn Vision Gaming-Morningstar",

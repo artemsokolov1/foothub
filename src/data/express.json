@@ -27,61 +27,6 @@
     "parlays": [],
     "matches": [
       {
-        "home": "Kalmychata",
-        "away": "Natus Vincere",
-        "game": "Dota 2",
-        "kickoff": "19:00",
-        "startTime": 1798214400,
-        "league": "EPL Masters IV",
-        "format": "Bo3",
-        "source": "Liquipedia",
-        "slug": "dota-1798214400-Kalmychata-Natus Vincere"
-      },
-      {
-        "home": "Yellow Submarine",
-        "away": "4Pirates",
-        "game": "Dota 2",
-        "kickoff": "19:00",
-        "startTime": 1798214400,
-        "league": "CIS Battle 5",
-        "format": "Bo3",
-        "source": "Liquipedia",
-        "slug": "dota-1798214400-Yellow Submarine-4Pirates"
-      },
-      {
-        "home": "NS Club",
-        "away": "Rostik999 Club",
-        "game": "Dota 2",
-        "kickoff": "19:00",
-        "startTime": 1798214400,
-        "league": "WINLINE Star Series Season 5",
-        "format": "Bo3",
-        "source": "Liquipedia",
-        "slug": "dota-1798214400-NS Club-Rostik999 Club"
-      },
-      {
-        "home": "Team Nemesis",
-        "away": "Young27",
-        "game": "CS2",
-        "kickoff": "19:00",
-        "startTime": 1798214400,
-        "league": "CyberClash Season 3",
-        "format": "Bo3",
-        "source": "Liquipedia",
-        "slug": "cs2-1798214400-Team Nemesis-Young27"
-      },
-      {
-        "home": "Zero Tenacity",
-        "away": "Monaspa",
-        "game": "Dota 2",
-        "kickoff": "20:00",
-        "startTime": 1798218000,
-        "league": "CIS Battle 5",
-        "format": "Bo3",
-        "source": "Liquipedia",
-        "slug": "dota-1798218000-Zero Tenacity-Monaspa"
-      },
-      {
         "home": "Froglings",
         "away": "CyberHero",
         "game": "Dota 2",
@@ -135,6 +80,39 @@
         "format": "Bo3",
         "source": "Liquipedia",
         "slug": "dota-1798261200-Cloud Rising-Team Resilience"
+      },
+      {
+        "home": "Cloud Rising",
+        "away": "Execration",
+        "game": "Dota 2",
+        "kickoff": "10:00",
+        "startTime": 1798268400,
+        "league": "EPL World SEA S21",
+        "format": "Bo3",
+        "source": "Liquipedia",
+        "slug": "dota-1798268400-Cloud Rising-Execration"
+      },
+      {
+        "home": "Legends Gaming",
+        "away": "Monaspa",
+        "game": "Dota 2",
+        "kickoff": "11:00",
+        "startTime": 1798272000,
+        "league": "CIS Battle 5",
+        "format": "Bo3",
+        "source": "Liquipedia",
+        "slug": "dota-1798272000-Legends Gaming-Monaspa"
+      },
+      {
+        "home": "Xtreme Gaming",
+        "away": "Team Tidebound",
+        "game": "Dota 2",
+        "kickoff": "11:00",
+        "startTime": 1798272000,
+        "league": "ESL Challenger CN S4",
+        "format": "Bo3",
+        "source": "Liquipedia",
+        "slug": "dota-1798272000-Xtreme Gaming-Team Tidebound"
       }
     ]
   }
