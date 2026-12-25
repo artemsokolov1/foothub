@@ -62,6 +62,18 @@
       "kind": "dota2"
     },
     {
+      "match_id": "dota-1798279200-RISE-Froglings",
+      "start_time": 1798279200,
+      "home": "RISE",
+      "away": "Froglings",
+      "league": "EPL Masters IV",
+      "format": "Bo3",
+      "source": "Liquipedia",
+      "radiant": "RISE",
+      "dire": "Froglings",
+      "kind": "dota2"
+    },
+    {
       "match_id": "dota-1798282800-Yellow Submarine-4Pirates",
       "start_time": 1798282800,
       "home": "Yellow Submarine",
@@ -83,18 +95,6 @@
       "source": "Liquipedia",
       "radiant": "LEGION",
       "dire": "Natus Vincere",
-      "kind": "dota2"
-    },
-    {
-      "match_id": "dota-1798293600-Zero Tenacity-Team Spirit Academy",
-      "start_time": 1798293600,
-      "home": "Zero Tenacity",
-      "away": "Team Spirit Academy",
-      "league": "CIS Battle 5",
-      "format": "Bo3",
-      "source": "Liquipedia",
-      "radiant": "Zero Tenacity",
-      "dire": "Team Spirit Academy",
       "kind": "dota2"
     },
     {

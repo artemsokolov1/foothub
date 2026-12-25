@@ -93,6 +93,17 @@
         "slug": "dota-1798272000-Xtreme Gaming-Team Tidebound"
       },
       {
+        "home": "RISE",
+        "away": "Froglings",
+        "game": "Dota 2",
+        "kickoff": "13:00",
+        "startTime": 1798279200,
+        "league": "EPL Masters IV",
+        "format": "Bo3",
+        "source": "Liquipedia",
+        "slug": "dota-1798279200-RISE-Froglings"
+      },
+      {
         "home": "Yellow Submarine",
         "away": "4Pirates",
         "game": "Dota 2",
@@ -113,17 +124,6 @@
         "format": "Bo3",
         "source": "Liquipedia",
         "slug": "dota-1798290000-LEGION-Natus Vincere"
-      },
-      {
-        "home": "Zero Tenacity",
-        "away": "Team Spirit Academy",
-        "game": "Dota 2",
-        "kickoff": "17:00",
-        "startTime": 1798293600,
-        "league": "CIS Battle 5",
-        "format": "Bo3",
-        "source": "Liquipedia",
-        "slug": "dota-1798293600-Zero Tenacity-Team Spirit Academy"
       },
       {
         "home": "WW TEAM",
