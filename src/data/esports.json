@@ -74,6 +74,18 @@
       "kind": "dota2"
     },
     {
+      "match_id": "dota-1798257600-Cloud Rising-Execration",
+      "start_time": 1798257600,
+      "home": "Cloud Rising",
+      "away": "Execration",
+      "league": "EPL World SEA S21",
+      "format": "Bo3",
+      "source": "Liquipedia",
+      "radiant": "Cloud Rising",
+      "dire": "Execration",
+      "kind": "dota2"
+    },
+    {
       "match_id": "dota-1798261200-Cloud Rising-Team Resilience",
       "start_time": 1798261200,
       "home": "Cloud Rising",
@@ -83,18 +95,6 @@
       "source": "Liquipedia",
       "radiant": "Cloud Rising",
       "dire": "Team Resilience",
-      "kind": "dota2"
-    },
-    {
-      "match_id": "dota-1798272000-Xtreme Gaming-Team Tidebound",
-      "start_time": 1798272000,
-      "home": "Xtreme Gaming",
-      "away": "Team Tidebound",
-      "league": "ESL Challenger CN S4",
-      "format": "Bo3",
-      "source": "Liquipedia",
-      "radiant": "Xtreme Gaming",
-      "dire": "Team Tidebound",
       "kind": "dota2"
     },
     {

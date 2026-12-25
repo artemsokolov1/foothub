@@ -105,6 +105,17 @@
       },
       {
         "home": "Cloud Rising",
+        "away": "Execration",
+        "game": "Dota 2",
+        "kickoff": "07:00",
+        "startTime": 1798257600,
+        "league": "EPL World SEA S21",
+        "format": "Bo3",
+        "source": "Liquipedia",
+        "slug": "dota-1798257600-Cloud Rising-Execration"
+      },
+      {
+        "home": "Cloud Rising",
         "away": "Team Resilience",
         "game": "Dota 2",
         "kickoff": "08:00",
@@ -113,17 +124,6 @@
         "format": "Bo3",
         "source": "Liquipedia",
         "slug": "dota-1798261200-Cloud Rising-Team Resilience"
-      },
-      {
-        "home": "Xtreme Gaming",
-        "away": "Team Tidebound",
-        "game": "Dota 2",
-        "kickoff": "11:00",
-        "startTime": 1798272000,
-        "league": "ESL Challenger CN S4",
-        "format": "Bo3",
-        "source": "Liquipedia",
-        "slug": "dota-1798272000-Xtreme Gaming-Team Tidebound"
       }
     ]
   }
