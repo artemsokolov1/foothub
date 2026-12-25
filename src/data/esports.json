@@ -2,30 +2,6 @@
   "date": "2026-12-25",
   "items": [
     {
-      "match_id": "dota-1798225200-Froglings-CyberHero",
-      "start_time": 1798225200,
-      "home": "Froglings",
-      "away": "CyberHero",
-      "league": "EPL Masters IV",
-      "format": "Bo3",
-      "source": "Liquipedia",
-      "radiant": "Froglings",
-      "dire": "CyberHero",
-      "kind": "dota2"
-    },
-    {
-      "match_id": "dota-1798225200-Stariy Bog Club-Rostikfacekid Club",
-      "start_time": 1798225200,
-      "home": "Stariy Bog Club",
-      "away": "Rostikfacekid Club",
-      "league": "WINLINE Star Series Season 5",
-      "format": "Bo3",
-      "source": "Liquipedia",
-      "radiant": "Stariy Bog Club",
-      "dire": "Rostikfacekid Club",
-      "kind": "dota2"
-    },
-    {
       "match_id": "dota-1798257600-Direborn Esports-Yangon Galacticos",
       "start_time": 1798257600,
       "home": "Direborn Esports",
@@ -86,11 +62,57 @@
       "kind": "dota2"
     },
     {
+      "match_id": "dota-1798282800-Yellow Submarine-4Pirates",
+      "start_time": 1798282800,
+      "home": "Yellow Submarine",
+      "away": "4Pirates",
+      "league": "CIS Battle 5",
+      "format": "Bo3",
+      "source": "Liquipedia",
+      "radiant": "Yellow Submarine",
+      "dire": "4Pirates",
+      "kind": "dota2"
+    },
+    {
+      "match_id": "dota-1798290000-LEGION-Natus Vincere",
+      "start_time": 1798290000,
+      "home": "LEGION",
+      "away": "Natus Vincere",
+      "league": "EPL Masters IV",
+      "format": "Bo3",
+      "source": "Liquipedia",
+      "radiant": "LEGION",
+      "dire": "Natus Vincere",
+      "kind": "dota2"
+    },
+    {
+      "match_id": "dota-1798293600-Zero Tenacity-Team Spirit Academy",
+      "start_time": 1798293600,
+      "home": "Zero Tenacity",
+      "away": "Team Spirit Academy",
+      "league": "CIS Battle 5",
+      "format": "Bo3",
+      "source": "Liquipedia",
+      "radiant": "Zero Tenacity",
+      "dire": "Team Spirit Academy",
+      "kind": "dota2"
+    },
+    {
       "match_id": "cs2-1798254000-Lynn Vision Gaming-Morningstar",
       "start_time": 1798254000,
       "home": "Lynn Vision Gaming",
       "away": "Morningstar",
       "league": "VOID Masters 2026",
+      "format": "Bo3",
+      "source": "Liquipedia",
+      "kind": "csgo"
+    },
+    {
+      "match_id": "cs2-1798297200-WW TEAM-Team Nemesis",
+      "start_time": 1798297200,
+      "home": "WW TEAM",
+      "away": "Team Nemesis",
+      "league": "CyberClash Season 3",
       "format": "Bo3",
       "source": "Liquipedia",
       "kind": "csgo"

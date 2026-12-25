@@ -27,28 +27,6 @@
     "parlays": [],
     "matches": [
       {
-        "home": "Froglings",
-        "away": "CyberHero",
-        "game": "Dota 2",
-        "kickoff": "22:00",
-        "startTime": 1798225200,
-        "league": "EPL Masters IV",
-        "format": "Bo3",
-        "source": "Liquipedia",
-        "slug": "dota-1798225200-Froglings-CyberHero"
-      },
-      {
-        "home": "Stariy Bog Club",
-        "away": "Rostikfacekid Club",
-        "game": "Dota 2",
-        "kickoff": "22:00",
-        "startTime": 1798225200,
-        "league": "WINLINE Star Series Season 5",
-        "format": "Bo3",
-        "source": "Liquipedia",
-        "slug": "dota-1798225200-Stariy Bog Club-Rostikfacekid Club"
-      },
-      {
         "home": "Lynn Vision Gaming",
         "away": "Morningstar",
         "game": "CS2",
@@ -113,6 +91,50 @@
         "format": "Bo3",
         "source": "Liquipedia",
         "slug": "dota-1798272000-Xtreme Gaming-Team Tidebound"
+      },
+      {
+        "home": "Yellow Submarine",
+        "away": "4Pirates",
+        "game": "Dota 2",
+        "kickoff": "14:00",
+        "startTime": 1798282800,
+        "league": "CIS Battle 5",
+        "format": "Bo3",
+        "source": "Liquipedia",
+        "slug": "dota-1798282800-Yellow Submarine-4Pirates"
+      },
+      {
+        "home": "LEGION",
+        "away": "Natus Vincere",
+        "game": "Dota 2",
+        "kickoff": "16:00",
+        "startTime": 1798290000,
+        "league": "EPL Masters IV",
+        "format": "Bo3",
+        "source": "Liquipedia",
+        "slug": "dota-1798290000-LEGION-Natus Vincere"
+      },
+      {
+        "home": "Zero Tenacity",
+        "away": "Team Spirit Academy",
+        "game": "Dota 2",
+        "kickoff": "17:00",
+        "startTime": 1798293600,
+        "league": "CIS Battle 5",
+        "format": "Bo3",
+        "source": "Liquipedia",
+        "slug": "dota-1798293600-Zero Tenacity-Team Spirit Academy"
+      },
+      {
+        "home": "WW TEAM",
+        "away": "Team Nemesis",
+        "game": "CS2",
+        "kickoff": "18:00",
+        "startTime": 1798297200,
+        "league": "CyberClash Season 3",
+        "format": "Bo3",
+        "source": "Liquipedia",
+        "slug": "cs2-1798297200-WW TEAM-Team Nemesis"
       }
     ]
   }
