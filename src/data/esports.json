@@ -2,30 +2,6 @@
   "date": "2026-12-26",
   "items": [
     {
-      "match_id": "dota-1798293600-LEGION-Natus Vincere",
-      "start_time": 1798293600,
-      "home": "LEGION",
-      "away": "Natus Vincere",
-      "league": "EPL Masters IV",
-      "format": "Bo3",
-      "source": "Liquipedia",
-      "radiant": "LEGION",
-      "dire": "Natus Vincere",
-      "kind": "dota2"
-    },
-    {
-      "match_id": "dota-1798293600-Zero Tenacity-Team Spirit Academy",
-      "start_time": 1798293600,
-      "home": "Zero Tenacity",
-      "away": "Team Spirit Academy",
-      "league": "CIS Battle 5",
-      "format": "Bo3",
-      "source": "Liquipedia",
-      "radiant": "Zero Tenacity",
-      "dire": "Team Spirit Academy",
-      "kind": "dota2"
-    },
-    {
       "match_id": "dota-1798300800-Kalmychata-Yellow Submarine",
       "start_time": 1798300800,
       "home": "Kalmychata",
@@ -38,15 +14,15 @@
       "kind": "dota2"
     },
     {
-      "match_id": "dota-1798300800-Stariy Bog Club-NS Club",
+      "match_id": "dota-1798300800-Daxak Club-GPK Club",
       "start_time": 1798300800,
-      "home": "Stariy Bog Club",
-      "away": "NS Club",
+      "home": "Daxak Club",
+      "away": "GPK Club",
       "league": "WINLINE Star Series Season 5",
       "format": "Bo3",
       "source": "Liquipedia",
-      "radiant": "Stariy Bog Club",
-      "dire": "NS Club",
+      "radiant": "Daxak Club",
+      "dire": "GPK Club",
       "kind": "dota2"
     },
     {
@@ -74,14 +50,40 @@
       "kind": "dota2"
     },
     {
-      "match_id": "cs2-1798297200-WW TEAM-Team Nemesis",
-      "start_time": 1798297200,
-      "home": "WW TEAM",
-      "away": "Team Nemesis",
-      "league": "CyberClash Season 3",
+      "match_id": "dota-1798358400-Monaspa-4Pirates",
+      "start_time": 1798358400,
+      "home": "Monaspa",
+      "away": "4Pirates",
+      "league": "CIS Battle 5",
       "format": "Bo3",
       "source": "Liquipedia",
-      "kind": "csgo"
+      "radiant": "Monaspa",
+      "dire": "4Pirates",
+      "kind": "dota2"
+    },
+    {
+      "match_id": "dota-1798362000-Xtreme Gaming-Team Tidebound",
+      "start_time": 1798362000,
+      "home": "Xtreme Gaming",
+      "away": "Team Tidebound",
+      "league": "ESL Challenger CN S4",
+      "format": "Bo5",
+      "source": "Liquipedia",
+      "radiant": "Xtreme Gaming",
+      "dire": "Team Tidebound",
+      "kind": "dota2"
+    },
+    {
+      "match_id": "dota-1798380000-Legends Gaming-Yellow Submarine",
+      "start_time": 1798380000,
+      "home": "Legends Gaming",
+      "away": "Yellow Submarine",
+      "league": "CIS Battle 5",
+      "format": "Bo3",
+      "source": "Liquipedia",
+      "radiant": "Legends Gaming",
+      "dire": "Yellow Submarine",
+      "kind": "dota2"
     }
   ]
 }
