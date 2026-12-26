@@ -186,15 +186,15 @@
         "slug": "dota-1798344000-Yangon Galacticos-RyVex Esports"
       },
       {
-        "home": "Monaspa",
-        "away": "4Pirates",
+        "home": "Legends Gaming",
+        "away": "Yellow Submarine",
         "game": "Dota 2",
         "kickoff": "11:00",
         "startTime": 1798358400,
         "league": "CIS Battle 5",
         "format": "Bo3",
         "source": "Liquipedia",
-        "slug": "dota-1798358400-Monaspa-4Pirates"
+        "slug": "dota-1798358400-Legends Gaming-Yellow Submarine"
       },
       {
         "home": "Xtreme Gaming",
@@ -208,15 +208,70 @@
         "slug": "dota-1798362000-Xtreme Gaming-Team Tidebound"
       },
       {
-        "home": "Legends Gaming",
-        "away": "Yellow Submarine",
+        "home": "Daxak Club",
+        "away": "NS Club",
+        "game": "Dota 2",
+        "kickoff": "13:00",
+        "startTime": 1798365600,
+        "league": "WINLINE Star Series Season 5",
+        "format": "Bo3",
+        "source": "Liquipedia",
+        "slug": "dota-1798365600-Daxak Club-NS Club"
+      },
+      {
+        "home": "Zero Tenacity",
+        "away": "MODUS",
+        "game": "Dota 2",
+        "kickoff": "14:00",
+        "startTime": 1798369200,
+        "league": "CIS Battle 5",
+        "format": "Bo3",
+        "source": "Liquipedia",
+        "slug": "dota-1798369200-Zero Tenacity-MODUS"
+      },
+      {
+        "home": "LUNTIKI",
+        "away": "Team Nemesis",
+        "game": "CS2",
+        "kickoff": "15:00",
+        "startTime": 1798372800,
+        "league": "CyberClash Season 3",
+        "format": "Bo3",
+        "source": "Liquipedia",
+        "slug": "cs2-1798372800-LUNTIKI-Team Nemesis"
+      },
+      {
+        "home": "Yellow Submarine",
+        "away": "RISE",
+        "game": "Dota 2",
+        "kickoff": "16:00",
+        "startTime": 1798376400,
+        "league": "EPL Masters IV",
+        "format": "Bo3",
+        "source": "Liquipedia",
+        "slug": "dota-1798376400-Yellow Submarine-RISE"
+      },
+      {
+        "home": "Monaspa",
+        "away": "4Pirates",
         "game": "Dota 2",
         "kickoff": "17:00",
         "startTime": 1798380000,
         "league": "CIS Battle 5",
         "format": "Bo3",
         "source": "Liquipedia",
-        "slug": "dota-1798380000-Legends Gaming-Yellow Submarine"
+        "slug": "dota-1798380000-Monaspa-4Pirates"
+      },
+      {
+        "home": "Team Spirit Academy",
+        "away": "ggsel",
+        "game": "Dota 2",
+        "kickoff": "20:00",
+        "startTime": 1798390800,
+        "league": "CIS Battle 5",
+        "format": "Bo3",
+        "source": "Liquipedia",
+        "slug": "dota-1798390800-Team Spirit Academy-ggsel"
       }
     ]
   }

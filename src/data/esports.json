@@ -14,15 +14,15 @@
       "kind": "dota2"
     },
     {
-      "match_id": "dota-1798358400-Monaspa-4Pirates",
+      "match_id": "dota-1798358400-Legends Gaming-Yellow Submarine",
       "start_time": 1798358400,
-      "home": "Monaspa",
-      "away": "4Pirates",
+      "home": "Legends Gaming",
+      "away": "Yellow Submarine",
       "league": "CIS Battle 5",
       "format": "Bo3",
       "source": "Liquipedia",
-      "radiant": "Monaspa",
-      "dire": "4Pirates",
+      "radiant": "Legends Gaming",
+      "dire": "Yellow Submarine",
       "kind": "dota2"
     },
     {
@@ -38,16 +38,74 @@
       "kind": "dota2"
     },
     {
-      "match_id": "dota-1798380000-Legends Gaming-Yellow Submarine",
-      "start_time": 1798380000,
-      "home": "Legends Gaming",
-      "away": "Yellow Submarine",
+      "match_id": "dota-1798365600-Daxak Club-NS Club",
+      "start_time": 1798365600,
+      "home": "Daxak Club",
+      "away": "NS Club",
+      "league": "WINLINE Star Series Season 5",
+      "format": "Bo3",
+      "source": "Liquipedia",
+      "radiant": "Daxak Club",
+      "dire": "NS Club",
+      "kind": "dota2"
+    },
+    {
+      "match_id": "dota-1798369200-Zero Tenacity-MODUS",
+      "start_time": 1798369200,
+      "home": "Zero Tenacity",
+      "away": "MODUS",
       "league": "CIS Battle 5",
       "format": "Bo3",
       "source": "Liquipedia",
-      "radiant": "Legends Gaming",
-      "dire": "Yellow Submarine",
+      "radiant": "Zero Tenacity",
+      "dire": "MODUS",
       "kind": "dota2"
+    },
+    {
+      "match_id": "dota-1798376400-Yellow Submarine-RISE",
+      "start_time": 1798376400,
+      "home": "Yellow Submarine",
+      "away": "RISE",
+      "league": "EPL Masters IV",
+      "format": "Bo3",
+      "source": "Liquipedia",
+      "radiant": "Yellow Submarine",
+      "dire": "RISE",
+      "kind": "dota2"
+    },
+    {
+      "match_id": "dota-1798380000-Monaspa-4Pirates",
+      "start_time": 1798380000,
+      "home": "Monaspa",
+      "away": "4Pirates",
+      "league": "CIS Battle 5",
+      "format": "Bo3",
+      "source": "Liquipedia",
+      "radiant": "Monaspa",
+      "dire": "4Pirates",
+      "kind": "dota2"
+    },
+    {
+      "match_id": "dota-1798390800-Team Spirit Academy-ggsel",
+      "start_time": 1798390800,
+      "home": "Team Spirit Academy",
+      "away": "ggsel",
+      "league": "CIS Battle 5",
+      "format": "Bo3",
+      "source": "Liquipedia",
+      "radiant": "Team Spirit Academy",
+      "dire": "ggsel",
+      "kind": "dota2"
+    },
+    {
+      "match_id": "cs2-1798372800-LUNTIKI-Team Nemesis",
+      "start_time": 1798372800,
+      "home": "LUNTIKI",
+      "away": "Team Nemesis",
+      "league": "CyberClash Season 3",
+      "format": "Bo3",
+      "source": "Liquipedia",
+      "kind": "csgo"
     }
   ]
 }
