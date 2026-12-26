@@ -2,18 +2,6 @@
   "date": "2026-12-26",
   "items": [
     {
-      "match_id": "dota-1798268400-Cloud Rising-Execration",
-      "start_time": 1798268400,
-      "home": "Cloud Rising",
-      "away": "Execration",
-      "league": "EPL World SEA S21",
-      "format": "Bo3",
-      "source": "Liquipedia",
-      "radiant": "Cloud Rising",
-      "dire": "Execration",
-      "kind": "dota2"
-    },
-    {
       "match_id": "dota-1798272000-Legends Gaming-Monaspa",
       "start_time": 1798272000,
       "home": "Legends Gaming",
@@ -47,6 +35,18 @@
       "source": "Liquipedia",
       "radiant": "RISE",
       "dire": "Froglings",
+      "kind": "dota2"
+    },
+    {
+      "match_id": "dota-1798279200-RyVex Esports-Execration",
+      "start_time": 1798279200,
+      "home": "RyVex Esports",
+      "away": "Execration",
+      "league": "EPL World SEA S21",
+      "format": "Bo3",
+      "source": "Liquipedia",
+      "radiant": "RyVex Esports",
+      "dire": "Execration",
       "kind": "dota2"
     },
     {

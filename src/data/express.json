@@ -175,17 +175,6 @@
     "parlays": [],
     "matches": [
       {
-        "home": "Cloud Rising",
-        "away": "Execration",
-        "game": "Dota 2",
-        "kickoff": "10:00",
-        "startTime": 1798268400,
-        "league": "EPL World SEA S21",
-        "format": "Bo3",
-        "source": "Liquipedia",
-        "slug": "dota-1798268400-Cloud Rising-Execration"
-      },
-      {
         "home": "Legends Gaming",
         "away": "Monaspa",
         "game": "Dota 2",
@@ -217,6 +206,17 @@
         "format": "Bo3",
         "source": "Liquipedia",
         "slug": "dota-1798279200-RISE-Froglings"
+      },
+      {
+        "home": "RyVex Esports",
+        "away": "Execration",
+        "game": "Dota 2",
+        "kickoff": "13:00",
+        "startTime": 1798279200,
+        "league": "EPL World SEA S21",
+        "format": "Bo3",
+        "source": "Liquipedia",
+        "slug": "dota-1798279200-RyVex Esports-Execration"
       },
       {
         "home": "Yellow Submarine",
