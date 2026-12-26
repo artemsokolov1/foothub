@@ -175,17 +175,6 @@
     "parlays": [],
     "matches": [
       {
-        "home": "Team Tidebound",
-        "away": "Team Resilience",
-        "game": "Dota 2",
-        "kickoff": "14:30",
-        "startTime": 1798284600,
-        "league": "ESL Challenger CN S4",
-        "format": "Bo3",
-        "source": "Liquipedia",
-        "slug": "dota-1798284600-Team Tidebound-Team Resilience"
-      },
-      {
         "home": "Yellow Submarine",
         "away": "4Pirates",
         "game": "Dota 2",

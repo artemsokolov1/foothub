@@ -2,18 +2,6 @@
   "date": "2026-12-26",
   "items": [
     {
-      "match_id": "dota-1798284600-Team Tidebound-Team Resilience",
-      "start_time": 1798284600,
-      "home": "Team Tidebound",
-      "away": "Team Resilience",
-      "league": "ESL Challenger CN S4",
-      "format": "Bo3",
-      "source": "Liquipedia",
-      "radiant": "Team Tidebound",
-      "dire": "Team Resilience",
-      "kind": "dota2"
-    },
-    {
       "match_id": "dota-1798286400-Yellow Submarine-4Pirates",
       "start_time": 1798286400,
       "home": "Yellow Submarine",
