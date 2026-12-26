@@ -2,8 +2,8 @@
   "date": "2026-12-26",
   "items": [
     {
-      "match_id": "dota-1798290000-LEGION-Natus Vincere",
-      "start_time": 1798290000,
+      "match_id": "dota-1798293600-LEGION-Natus Vincere",
+      "start_time": 1798293600,
       "home": "LEGION",
       "away": "Natus Vincere",
       "league": "EPL Masters IV",
@@ -11,18 +11,6 @@
       "source": "Liquipedia",
       "radiant": "LEGION",
       "dire": "Natus Vincere",
-      "kind": "dota2"
-    },
-    {
-      "match_id": "dota-1798290000-Daxak Club-GPK Club",
-      "start_time": 1798290000,
-      "home": "Daxak Club",
-      "away": "GPK Club",
-      "league": "WINLINE Star Series Season 5",
-      "format": "Bo3",
-      "source": "Liquipedia",
-      "radiant": "Daxak Club",
-      "dire": "GPK Club",
       "kind": "dota2"
     },
     {
@@ -71,6 +59,18 @@
       "source": "Liquipedia",
       "radiant": "MODUS",
       "dire": "ggsel",
+      "kind": "dota2"
+    },
+    {
+      "match_id": "dota-1798344000-Yangon Galacticos-RyVex Esports",
+      "start_time": 1798344000,
+      "home": "Yangon Galacticos",
+      "away": "RyVex Esports",
+      "league": "EPL World SEA S21",
+      "format": "Bo3",
+      "source": "Liquipedia",
+      "radiant": "Yangon Galacticos",
+      "dire": "RyVex Esports",
       "kind": "dota2"
     },
     {
