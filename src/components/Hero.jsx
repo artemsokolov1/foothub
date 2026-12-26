@@ -1,3 +1,4 @@
+import { withForecast } from "../data/edition26";
 import { useState, useRef, useEffect } from "react";
 import { ArrowRight, ArrowDown, X } from "lucide-react";
 import { Link } from "react-router-dom";
@@ -53,7 +54,8 @@ function useFixtures(today) {
   const feed = sportBlock("football");
   const editorial = feed.date === today && Array.isArray(feed.matches) ? feed.matches : [];
   const games = new Map();
-  for (const row of [...rows,...editorial]) {
+  for (const raw of [...rows, ...editorial]) {
+    const row = withForecast(raw);
     if (!row || typeof row.home !== "string" || typeof row.away !== "string" || !row.home || !row.away) continue;
     const epoch = row.startTime || row.kickoffEpoch;
     const time = Number.isFinite(epoch) ? epoch * 1000 : Date.parse(today + "T" + row.kickoff + ":00+03:00");
@@ -61,7 +63,11 @@ function useFixtures(today) {
     const home = team(row.home), away = team(row.away);
     const key = [moscowDate(time),home[1],away[1]].join("/");
     const href = typeof row.page === "string" && /^\/football\/[\w-]+\/?$/.test(row.page) ? matchPath(row.page) : "";
-    games.set(key,{ key,time,home,away,href,league: typeof row.league === "string" && row.league || "Футбол" });
+    const existing = games.get(key);
+    // Пустая строка из второго источника не должна скрывать готовый разбор.
+    const page = href || existing?.href;
+    const label = row.forecastLabel || (page === existing?.href ? existing?.label : "");
+    games.set(key,{ key, time, home, away, href: page, label, league: row.league || existing?.league || "Футбол" });
   }
   return { games: [...games.values()].sort((a,b) => a.time-b.time), status, again: () => retry(n=>n+1) };
 }
@@ -94,7 +100,7 @@ function Details({ game, close }) {
       <p>{stamp(game.time,msk,{...date,...clock})} МСК</p>
       {local !== msk && <p>Ваше время · {stamp(game.time,local,{...date,...clock})}</p>}
       <div className="fh-actions">
-        {game.href ? <a href={game.href} className="fh-cta">Разбор матча <ArrowRight/></a> :
+        {game.href ? <a href={game.href} className="fh-cta">Читать разбор <ArrowRight/></a> :
           <Link className="fh-cta" to="/football/">Весь футбол <ArrowRight/></Link>}
       </div>
     </div>
@@ -126,7 +132,6 @@ export default function Hero() {
         <Crest club={top.away}/>
       </div>}
       <div className="fh-copy">
-        <p className="fh-label">{top ? "Матч дня" : "FootHub"}</p>
         <h1 className={length > 15 ? "long" : length > 11 ? "medium" : ""}>
           {top ? <>{top.home[1]} <span>—</span><br/>{top.away[1]}</> : <>Футбольная<br/>афиша</>}
         </h1>
@@ -134,8 +139,8 @@ export default function Hero() {
           <time dateTime={new Date(top.time).toISOString()}>{stamp(top.time,msk,clock)} МСК</time></p>}
         <div className="fh-actions">
           {!top ? <Link to="/football/" className="fh-cta">Весь футбол <ArrowRight/></Link> :
-            top.href ? <a href={top.href} className="fh-cta">Разбор матча <ArrowRight/></a> :
-              <button className="fh-cta" onClick={()=>select(top)}>О матче <ArrowRight/></button>}
+            top.href ? <a href={top.href} className="fh-cta">Читать разбор <ArrowRight/></a> :
+              <button className="fh-cta" onClick={()=>select(top)}>Время матча <ArrowRight/></button>}
           <a href="#schedule">Расписание <ArrowDown/></a>
         </div>
       </div>
@@ -154,10 +159,17 @@ export default function Hero() {
           !list.length && (status === "loading" ? "Загружаем расписание…" : "Пока нет подтверждённых встреч.")}
       </div>
       <ul className="fh-grid">
-        {list.map(g=><li key={g.key}><button className="fh-card" onClick={()=>select(g)}>
-          <span className="fh-tag"><span>{g.league}</span><time dateTime={new Date(g.time).toISOString()}>{stamp(g.time,msk,clock)}</time></span>
-          <Club club={g.home}/><Club club={g.away}/>
-        </button></li>)}
+        {list.map(g => {
+          const info = <>
+            <span className="fh-tag"><span>{g.league}</span><time dateTime={new Date(g.time).toISOString()}>{stamp(g.time,msk,clock)}</time></span>
+            <Club club={g.home}/><Club club={g.away}/>
+            {g.href && <span className="fh-pick">{g.label || "Читать разбор"}<ArrowRight size={16} aria-hidden="true"/></span>}
+          </>;
+          return <li key={g.key}>{g.href
+            ? <a href={g.href} className="fh-card" aria-label={['Прогноз', g.home[1], g.away[1], stamp(g.time,msk,clock)+' МСК', g.label].filter(Boolean).join(', ')}>{info}</a>
+            : <button type="button" className="fh-card" onClick={()=>select(g)}>{info}</button>}
+          </li>;
+        })}
       </ul>
     </section>
     <section className="fh-promo"><h2>Разборы и прогнозы FootHub</h2><Channels/></section>

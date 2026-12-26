@@ -1,85 +1,52 @@
-import { motion } from "framer-motion";
-import { Dices, HelpCircle, Swords } from "lucide-react";
+import { ChevronRight, Dices, HelpCircle, Swords } from "lucide-react";
 import { Link } from "react-router-dom";
 import Footer from "../components/Footer";
 import Header from "../components/Header";
 import SiuuuButton from "../components/SiuuuButton";
-import TiltCard from "../components/TiltCard";
 import { GAMES } from "../games/catalog";
 
-const ICONS = {
-  yesno: HelpCircle,
-  dice: Dices,
-  winner: Swords,
+const DETAILS = {
+  yesno: { icon: HelpCircle, hint: "Задай вопрос. Бен ответит «да» или «нет»." },
+  dice: { icon: Dices, hint: "Брось кубик. Выпадет число от 1 до 6." },
+  winner: { icon: Swords, hint: "Введи две команды. Победителя выберет случай." },
 };
 
 export default function GamesHubPage() {
   return (
     <div className="glow-field flex min-h-screen flex-col">
       <Header />
-      <main className="mx-auto flex w-full max-w-6xl flex-1 flex-col px-4 pt-10 pb-28 sm:px-6 sm:pt-14 sm:pb-24">
-        <motion.p
-          initial={{ y: 16, opacity: 0 }}
-          animate={{ y: 0, opacity: 1 }}
-          className="mb-4 inline-flex w-fit items-center gap-2 rounded-full border border-neon/25 bg-neon/10 px-3.5 py-1.5 text-xs font-bold tracking-wide text-neon uppercase"
-        >
-          <span className="h-1.5 w-1.5 rounded-full bg-neon" />
+      <main className="mx-auto flex w-full max-w-6xl flex-1 flex-col px-4 py-8 sm:px-6 sm:py-12">
+        <h1 className="text-3xl font-extrabold tracking-tight sm:text-5xl">
+          Игры на удачу
+        </h1>
+        <p className="mt-2 text-sm text-white/75 sm:text-base">
           18+. Для развлечения, не ставка
-        </motion.p>
-        <motion.h1
-          initial={{ y: 18, opacity: 0 }}
-          animate={{ y: 0, opacity: 1 }}
-          transition={{ delay: 0.05 }}
-          className="max-w-3xl text-4xl font-extrabold tracking-tight sm:text-6xl"
-        >
-          Игры на{" "}
-          <span className="bg-gradient-to-br from-neon via-neon to-flame bg-clip-text text-transparent">
-            удачу
-          </span>
-        </motion.h1>
-        <motion.p
-          initial={{ y: 18, opacity: 0 }}
-          animate={{ y: 0, opacity: 1 }}
-          transition={{ delay: 0.1 }}
-          className="mt-4 max-w-xl text-base leading-relaxed text-white/65 sm:text-xl"
-        >
-          Говорящий Бен, кубик и кто выиграет. Без регистрации, играй
-          сколько хочешь.
-        </motion.p>
+        </p>
 
-        <ul className="mt-10 grid grid-cols-1 gap-4 sm:mt-12 sm:grid-cols-3 sm:gap-5">
-          {GAMES.map((game, index) => {
-            const Icon = ICONS[game.slug] ?? HelpCircle;
+        <ul className="mt-6 divide-y divide-white/15 border-y border-white/15 sm:mt-8">
+          {GAMES.map((game) => {
+            const { icon: Icon, hint } = DETAILS[game.slug] ?? { icon: HelpCircle, hint: game.rule };
             return (
-              <motion.li
-                key={game.slug}
-                initial={{ y: 22, opacity: 0 }}
-                animate={{ y: 0, opacity: 1 }}
-                transition={{ delay: 0.12 + index * 0.06 }}
-              >
-                <TiltCard className="h-full">
-                  <Link
-                    to={`/games/${game.slug}/`}
-                    className="edge-glow flex h-full min-h-44 flex-col rounded-2xl border border-white/8 bg-ink-900/80 p-5 transition-all duration-300 hover:-translate-y-1 hover:border-white/15"
-                  >
-                    <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-neon/15 text-neon">
-                      <Icon className="h-5 w-5" strokeWidth={2.4} aria-hidden="true" />
-                    </span>
-                    <h2 className="mt-4 text-2xl font-extrabold tracking-tight">
+              <li key={game.slug}>
+                <Link
+                  to={`/games/${game.slug}/`}
+                  className="group flex items-center gap-3 py-4 hover:bg-white/5 focus-visible:bg-white/5 sm:gap-6 sm:px-4 sm:py-6"
+                >
+                  <Icon className="size-6 shrink-0 text-neon sm:size-8" aria-hidden="true" />
+                  <div className="min-w-0 flex-1 md:flex md:items-center md:gap-6">
+                    <h2 className="text-lg font-extrabold tracking-tight group-hover:text-neon md:w-56 md:shrink-0 md:text-2xl">
                       {game.title}
                     </h2>
-                    <p className="mt-1 text-sm font-semibold text-white/45">
-                      {game.tagline}
+                    <p className="mt-1 text-sm leading-relaxed text-white/75 md:mt-0 md:text-base">
+                      {hint}
                     </p>
-                    <p className="mt-3 flex-1 text-sm leading-relaxed text-white/60">
-                      {game.rule}
-                    </p>
-                    <span className="mt-5 flex min-h-11 items-center justify-center rounded-xl bg-gradient-to-b from-neon to-neon-dim text-sm font-extrabold text-ink-950">
-                      Играть
-                    </span>
-                  </Link>
-                </TiltCard>
-              </motion.li>
+                  </div>
+                  <span className="flex items-center gap-2 text-sm font-bold text-neon">
+                    <span className="sr-only sm:not-sr-only">Играть</span>
+                    <ChevronRight className="size-5" aria-hidden="true" />
+                  </span>
+                </Link>
+              </li>
             );
           })}
         </ul>

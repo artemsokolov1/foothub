@@ -21,7 +21,7 @@ export default function NewsOfDay({ limit = 6 }) {
         whileInView={{ y: 0, opacity: 1 }}
         viewport={{ once: true, margin: "-80px" }}
         transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
-        className="text-3xl leading-tight font-extrabold tracking-tight sm:text-5xl"
+        className="text-2xl leading-tight font-extrabold tracking-tight sm:text-3xl"
       >
         Новости футбола
       </motion.h2>
@@ -35,7 +35,7 @@ export default function NewsOfDay({ limit = 6 }) {
               rel="noopener noreferrer"
               className="block rounded-2xl border border-white/8 bg-ink-900/80 px-4 py-4 transition-colors hover:border-neon/35"
             >
-              <p className="text-[10px] font-bold tracking-widest text-neon uppercase">
+              <p className="text-[13px] font-semibold text-white/75">
                 {item.source}
                 {Number.isFinite(item.hours) ? ` · ${formatAge(item.hours)}` : ""}
               </p>

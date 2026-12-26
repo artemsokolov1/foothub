@@ -68,12 +68,9 @@ export default function ExpressOfDay({
         whileInView={{ y: 0, opacity: 1 }}
         viewport={{ once: true, margin: "-80px" }}
         transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
-        className="text-3xl leading-tight font-extrabold tracking-tight sm:text-5xl"
+        className="text-2xl leading-tight font-extrabold tracking-tight sm:text-3xl"
       >
-        {kicker}{" "}
-        <span className="bg-gradient-to-r from-neon to-flame bg-clip-text text-transparent">
-          {accent}
-        </span>
+        {kicker} {accent}
       </motion.h2>
       {dateLabel ? (
         <p className="mt-3 text-base text-white/60 sm:text-lg">на {dateLabel}</p>
@@ -130,7 +127,7 @@ export default function ExpressOfDay({
               {href ? (
                 <a href={href} aria-label={`Открыть экспресс. ${title}`}
                   className="mt-4 block text-sm font-bold text-neon after:absolute after:inset-0 after:rounded-2xl">
-                  Открыть экспресс →
+                  Открыть экспресс
                 </a>
               ) : null}
             </>

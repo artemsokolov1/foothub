@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { motion } from "framer-motion";
+import { withForecast } from "../data/edition26";
 import { Link, Navigate } from "react-router-dom";
 import ExpressOfDay, { formatDate, sportBlock } from "../components/ExpressOfDay";
 import Footer from "../components/Footer";
@@ -10,25 +10,11 @@ import NewsOfDay from "../components/NewsOfDay";
 import { moscowDate, useClock } from "../moscow";
 
 const COPY = {
-  football: {
-    badge: "Футбол",
-    title: "Футбол",
-    accent: "сегодня",
-    lead: "Расписание матчей по московскому времени.",
-  },
-  hockey: {
-    // Не «КХЛ»: раздел не ограничен одной лигой — НХЛ и другие тоже.
-    badge: "Хоккей",
-    title: "Хоккей",
-    accent: "сегодня",
-    lead: "Расписание матчей по московскому времени.",
-  },
+  football: { title: "Футбол" },
+  hockey: { title: "Хоккей" },
   esports: {
-    badge: "CS2 и Dota 2",
     title: "Киберспорт",
-    accent: "на неделе",
-    lead: "Ближайшие матчи CS2 и Dota 2. Время московское.",
-    empty: "В ближайшие семь дней пока нет подтверждённых встреч. Расписание обновляется автоматически.",
+    empty: "На ближайшие семь дней пока нет подтверждённых встреч.",
   },
 };
 
@@ -86,13 +72,26 @@ export default function SportPage({ kind }) {
   const current = cyber || data.date === today;
   const parlays = current && Array.isArray(data.parlays) ? data.parlays : [];
   const main = current && Array.isArray(data.matches) ? data.matches : [];
-  const reserve = !cyber && Array.isArray(calendar?.[kind])
-    ? calendar[kind].filter((m) => Number.isFinite(m.startTime) && m.startTime * 1000 > now)
-    : [];
-  const matches = cyber ? main.filter((m) => m.startTime * 1000 > now)
-    : main.length ? main : reserve.filter((m) => moscowDate(m.startTime * 1000) === today);
-  const upcoming = reserve.filter((m) => moscowDate(m.startTime * 1000) > today)
-    .sort((a,b) => a.startTime - b.startTime).slice(0, 8);
+  const calendarRows = !cyber && Array.isArray(calendar?.[kind]) ? calendar[kind] : [];
+  const enrich = kind === "football" ? withForecast : row => row;
+  const dated = calendarRows.filter(m => moscowDate(m.startTime * 1000) === today).map(enrich);
+  const merge = row => {
+    if (kind !== "football" || row.page) return row;
+    const datedRow = dated.find(item => item.page && item.home === row.home &&
+      item.away === row.away && item.kickoff === row.kickoff);
+    if (!datedRow || row.startTime || row.kickoffEpoch) return enrich(row);
+    return { ...row, page: datedRow.page, forecastLabel: datedRow.forecastLabel };
+  };
+  const matches = cyber ? main.filter(m => m.startTime * 1000 > now) : main.length
+    ? main.map(merge)
+    : dated.filter(m => m.startTime * 1000 > now || m.page);
+  if (!cyber && main.length) {
+    for (const row of dated) {
+      if (row.page && !matches.some(m => m.home === row.home && m.away === row.away)) matches.push(row);
+    }
+  }
+  const upcoming = calendarRows.filter(m => moscowDate(m.startTime * 1000) > today)
+    .sort((a,b) => a.startTime - b.startTime).slice(0, 8).map(enrich);
   const dateLabel = formatDate(today);
 
   if (!meta) return <Navigate to="/" replace />;
@@ -103,36 +102,13 @@ export default function SportPage({ kind }) {
     <div className="glow-field flex min-h-screen flex-col">
       <Header />
       <main className="flex-1">
-        <section className="mx-auto max-w-6xl px-4 pt-12 pb-8 sm:px-6 sm:pt-16">
-          <motion.p
-            initial={{ y: 16, opacity: 0 }}
-            animate={{ y: 0, opacity: 1 }}
-            className="mb-4 inline-flex items-center gap-2 rounded-full border border-neon/25 bg-neon/10 px-3.5 py-1.5 text-xs font-bold tracking-wide text-neon uppercase"
-          >
-            <span className="h-1.5 w-1.5 rounded-full bg-neon" />
-            {meta.badge}
-          </motion.p>
-          <motion.h1
-            initial={{ y: 18, opacity: 0 }}
-            animate={{ y: 0, opacity: 1 }}
-            className="max-w-3xl text-4xl leading-[1.05] font-extrabold tracking-tight sm:text-6xl"
-          >
-            {meta.title}{" "}
-            <span className="bg-gradient-to-br from-neon via-neon to-flame bg-clip-text text-transparent">
-              {meta.accent}
-            </span>
-          </motion.h1>
-          <motion.p
-            initial={{ y: 18, opacity: 0 }}
-            animate={{ y: 0, opacity: 1 }}
-            transition={{ delay: 0.08 }}
-            className="mt-4 max-w-xl text-base leading-relaxed text-white/65 sm:text-xl"
-          >
-            {meta.lead}
-          </motion.p>
-          {dateLabel && !cyber ? (
-            <p className="mt-3 text-sm font-semibold text-white/40">на {dateLabel}</p>
-          ) : null}
+        <section className="mx-auto flex max-w-6xl flex-wrap items-baseline justify-between gap-x-6 gap-y-2 px-4 pt-8 pb-6 sm:px-6 sm:pt-12 sm:pb-8">
+          <h1 className="text-3xl leading-tight font-extrabold tracking-tight sm:text-5xl">
+            {meta.title}
+          </h1>
+          <p className="text-sm font-semibold text-white/75 sm:text-base">
+            {cyber ? "Ближайшие 7 дней" : dateLabel}
+          </p>
         </section>
 
         {cyber ? (
@@ -142,14 +118,14 @@ export default function SportPage({ kind }) {
             ))}
             {matches.length > 0 && (
               <p className="mx-auto max-w-6xl px-4 pb-8 text-sm text-white/60 sm:px-6">
-                Источники расписания · {" "}
+                Источники расписания {" "}
                 <a className="underline" href="https://liquipedia.net/counterstrike/Liquipedia:Matches">Liquipedia CS2</a>
                 {" · "}<a className="underline" href="https://liquipedia.net/dota2/Liquipedia:Matches">Liquipedia Dota 2</a>
                 {matches.some((m) => m.source === "stavka") && " · Ставка ТВ"}
               </p>
             )}
           </>
-        ) : <MatchesOfDay matches={matches} />}
+        ) : <MatchesOfDay title="" matches={matches} />}
         {parlays.length ? (
           <ExpressOfDay data={data} kicker="Экспресс" accent="дня" />
         ) : null}

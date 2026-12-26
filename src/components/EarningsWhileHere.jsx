@@ -1,4 +1,3 @@
-import { motion } from "framer-motion";
 import { useEffect, useState } from "react";
 import { PLAYERS, rubPerSecond } from "../data/players";
 
@@ -19,80 +18,42 @@ function formatRate(value) {
 export default function EarningsWhileHere() {
   const [elapsed, setElapsed] = useState(0);
 
+  const [paused, setPaused] = useState(() => window.matchMedia("(prefers-reduced-motion: reduce)").matches);
+  const [started] = useState(() => Date.now());
+
   useEffect(() => {
-    let start = 0;
-    let frame = 0;
-    const tick = (now) => {
-      if (!start) {
-        start = now;
-        setElapsed(0);
-      } else {
-        setElapsed((now - start) / 1000);
-      }
-      frame = window.requestAnimationFrame(tick);
-    };
-    frame = window.requestAnimationFrame(tick);
-    return () => window.cancelAnimationFrame(frame);
-  }, []);
+    if (paused) return;
+    const tick = () => setElapsed(Math.max(0, (Date.now() - started) / 1000));
+    tick();
+    const timer = window.setInterval(tick, 1000);
+    return () => window.clearInterval(timer);
+  }, [paused, started]);
 
   return (
-    <section className="mx-auto max-w-6xl px-4 pb-16 sm:px-6 sm:pb-20">
-      <motion.h2
-        initial={{ y: 20, opacity: 0 }}
-        whileInView={{ y: 0, opacity: 1 }}
-        viewport={{ once: true, margin: "-80px" }}
-        transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
-        className="text-3xl leading-tight font-extrabold tracking-tight sm:text-5xl"
-      >
-        Пока ты{" "}
-        <span className="bg-gradient-to-r from-neon to-flame bg-clip-text text-transparent">
-          на сайте
-        </span>
-      </motion.h2>
-      <p className="mt-3 max-w-xl text-base text-white/60 sm:text-lg">
-        Сколько заработали известные футболисты:
-      </p>
-
-      <ul className="mt-8 grid grid-cols-1 gap-4 sm:grid-cols-3 sm:gap-5">
-        {PLAYERS.map((player, index) => {
+    <section className="mx-auto max-w-6xl px-4 pb-12 sm:px-6 sm:pb-16">
+      <div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-2">
+        <h2 className="text-2xl font-extrabold tracking-tight sm:text-3xl">Доход игроков за время визита</h2>
+        <button type="button" className="min-h-11 text-sm font-bold text-neon hover:underline"
+          onClick={() => setPaused(v => !v)}>{paused ? "Обновлять суммы" : "Приостановить"}</button>
+      </div>
+      <ul className="mt-4 flex flex-wrap gap-x-8 gap-y-6 border-y border-white/15 py-6">
+        {PLAYERS.map(player => {
           const rate = rubPerSecond(player.usdPerYear);
-          const earned = rate * elapsed;
           return (
-            <motion.li
-              key={player.id}
-              initial={{ y: 22, opacity: 0 }}
-              whileInView={{ y: 0, opacity: 1 }}
-              viewport={{ once: true, margin: "-60px" }}
-              transition={{ duration: 0.45, delay: index * 0.08, ease: [0.22, 1, 0.36, 1] }}
-              className="overflow-hidden rounded-2xl border border-white/8 bg-ink-900/80"
-            >
-              <img
-                src={player.photo}
-                alt=""
-                width="480"
-                height="480"
-                className="aspect-square w-full object-cover"
-              />
-              <div className="px-4 py-4">
-                <p className="text-[10px] font-bold tracking-widest text-neon uppercase">
-                  {player.club}
-                </p>
-                <p className="mt-1 text-lg font-extrabold tracking-tight">
-                  {player.name}
-                </p>
-                <p className="mt-3 text-xs font-semibold text-white/40">уже набежало</p>
-                <p className="mt-0.5 font-mono text-2xl font-extrabold tracking-tight text-neon tabular-nums sm:text-3xl">
-                  {formatRub(earned)}
-                </p>
-                <p className="mt-1 text-xs text-white/35">{formatRate(rate)}</p>
+            <li key={player.id} className="flex min-w-0 basis-full items-center gap-4 lg:flex-1">
+              <img src={player.photo} alt="" width="64" height="64" loading="lazy"
+                className="size-14 shrink-0 rounded-full object-cover sm:size-16" />
+              <div className="min-w-0">
+                <p className="font-bold">{player.name}</p>
+                <p className="mt-1 text-sm text-white/75">{player.club} · {formatRate(rate)}</p>
+                <p className="mt-1 text-xl font-extrabold text-neon tabular-nums">{formatRub(rate * elapsed)}</p>
               </div>
-            </motion.li>
+            </li>
           );
         })}
       </ul>
-      <p className="mt-4 text-xs leading-relaxed text-white/35">
-        Оценка по открытым обзорам годового дохода, курс ЦБ 84,28 ₽ за доллар.
-        Это не точная зарплата и не оферта.
+      <p className="mt-4 max-w-3xl text-sm leading-relaxed text-white/70">
+        Приблизительный расчёт по оценкам годового дохода. Курс на 27 августа 2026 года — 84,28 ₽ за доллар.
       </p>
     </section>
   );

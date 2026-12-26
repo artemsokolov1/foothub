@@ -1,5 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 
+const fieldClass = "mt-1 block w-full rounded-xl border border-white/45 bg-ink-800 px-4 py-3 text-base font-bold text-white placeholder:text-white/60 focus:border-neon focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-neon";
+
 export default function WinnerGame({ status }) {
   const [home, setHome] = useState("");
   const [away, setAway] = useState("");
@@ -37,43 +39,42 @@ export default function WinnerGame({ status }) {
   }
 
   return (
-    <div className="flex h-full flex-col items-center justify-center bg-ink-950 px-4">
-      <div className="flex w-full max-w-sm flex-col gap-3">
-        <label className="text-xs font-bold tracking-widest text-white/40 uppercase">
+    <div className="flex h-full flex-col items-center overflow-y-auto bg-ink-950 px-4 py-4">
+      <div className="my-auto flex w-full max-w-sm flex-col gap-4">
+        <label className="text-sm font-bold text-white/80">
           Хозяева
           <input
             value={home}
             onChange={(event) => setHome(event.target.value)}
             placeholder="Спартак"
             maxLength={40}
-            className="mt-1 w-full rounded-xl border border-white/10 bg-ink-800 px-4 py-3 text-base font-extrabold text-white outline-none placeholder:text-white/25 focus:border-neon/50"
+            className={fieldClass}
           />
         </label>
-        <p className="text-center text-sm font-extrabold text-white/35">против</p>
-        <label className="text-xs font-bold tracking-widest text-white/40 uppercase">
+        <label className="text-sm font-bold text-white/80">
           Гости
           <input
             value={away}
             onChange={(event) => setAway(event.target.value)}
             placeholder="Зенит"
             maxLength={40}
-            className="mt-1 w-full rounded-xl border border-white/10 bg-ink-800 px-4 py-3 text-base font-extrabold text-white outline-none placeholder:text-white/25 focus:border-neon/50"
+            className={fieldClass}
           />
         </label>
         <button
           type="button"
           onClick={pick}
           disabled={busy || !home.trim() || !away.trim()}
-          className="mt-2 min-h-12 rounded-xl bg-gradient-to-b from-neon to-neon-dim text-base font-extrabold text-ink-950 disabled:opacity-40"
+          className="mt-1 min-h-12 rounded-xl bg-neon text-base font-extrabold text-ink-950 enabled:hover:bg-neon-dim disabled:cursor-not-allowed disabled:bg-ink-700 disabled:text-white/70"
         >
-          {busy ? "Считаем…" : "Кто выиграет"}
+          {busy ? "Случайный выбор…" : "Кто выиграет?"}
         </button>
         {winner ? (
-          <p className="mt-3 text-center text-2xl font-extrabold tracking-tight text-neon">
+          <p role="status" className="text-center text-2xl font-extrabold tracking-tight text-neon [overflow-wrap:anywhere]">
             {winner}
           </p>
         ) : null}
-        <p className="text-center text-xs text-white/35">
+        <p className="text-center text-sm text-white/70">
           18+. Случайный выбор, не прогноз.
         </p>
       </div>
