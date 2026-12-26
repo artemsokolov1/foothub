@@ -3,6 +3,7 @@ import { Dices, HelpCircle, Swords } from "lucide-react";
 import { Link } from "react-router-dom";
 import Footer from "../components/Footer";
 import Header from "../components/Header";
+import SiuuuButton from "../components/SiuuuButton";
 import TiltCard from "../components/TiltCard";
 import { GAMES } from "../games/catalog";
 
@@ -82,6 +83,9 @@ export default function GamesHubPage() {
             );
           })}
         </ul>
+        <div className="mt-5 flex justify-center">
+          <SiuuuButton />
+        </div>
       </main>
       <Footer />
     </div>

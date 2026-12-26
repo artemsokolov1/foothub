@@ -130,7 +130,9 @@ function archiveOdds(html) {
     '</style></head>');
 }
 
-function normalizeArchive() {
+function normalizeArchive(indexHtml) {
+  // Карточки матчей хранятся как отдельный HTML. Берём значки из той же сборки.
+  const icons = indexHtml.match(/<link rel="icon"[^>]*>/g)?.join("\n    ");
   for (const sport of ["football", "hockey", "esports"]) {
     const dir = join("dist", sport);
     for (const item of readdirSync(dir, { withFileTypes: true })) {
@@ -138,7 +140,10 @@ function normalizeArchive() {
       const path = join(dir, item.name, "index.html");
       if (!existsSync(path)) continue;
       const source = readFileSync(path, "utf8");
-      const result = archiveOdds(source).replace(
+      const article = icons
+        ? source.replace(/<link rel="icon" href="\/favicon\.png"[^>]*>/, icons)
+        : source;
+      const result = archiveOdds(article).replace(
         /((?:href=|content=|"(?:item|url)"\s*:\s*)"(?:https:\/\/foothub\.ru)?\/(?:football|hockey|esports|games)(?:\/[^/"?#\s]+)?)"/g,
         '$1/"',
       );
@@ -190,7 +195,7 @@ function spaFallbacks() {
         mkdirSync(join("dist", rel), { recursive: true });
         writeFileSync(join("dist", rel, "index.html"), swap(html, rel, meta));
       }
-      normalizeArchive();
+      normalizeArchive(html);
     },
   };
 }

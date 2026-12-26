@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useRef } from "react";
 
 /**
  * Как в начале: один файл, клик — SIUUU.
@@ -6,7 +6,6 @@ import { useEffect, useRef, useState } from "react";
  */
 export default function SiuuuButton() {
   const audioRef = useRef(null);
-  const [yelling, setYelling] = useState(false);
 
   useEffect(() => {
     const audio = new Audio("/sfx/siuuu.mp3");
@@ -27,26 +26,22 @@ export default function SiuuuButton() {
     } catch {
       /* без жеста браузер может зажать звук — повторный тап пройдёт. */
     }
-    setYelling(true);
-    window.setTimeout(() => setYelling(false), 700);
   }
 
   return (
     <button
       type="button"
       onClick={yell}
-      aria-label="Воспроизвести звук"
-      className={`siuuu-btn flex h-11 w-11 shrink-0 items-center justify-center rounded-full border border-white/10 bg-white/5 ${
-        yelling ? "siuuu-yell" : ""
-      }`}
+      aria-label="Воспроизвести крик Роналду"
+      className="siuuu-btn block w-20 border-0 bg-transparent p-0 sm:w-24"
     >
       <img
         src="/ronaldo-siuuu.png"
         alt=""
-        width="96"
-        height="98"
+        width="320"
+        height="328"
         draggable="false"
-        className="h-full w-full object-contain drop-shadow-[0_8px_18px_rgba(0,0,0,0.65)]"
+        className="block h-auto w-full"
       />
     </button>
   );
