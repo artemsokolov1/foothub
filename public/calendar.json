@@ -1,14 +1,6 @@
 {
   "football": [
     {
-      "startTime": 1798315200,
-      "kickoff": "23:00",
-      "home": "Ньюкасл",
-      "away": "Манчестер Сити",
-      "league": "АПЛ",
-      "game": "Футбол"
-    },
-    {
       "startTime": 1798380000,
       "kickoff": "17:00",
       "home": "Coventry City",
@@ -103,9 +95,73 @@
       "away": "Sporting Clube de Portugal",
       "league": "Примейра-лига",
       "game": "Футбол"
+    },
+    {
+      "startTime": 1798659000,
+      "kickoff": "22:30",
+      "home": "Ньюкасл",
+      "away": "Nottingham Forest",
+      "league": "АПЛ",
+      "game": "Футбол"
+    },
+    {
+      "startTime": 1798659000,
+      "kickoff": "22:30",
+      "home": "Crystal Palace",
+      "away": "Борнмут",
+      "league": "АПЛ",
+      "game": "Футбол"
+    },
+    {
+      "startTime": 1798659000,
+      "kickoff": "22:30",
+      "home": "Манчестер Юнайтед",
+      "away": "Сандерленд",
+      "league": "АПЛ",
+      "game": "Футбол"
+    },
+    {
+      "startTime": 1798659000,
+      "kickoff": "22:30",
+      "home": "Coventry City",
+      "away": "Брентфорд",
+      "league": "АПЛ",
+      "game": "Футбол"
+    },
+    {
+      "startTime": 1798659000,
+      "kickoff": "22:30",
+      "home": "Фулхэм",
+      "away": "Арсенал",
+      "league": "АПЛ",
+      "game": "Футбол"
+    },
+    {
+      "startTime": 1798661700,
+      "kickoff": "23:15",
+      "home": "GD Estoril Praia",
+      "away": "Alverca",
+      "league": "Примейра-лига",
+      "game": "Футбол"
+    },
+    {
+      "startTime": 1798661700,
+      "kickoff": "23:15",
+      "home": "Ипсвич Таун",
+      "away": "Челси",
+      "league": "АПЛ",
+      "game": "Футбол"
+    },
+    {
+      "startTime": 1798661700,
+      "kickoff": "23:15",
+      "home": "Астон Вилла",
+      "away": "Ливерпуль",
+      "league": "АПЛ",
+      "game": "Футбол"
     }
   ],
-  "footballDate": "2026-12-26",
+  "footballDate": "2026-12-27",
   "hockey": [
     {
       "startTime": 1798326000,
@@ -194,6 +250,60 @@
       "away": "Вегас",
       "league": "НХЛ",
       "game": "Хоккей"
+    },
+    {
+      "startTime": 1798369200,
+      "kickoff": "14:00",
+      "home": "Авангард",
+      "away": "Динамо Москва",
+      "league": "КХЛ",
+      "game": "Хоккей",
+      "line1x2": {
+        "values": [
+          2.0,
+          4.0,
+          3.3
+        ],
+        "book": "Фонбет",
+        "checked": 1798319288
+      },
+      "source": "sports"
+    },
+    {
+      "startTime": 1798369200,
+      "kickoff": "14:00",
+      "home": "Трактор",
+      "away": "Нефтехимик",
+      "league": "КХЛ",
+      "game": "Хоккей",
+      "line1x2": {
+        "values": [
+          2.07,
+          4.2,
+          3.0
+        ],
+        "book": "Бетсити",
+        "checked": 1798319290
+      },
+      "source": "sports"
+    },
+    {
+      "startTime": 1798380000,
+      "kickoff": "17:00",
+      "home": "СКА",
+      "away": "Шанхай Дрэгонс",
+      "league": "КХЛ",
+      "game": "Хоккей",
+      "line1x2": {
+        "values": [
+          1.73,
+          4.4,
+          4.05
+        ],
+        "book": "Winline",
+        "checked": 1798319292
+      },
+      "source": "sports"
     },
     {
       "startTime": 1798401600,
@@ -306,7 +416,95 @@
       "away": "Лос-Анджелес",
       "league": "НХЛ",
       "game": "Хоккей"
+    },
+    {
+      "startTime": 1798588800,
+      "kickoff": "03:00",
+      "home": "Монреаль",
+      "away": "Коламбус",
+      "league": "НХЛ",
+      "game": "Хоккей"
+    },
+    {
+      "startTime": 1798588800,
+      "kickoff": "03:00",
+      "home": "Оттава",
+      "away": "Даллас",
+      "league": "НХЛ",
+      "game": "Хоккей"
+    },
+    {
+      "startTime": 1798588800,
+      "kickoff": "03:00",
+      "home": "Тампа-Бэй",
+      "away": "Нэшвилл",
+      "league": "НХЛ",
+      "game": "Хоккей"
+    },
+    {
+      "startTime": 1798588800,
+      "kickoff": "03:00",
+      "home": "Нью-Йорк Рейнджерс",
+      "away": "Детройт",
+      "league": "НХЛ",
+      "game": "Хоккей"
+    },
+    {
+      "startTime": 1798588800,
+      "kickoff": "03:00",
+      "home": "Питтсбург",
+      "away": "Каролина",
+      "league": "НХЛ",
+      "game": "Хоккей"
+    },
+    {
+      "startTime": 1798592400,
+      "kickoff": "04:00",
+      "home": "Чикаго",
+      "away": "Вегас",
+      "league": "НХЛ",
+      "game": "Хоккей"
+    },
+    {
+      "startTime": 1798592400,
+      "kickoff": "04:00",
+      "home": "Калгари",
+      "away": "Сан-Хосе",
+      "league": "НХЛ",
+      "game": "Хоккей"
+    },
+    {
+      "startTime": 1798596000,
+      "kickoff": "05:00",
+      "home": "Колорадо",
+      "away": "Сент-Луис",
+      "league": "НХЛ",
+      "game": "Хоккей"
+    },
+    {
+      "startTime": 1798596000,
+      "kickoff": "05:00",
+      "home": "Юта",
+      "away": "Нью-Джерси",
+      "league": "НХЛ",
+      "game": "Хоккей"
+    },
+    {
+      "startTime": 1798598400,
+      "kickoff": "05:40",
+      "home": "Сиэтл",
+      "away": "Филадельфия",
+      "league": "НХЛ",
+      "game": "Хоккей"
+    },
+    {
+      "startTime": 1798599600,
+      "kickoff": "06:00",
+      "home": "Анахайм",
+      "away": "Торонто",
+      "league": "НХЛ",
+      "game": "Хоккей"
     }
   ],
-  "hockeyDate": "2026-12-26"
+  "hockeyDate": "2026-12-27"
 }
