@@ -22,12 +22,12 @@
             3.6
           ],
           "book": "DraftKings",
-          "checked": 1798266328
+          "checked": 1798276801
         },
         "kickoffEpoch": 1798288200,
         "page": "/football/26-12-2026-aston-villa-leeds-united",
         "pick": "тотал больше 2.5",
-        "odd": 1.8
+        "odd": 1.77
       },
       {
         "home": "Эвертон",
@@ -39,16 +39,16 @@
         "line1x2": {
           "values": [
             1.95,
-            3.35,
-            4.3
+            3.4,
+            4.2
           ],
           "book": "DraftKings",
-          "checked": 1798266328
+          "checked": 1798276801
         },
         "kickoffEpoch": 1798297200,
         "page": "/football/26-12-2026-everton-sunderland",
         "pick": "тотал меньше 2.5",
-        "odd": 1.67
+        "odd": 1.8
       },
       {
         "home": "Фулхэм",
@@ -64,7 +64,7 @@
             1.83
           ],
           "book": "DraftKings",
-          "checked": 1798266328
+          "checked": 1798276801
         },
         "kickoffEpoch": 1798297200,
         "page": "/football/26-12-2026-fulham-brighton-hove-albion",
@@ -80,12 +80,12 @@
         "slug": "26-12-2026-ipswich-town-brentford",
         "line1x2": {
           "values": [
-            4.7,
-            4.2,
+            4.6,
+            4.1,
             1.69
           ],
           "book": "DraftKings",
-          "checked": 1798266328
+          "checked": 1798276801
         },
         "kickoffEpoch": 1798297200,
         "page": "/football/26-12-2026-ipswich-town-brentford",
@@ -106,12 +106,12 @@
             3.2
           ],
           "book": "DraftKings",
-          "checked": 1798266328
+          "checked": 1798276801
         },
         "kickoffEpoch": 1798297200,
         "page": "/football/26-12-2026-tottenham-hotspur-afc-bournemouth",
         "pick": "тотал меньше 2.5",
-        "odd": 2.1
+        "odd": 2.15
       },
       {
         "home": "Халл Сити",
@@ -122,17 +122,17 @@
         "slug": "26-12-2026-hull-city-liverpool",
         "line1x2": {
           "values": [
-            5.5,
-            4.7,
-            1.53
+            6.5,
+            5.0,
+            1.45
           ],
           "book": "DraftKings",
-          "checked": 1798266328
+          "checked": 1798276801
         },
         "kickoffEpoch": 1798306200,
         "page": "/football/26-12-2026-hull-city-liverpool",
         "pick": "Ливерпуль победит",
-        "odd": 1.53
+        "odd": 1.45
       },
       {
         "home": "Ньюкасл",
@@ -143,17 +143,17 @@
         "slug": "26-12-2026-newcastle-united-manchester-city",
         "line1x2": {
           "values": [
-            3.55,
-            3.95,
-            1.95
+            3.4,
+            3.85,
+            2.05
           ],
           "book": "DraftKings",
-          "checked": 1798266328
+          "checked": 1798276801
         },
         "kickoffEpoch": 1798315200,
         "page": "/football/26-12-2026-newcastle-united-manchester-city",
         "pick": "Манчестер Сити победит",
-        "odd": 1.95
+        "odd": 2.05
       }
     ]
   },
@@ -174,28 +174,6 @@
     "source_url": "",
     "parlays": [],
     "matches": [
-      {
-        "home": "Legends Gaming",
-        "away": "Monaspa",
-        "game": "Dota 2",
-        "kickoff": "11:00",
-        "startTime": 1798272000,
-        "league": "CIS Battle 5",
-        "format": "Bo3",
-        "source": "Liquipedia",
-        "slug": "dota-1798272000-Legends Gaming-Monaspa"
-      },
-      {
-        "home": "Xtreme Gaming",
-        "away": "Team Tidebound",
-        "game": "Dota 2",
-        "kickoff": "11:00",
-        "startTime": 1798272000,
-        "league": "ESL Challenger CN S4",
-        "format": "Bo3",
-        "source": "Liquipedia",
-        "slug": "dota-1798272000-Xtreme Gaming-Team Tidebound"
-      },
       {
         "home": "RISE",
         "away": "Froglings",
@@ -272,6 +250,28 @@
         "format": "Bo3",
         "source": "Liquipedia",
         "slug": "cs2-1798297200-WW TEAM-Team Nemesis"
+      },
+      {
+        "home": "Kalmychata",
+        "away": "Yellow Submarine",
+        "game": "Dota 2",
+        "kickoff": "19:00",
+        "startTime": 1798300800,
+        "league": "EPL Masters IV",
+        "format": "Bo3",
+        "source": "Liquipedia",
+        "slug": "dota-1798300800-Kalmychata-Yellow Submarine"
+      },
+      {
+        "home": "Stariy Bog Club",
+        "away": "NS Club",
+        "game": "Dota 2",
+        "kickoff": "19:00",
+        "startTime": 1798300800,
+        "league": "WINLINE Star Series Season 5",
+        "format": "Bo3",
+        "source": "Liquipedia",
+        "slug": "dota-1798300800-Stariy Bog Club-NS Club"
       }
     ]
   }

@@ -2,30 +2,6 @@
   "date": "2026-12-26",
   "items": [
     {
-      "match_id": "dota-1798272000-Legends Gaming-Monaspa",
-      "start_time": 1798272000,
-      "home": "Legends Gaming",
-      "away": "Monaspa",
-      "league": "CIS Battle 5",
-      "format": "Bo3",
-      "source": "Liquipedia",
-      "radiant": "Legends Gaming",
-      "dire": "Monaspa",
-      "kind": "dota2"
-    },
-    {
-      "match_id": "dota-1798272000-Xtreme Gaming-Team Tidebound",
-      "start_time": 1798272000,
-      "home": "Xtreme Gaming",
-      "away": "Team Tidebound",
-      "league": "ESL Challenger CN S4",
-      "format": "Bo3",
-      "source": "Liquipedia",
-      "radiant": "Xtreme Gaming",
-      "dire": "Team Tidebound",
-      "kind": "dota2"
-    },
-    {
       "match_id": "dota-1798279200-RISE-Froglings",
       "start_time": 1798279200,
       "home": "RISE",
@@ -95,6 +71,30 @@
       "source": "Liquipedia",
       "radiant": "Zero Tenacity",
       "dire": "Team Spirit Academy",
+      "kind": "dota2"
+    },
+    {
+      "match_id": "dota-1798300800-Kalmychata-Yellow Submarine",
+      "start_time": 1798300800,
+      "home": "Kalmychata",
+      "away": "Yellow Submarine",
+      "league": "EPL Masters IV",
+      "format": "Bo3",
+      "source": "Liquipedia",
+      "radiant": "Kalmychata",
+      "dire": "Yellow Submarine",
+      "kind": "dota2"
+    },
+    {
+      "match_id": "dota-1798300800-Stariy Bog Club-NS Club",
+      "start_time": 1798300800,
+      "home": "Stariy Bog Club",
+      "away": "NS Club",
+      "league": "WINLINE Star Series Season 5",
+      "format": "Bo3",
+      "source": "Liquipedia",
+      "radiant": "Stariy Bog Club",
+      "dire": "NS Club",
       "kind": "dota2"
     },
     {
