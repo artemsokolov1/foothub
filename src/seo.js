@@ -75,12 +75,56 @@ export function prerender(route, published, now = Date.now()) {
   return navigation + '<ul id="schedule" style="list-style:none;padding:0">' + cards.join("") + '</ul>';
 }
 
+// Первые шаблоны 2026 года не содержат JSON-LD либо описывают экспресс
+// как отдельную игру. Обновляем только их метаданные, сохраняя заголовки.
+function legacyHead(source, path, heading) {
+  const match = path.match(/^\/(football|hockey|esports)\/(?:(?:27-08-2026|28-08-2026)-[\w-]+|express-(?:2[7-9]-08|3[01]-08|0[12]-09)-2026-\d+|19-11-2026-niznekamsk-skastpetersburg)\/$/);
+  if (!match || !heading || source.includes('name="twitter:image"') ||
+      !source.includes('property="og:image" content="https://foothub.ru/logo.png"') ||
+      !source.includes('<link rel="canonical" href="' + origin + path + '"') ||
+      !existsSync("dist/brand/social.jpg")) return source;
+  const description = source.match(/<meta name="description" content="([^"]+)"/)?.[1];
+  const name = source.match(/<h1>([^<]+)<\/h1>/)?.[1];
+  if (!description || !name) return source;
+  const script = data => '<script type="application/ld+json">' + jsonLd(data) + '</script>';
+  const article = script({
+    "@context": "https://schema.org", "@type": "Article",
+    headline: heading, description, url: origin + path, mainEntityOfPage: origin + path,
+    inLanguage: "ru-RU", publisher: { "@type": "Organization", name: "FootHub", url: origin + "/" },
+  });
+  let result;
+  if (!source.includes('application/ld+json')) {
+    const sport = match[1];
+    const label = { football: "Футбол", hockey: "Хоккей", esports: "Киберспорт" }[sport];
+    const crumbs = script({
+      "@context": "https://schema.org", "@type": "BreadcrumbList",
+      itemListElement: [["FootHub", "/"], [label, "/" + sport + "/"], [name, path]]
+        .map(([name, part], i) => ({ "@type": "ListItem", position: i + 1, name, item: origin + part })),
+    });
+    result = source.replace("</head>", () => article + crumbs + "</head>");
+  } else {
+    if (source.includes('"@type":"Article"') || !/^(?:Экспресс дня |.+: превью матча$)/.test(heading)) return source;
+    result = source.replace(/<script type="application\/ld\+json">([^<]+)<\/script>/, (tag, raw) => {
+      let event;
+      try { event = JSON.parse(raw); } catch { return tag; }
+      return event?.["@type"] === "SportsEvent" && event.url === origin + path && !event.location ? article : tag;
+    });
+    if (result === source) return source;
+  }
+  return result
+    .replace('property="og:image" content="https://foothub.ru/logo.png"', 'property="og:image" content="https://foothub.ru/brand/social.jpg"')
+    .replace('name="twitter:card" content="summary"', 'name="twitter:card" content="summary_large_image"')
+    .replace("</head>", '<meta name="twitter:image" content="https://foothub.ru/brand/social.jpg" /></head>');
+}
+
 // Карточка с прогнозом — статья. Нельзя выдавать время игры за дату публикации,
 // дописывать адрес стадиона или приписывать текст вымышленному автору.
 export function archiveMeta(source, path) {
   if (!source.includes("<article>")) return source;
   const canonical = origin + path;
   const heading = source.match(/<title>([^<]+)<\/title>/)?.[1];
+  const legacy = legacyHead(source, path, heading);
+  if (legacy !== source) return legacy;
   if (!heading || !/: (?:прогноз на |превью матча )/.test(heading)) return source;
   let headline;
   let result = source.replace(/<script type="application\/ld\+json">([^<]+)<\/script>/g, (tag, raw) => {
