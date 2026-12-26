@@ -27,17 +27,6 @@
     "parlays": [],
     "matches": [
       {
-        "home": "Lynn Vision Gaming",
-        "away": "Morningstar",
-        "game": "CS2",
-        "kickoff": "06:00",
-        "startTime": 1798254000,
-        "league": "VOID Masters 2026",
-        "format": "Bo3",
-        "source": "Liquipedia",
-        "slug": "cs2-1798254000-Lynn Vision Gaming-Morningstar"
-      },
-      {
         "home": "Direborn Esports",
         "away": "Yangon Galacticos",
         "game": "Dota 2",

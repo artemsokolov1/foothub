@@ -98,16 +98,6 @@
       "kind": "dota2"
     },
     {
-      "match_id": "cs2-1798254000-Lynn Vision Gaming-Morningstar",
-      "start_time": 1798254000,
-      "home": "Lynn Vision Gaming",
-      "away": "Morningstar",
-      "league": "VOID Masters 2026",
-      "format": "Bo3",
-      "source": "Liquipedia",
-      "kind": "csgo"
-    },
-    {
       "match_id": "cs2-1798297200-WW TEAM-Team Nemesis",
       "start_time": 1798297200,
       "home": "WW TEAM",
