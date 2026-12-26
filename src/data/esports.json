@@ -2,30 +2,6 @@
   "date": "2026-12-26",
   "items": [
     {
-      "match_id": "dota-1798257600-Direborn Esports-Yangon Galacticos",
-      "start_time": 1798257600,
-      "home": "Direborn Esports",
-      "away": "Yangon Galacticos",
-      "league": "EPL World SEA S21",
-      "format": "Bo3",
-      "source": "Liquipedia",
-      "radiant": "Direborn Esports",
-      "dire": "Yangon Galacticos",
-      "kind": "dota2"
-    },
-    {
-      "match_id": "dota-1798261200-Cloud Rising-Team Resilience",
-      "start_time": 1798261200,
-      "home": "Cloud Rising",
-      "away": "Team Resilience",
-      "league": "ESL Challenger CN S4",
-      "format": "Bo3",
-      "source": "Liquipedia",
-      "radiant": "Cloud Rising",
-      "dire": "Team Resilience",
-      "kind": "dota2"
-    },
-    {
       "match_id": "dota-1798268400-Cloud Rising-Execration",
       "start_time": 1798268400,
       "home": "Cloud Rising",
@@ -95,6 +71,30 @@
       "source": "Liquipedia",
       "radiant": "LEGION",
       "dire": "Natus Vincere",
+      "kind": "dota2"
+    },
+    {
+      "match_id": "dota-1798290000-Daxak Club-GPK Club",
+      "start_time": 1798290000,
+      "home": "Daxak Club",
+      "away": "GPK Club",
+      "league": "WINLINE Star Series Season 5",
+      "format": "Bo3",
+      "source": "Liquipedia",
+      "radiant": "Daxak Club",
+      "dire": "GPK Club",
+      "kind": "dota2"
+    },
+    {
+      "match_id": "dota-1798293600-Zero Tenacity-Team Spirit Academy",
+      "start_time": 1798293600,
+      "home": "Zero Tenacity",
+      "away": "Team Spirit Academy",
+      "league": "CIS Battle 5",
+      "format": "Bo3",
+      "source": "Liquipedia",
+      "radiant": "Zero Tenacity",
+      "dire": "Team Spirit Academy",
       "kind": "dota2"
     },
     {

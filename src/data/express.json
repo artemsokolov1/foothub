@@ -27,28 +27,6 @@
     "parlays": [],
     "matches": [
       {
-        "home": "Direborn Esports",
-        "away": "Yangon Galacticos",
-        "game": "Dota 2",
-        "kickoff": "07:00",
-        "startTime": 1798257600,
-        "league": "EPL World SEA S21",
-        "format": "Bo3",
-        "source": "Liquipedia",
-        "slug": "dota-1798257600-Direborn Esports-Yangon Galacticos"
-      },
-      {
-        "home": "Cloud Rising",
-        "away": "Team Resilience",
-        "game": "Dota 2",
-        "kickoff": "08:00",
-        "startTime": 1798261200,
-        "league": "ESL Challenger CN S4",
-        "format": "Bo3",
-        "source": "Liquipedia",
-        "slug": "dota-1798261200-Cloud Rising-Team Resilience"
-      },
-      {
         "home": "Cloud Rising",
         "away": "Execration",
         "game": "Dota 2",
@@ -113,6 +91,28 @@
         "format": "Bo3",
         "source": "Liquipedia",
         "slug": "dota-1798290000-LEGION-Natus Vincere"
+      },
+      {
+        "home": "Daxak Club",
+        "away": "GPK Club",
+        "game": "Dota 2",
+        "kickoff": "16:00",
+        "startTime": 1798290000,
+        "league": "WINLINE Star Series Season 5",
+        "format": "Bo3",
+        "source": "Liquipedia",
+        "slug": "dota-1798290000-Daxak Club-GPK Club"
+      },
+      {
+        "home": "Zero Tenacity",
+        "away": "Team Spirit Academy",
+        "game": "Dota 2",
+        "kickoff": "17:00",
+        "startTime": 1798293600,
+        "league": "CIS Battle 5",
+        "format": "Bo3",
+        "source": "Liquipedia",
+        "slug": "dota-1798293600-Zero Tenacity-Team Spirit Academy"
       },
       {
         "home": "WW TEAM",
