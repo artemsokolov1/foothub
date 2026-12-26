@@ -1,0 +1,274 @@
+{
+  "alverca": [
+    "alverca",
+    "Алверка"
+  ],
+  "arouca": [
+    "arouca",
+    "Арука"
+  ],
+  "arsenal": [
+    "arsenal",
+    "Арсенал"
+  ],
+  "aston villa": [
+    "aston-villa",
+    "Астон Вилла"
+  ],
+  "benfica": [
+    "benfica",
+    "Бенфика"
+  ],
+  "bournemouth": [
+    "bournemouth",
+    "Борнмут"
+  ],
+  "braga": [
+    "braga",
+    "Брага"
+  ],
+  "brentford": [
+    "brentford",
+    "Брентфорд"
+  ],
+  "brighton and hove albion": [
+    "brighton-and-hove-albion",
+    "Брайтон"
+  ],
+  "casa pia": [
+    "casa-pia",
+    "Каза Пия"
+  ],
+  "cd santa clara": [
+    "santa-clara",
+    "Санта-Клара"
+  ],
+  "cf estrela da amadora": [
+    "estrela",
+    "Эштрела"
+  ],
+  "chelsea": [
+    "chelsea",
+    "Челси"
+  ],
+  "coventry city": [
+    "coventry-city",
+    "Ковентри"
+  ],
+  "crystal palace": [
+    "crystal-palace",
+    "Кристал Пэлас"
+  ],
+  "cs marítimo": [
+    "maritimo",
+    "Маритиму"
+  ],
+  "estoril": [
+    "estoril",
+    "Эшторил"
+  ],
+  "estrela": [
+    "estrela",
+    "Эштрела"
+  ],
+  "everton": [
+    "everton",
+    "Эвертон"
+  ],
+  "fc famalicao": [
+    "fc-famalicao",
+    "Фамаликан"
+  ],
+  "fulham": [
+    "fulham",
+    "Фулхэм"
+  ],
+  "gil vicente": [
+    "gil-vicente",
+    "Жил Висенте"
+  ],
+  "hull city": [
+    "hull-city",
+    "Халл Сити"
+  ],
+  "ipswich town": [
+    "ipswich-town",
+    "Ипсвич Таун"
+  ],
+  "leeds united": [
+    "leeds-united",
+    "Лидс"
+  ],
+  "liverpool": [
+    "liverpool",
+    "Ливерпуль"
+  ],
+  "manchester city": [
+    "manchester-city",
+    "Манчестер Сити"
+  ],
+  "manchester united": [
+    "manchester-united",
+    "Манчестер Юнайтед"
+  ],
+  "maritimo": [
+    "maritimo",
+    "Маритиму"
+  ],
+  "newcastle united": [
+    "newcastle-united",
+    "Ньюкасл"
+  ],
+  "nottingham forest": [
+    "nottingham-forest",
+    "Ноттингем Форест"
+  ],
+  "santa clara": [
+    "santa-clara",
+    "Санта-Клара"
+  ],
+  "sporting clube de braga": [
+    "braga",
+    "Брага"
+  ],
+  "sporting cp": [
+    "sporting-cp",
+    "Спортинг"
+  ],
+  "sunderland": [
+    "sunderland",
+    "Сандерленд"
+  ],
+  "tottenham hotspur": [
+    "tottenham-hotspur",
+    "Тоттенхэм"
+  ],
+  "алверка": [
+    "alverca",
+    "Алверка"
+  ],
+  "арсенал": [
+    "arsenal",
+    "Арсенал"
+  ],
+  "арука": [
+    "arouca",
+    "Арука"
+  ],
+  "астон вилла": [
+    "aston-villa",
+    "Астон Вилла"
+  ],
+  "бенфика": [
+    "benfica",
+    "Бенфика"
+  ],
+  "борнмут": [
+    "bournemouth",
+    "Борнмут"
+  ],
+  "брага": [
+    "braga",
+    "Брага"
+  ],
+  "брайтон": [
+    "brighton-and-hove-albion",
+    "Брайтон"
+  ],
+  "брентфорд": [
+    "brentford",
+    "Брентфорд"
+  ],
+  "жил висенте": [
+    "gil-vicente",
+    "Жил Висенте"
+  ],
+  "ипсвич таун": [
+    "ipswich-town",
+    "Ипсвич Таун"
+  ],
+  "каза пия": [
+    "casa-pia",
+    "Каза Пия"
+  ],
+  "ковентри": [
+    "coventry-city",
+    "Ковентри"
+  ],
+  "кристал пэлас": [
+    "crystal-palace",
+    "Кристал Пэлас"
+  ],
+  "ливерпуль": [
+    "liverpool",
+    "Ливерпуль"
+  ],
+  "лидс": [
+    "leeds-united",
+    "Лидс"
+  ],
+  "манчестер сити": [
+    "manchester-city",
+    "Манчестер Сити"
+  ],
+  "манчестер юнайтед": [
+    "manchester-united",
+    "Манчестер Юнайтед"
+  ],
+  "маритиму": [
+    "maritimo",
+    "Маритиму"
+  ],
+  "ноттингем форест": [
+    "nottingham-forest",
+    "Ноттингем Форест"
+  ],
+  "ньюкасл": [
+    "newcastle-united",
+    "Ньюкасл"
+  ],
+  "сандерленд": [
+    "sunderland",
+    "Сандерленд"
+  ],
+  "санта-клара": [
+    "santa-clara",
+    "Санта-Клара"
+  ],
+  "спортинг": [
+    "sporting-cp",
+    "Спортинг"
+  ],
+  "тоттенхэм": [
+    "tottenham-hotspur",
+    "Тоттенхэм"
+  ],
+  "фамаликан": [
+    "fc-famalicao",
+    "Фамаликан"
+  ],
+  "фулхэм": [
+    "fulham",
+    "Фулхэм"
+  ],
+  "халл сити": [
+    "hull-city",
+    "Халл Сити"
+  ],
+  "челси": [
+    "chelsea",
+    "Челси"
+  ],
+  "эвертон": [
+    "everton",
+    "Эвертон"
+  ],
+  "эшторил": [
+    "estoril",
+    "Эшторил"
+  ],
+  "эштрела": [
+    "estrela",
+    "Эштрела"
+  ]
+}

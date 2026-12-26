@@ -3,11 +3,11 @@
 /* Палитра и шрифт объявлены здесь, а не в конфиге: в Tailwind 4 тема живёт
    в CSS, и все токены сразу доступны как классы вида bg-ink-900, text-neon. */
 @theme {
-  --font-sans: "Manrope", ui-sans-serif, system-ui, -apple-system, "Segoe UI",
+  --font-sans: "Montserrat", ui-sans-serif, system-ui, -apple-system, "Segoe UI",
     Roboto, sans-serif;
 
-  --color-ink-950: #050608;
-  --color-ink-900: #0a0c10;
+  --color-ink-950: #0b0d10;
+  --color-ink-900: #16191e;
   --color-ink-800: #12151c;
   --color-ink-700: #1b202a;
   --color-ink-600: #2a3140;
@@ -16,7 +16,7 @@
   --color-neon: #b6ff3c;
   --color-neon-dim: #8fd420;
   /* Оранжевый — цвет выгоды: суммы бонусов и промокоды. */
-  --color-flame: #ff7a1a;
+  --color-flame: #b6ff3c;
 }
 
 html {
@@ -32,33 +32,6 @@ body {
   font-family: var(--font-sans);
   -webkit-font-smoothing: antialiased;
   overflow-x: hidden;
-}
-
-/* Фоновое свечение: два мягких пятна вместо тяжёлой графики.
-   fixed — чтобы при прокрутке фон оставался на месте. */
-.glow-field::before,
-.glow-field::after {
-  content: "";
-  position: fixed;
-  z-index: -1;
-  width: 60vmax;
-  height: 60vmax;
-  border-radius: 9999px;
-  filter: blur(90px);
-  opacity: 0.16;
-  pointer-events: none;
-}
-
-.glow-field::before {
-  top: -22vmax;
-  left: -18vmax;
-  background: var(--color-neon);
-}
-
-.glow-field::after {
-  bottom: -26vmax;
-  right: -20vmax;
-  background: var(--color-flame);
 }
 
 /* Тонкая светящаяся рамка карточки. Обычным border такого не сделать:
@@ -95,7 +68,7 @@ body {
 /* Канвас игры: жесты не должны скроллить страницу и вызывать pull-to-refresh. */
 .game-stage {
   display: block;
-  background: #050608;
+  background: #0b0d10;
   touch-action: none;
   overscroll-behavior: none;
   -webkit-user-select: none;

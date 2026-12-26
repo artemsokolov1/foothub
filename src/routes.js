@@ -10,8 +10,8 @@ export function matchPath(path) {
 
 export const ROUTE_META = {
   "": {
-    title: "FootHub — бонусы букмекеров и прогнозы на спорт",
-    description: "Лучшие фрибеты и бонусы от надёжных БК. Прогнозы на футбол каждый день в Telegram и MAX.",
+    title: "FootHub — расписание матчей и прогнозы на спорт",
+    description: "Афиша матчей по Москве и вашему времени. Футбол, хоккей, киберспорт, прогнозы и бонусы букмекеров на FootHub.",
   },
   football: {
     title: "Прогнозы на футбол сегодня — бесплатно | FootHub",

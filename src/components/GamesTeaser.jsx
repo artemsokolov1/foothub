@@ -30,7 +30,7 @@ export default function GamesTeaser() {
 
       <ul className="mt-8 grid grid-cols-1 gap-3 sm:grid-cols-3 sm:gap-4">
         {GAMES.map((game) => {
-          const Icon = ICONS[game.slug] ?? Goal;
+          const Icon = ICONS[game.slug] ?? HelpCircle;
           return (
             <li key={game.slug}>
               <Link

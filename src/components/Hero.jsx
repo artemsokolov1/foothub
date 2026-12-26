@@ -1,132 +1,154 @@
-import { motion } from "framer-motion";
-import { ArrowDown, MessageCircle, Send } from "lucide-react";
+import { useState, useRef, useEffect } from "react";
+import { ArrowRight, ArrowDown, X } from "lucide-react";
 import { Link } from "react-router-dom";
-import { CHANNELS } from "../data/bookmakers";
+import { sportBlock, formatDate } from "./ExpressOfDay";
+import { Channels } from "./Header";
+import { useClock, moscowDate } from "../moscow";
+import { matchPath } from "../routes";
+import clubs from "../data/clubMarks.json";
 
-const rise = {
-  hidden: { y: 22, opacity: 0 },
-  show: (delay = 0) => ({
-    y: 0,
-    opacity: 1,
-    transition: { duration: 0.55, delay, ease: [0.22, 1, 0.36, 1] },
-  }),
-};
+const clock = { hour: "2-digit", minute: "2-digit" };
+const date = { day: "numeric", month: "short" };
+const msk = "Europe/Moscow";
+const local = new Intl.DateTimeFormat().resolvedOptions().timeZone;
+const stamp = (ms, zone, options) => new Date(ms).toLocaleString("ru-RU", { ...options, timeZone: zone });
+const team = label => Object.hasOwn(clubs, label.toLowerCase()) ? clubs[label.toLowerCase()] : ["", label];
 
-/**
- * Кнопка с объёмом. Объём делается не тенью вокруг, а сдвигом самой кнопки
- * вниз при нажатии: палец должен чувствовать, что кнопка проминается.
- */
-function ChannelButton({ href, icon: Icon, children, primary = false }) {
-  const base =
-    "group relative flex w-full items-center justify-center gap-3 rounded-2xl px-6 py-4 " +
-    "text-base font-extrabold tracking-tight transition-transform duration-150 " +
-    "active:translate-y-[3px] sm:w-auto sm:px-8 sm:py-4.5 sm:text-lg " +
-    "focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-neon";
+function useFixtures(today) {
+  const [rows, setRows] = useState([]);
+  const [status, setStatus] = useState("loading");
+  const [attempt, retry] = useState(0);
+  useEffect(() => {
+    let pending, active = true;
+    async function read() {
+      if (pending) return;
+      pending = new AbortController();
+      const timeout = setTimeout(() => pending.abort(), 12000);
+      try {
+        const response = await fetch("/calendar.json", { signal: pending.signal, cache: "no-cache" });
+        if (!response.ok) throw Error();
+        const {football} = await response.json();
+        if (!Array.isArray(football)) throw Error();
+        if (active) {
+          setRows(football);
+          setStatus("ready");
+        }
+      } catch {
+        if (active) setStatus("failed");
+      } finally {
+        clearTimeout(timeout);
+        pending = null;
+      }
+    }
+    read();
+    const timer = setInterval(read, 900000);
+    window.addEventListener("online", read);
+    return () => {
+      active = false;
+      pending?.abort();
+      clearInterval(timer);
+      window.removeEventListener("online", read);
+    };
+  }, [today,attempt]);
+  const feed = sportBlock("football");
+  const editorial = feed.date === today && Array.isArray(feed.matches) ? feed.matches : [];
+  const games = new Map();
+  for (const row of [...rows,...editorial]) {
+    if (!row || typeof row.home !== "string" || typeof row.away !== "string" || !row.home || !row.away) continue;
+    const epoch = row.startTime || row.kickoffEpoch;
+    const time = Number.isFinite(epoch) ? epoch * 1000 : Date.parse(today + "T" + row.kickoff + ":00+03:00");
+    if (!Number.isFinite(new Date(time).getTime()) || moscowDate(time) < today) continue;
+    const home = team(row.home), away = team(row.away);
+    const key = [moscowDate(time),home[1],away[1]].join("/");
+    const href = typeof row.page === "string" && /^\/football\/[\w-]+\/?$/.test(row.page) ? matchPath(row.page) : "";
+    games.set(key,{ key,time,home,away,href,league: typeof row.league === "string" && row.league || "Футбол" });
+  }
+  return { games: [...games.values()].sort((a,b) => a.time-b.time), status, again: () => retry(n=>n+1) };
+}
 
-  const skin = primary
-    ? "bg-gradient-to-b from-neon to-neon-dim text-ink-950 " +
-      "shadow-[0_10px_0_-2px_#4f7a10,0_18px_34px_-12px_rgba(182,255,60,0.65)] " +
-      "active:shadow-[0_6px_0_-2px_#4f7a10,0_12px_24px_-14px_rgba(182,255,60,0.6)]"
-    : "bg-ink-800 text-white ring-1 ring-white/12 " +
-      "shadow-[0_10px_0_-2px_#0b0d12,0_18px_34px_-16px_rgba(255,122,26,0.5)] " +
-      "active:shadow-[0_6px_0_-2px_#0b0d12,0_12px_24px_-18px_rgba(255,122,26,0.45)]";
+function Club({ club }) {
+  const [slug,name] = club;
+  return <span className="fh-club">
+    {slug ? <img src={"/brand/teams/"+slug+".png"} alt="" width="28" height="28" /> :
+      <span className="fh-monogram" aria-hidden="true">{name.slice(0,2).toUpperCase()}</span>}
+    {name}
+  </span>;
+}
 
-  return (
-    <a
-      href={href}
-      target="_blank"
-      rel="noopener noreferrer"
-      className={`${base} ${skin}`}
-    >
-      <Icon className="h-5 w-5 shrink-0" strokeWidth={2.5} aria-hidden="true" />
-      {children}
-    </a>
-  );
+function Details({ game, close }) {
+  const ref = useRef(null);
+  useEffect(() => { ref.current.showModal(); }, []);
+  return <dialog ref={ref} className="fh-dialog" aria-labelledby="fh-match" onClose={close}
+    onClick={e=>{ if(e.target === ref.current) ref.current.close(); }}>
+    <div>
+      <button className="fh-close" type="button" aria-label="Закрыть" onClick={()=>ref.current.close()}><X/></button>
+      <p className="fh-label">{game.league}</p>
+      <h2 id="fh-match"><Club club={game.home}/><Club club={game.away}/></h2>
+      <p>{stamp(game.time,msk,{...date,...clock})} МСК</p>
+      {local !== msk && <p>Ваше время · {stamp(game.time,local,{...date,...clock})}</p>}
+      <div className="fh-actions">
+        {game.href ? <a href={game.href} className="fh-cta">Разбор матча <ArrowRight/></a> :
+          <Link className="fh-cta" to="/football/">Весь футбол <ArrowRight/></Link>}
+      </div>
+    </div>
+  </dialog>;
 }
 
 export default function Hero() {
-  return (
-    <section
-      id="forecasts"
-      className="relative mx-auto max-w-6xl px-4 pt-14 pb-16 sm:px-6 sm:pt-20 sm:pb-24"
-    >
-      <motion.p
-        variants={rise}
-        initial="hidden"
-        animate="show"
-        custom={0}
-        className="mb-5 inline-flex items-center gap-2 rounded-full border border-neon/25 bg-neon/10 px-3.5 py-1.5 text-xs font-bold tracking-wide text-neon uppercase sm:text-sm"
-      >
-        <span className="h-1.5 w-1.5 rounded-full bg-neon" />
-        Бонусы, игры и прогнозы каждый день
-      </motion.p>
-
-      <motion.h1
-        variants={rise}
-        initial="hidden"
-        animate="show"
-        custom={0.08}
-        className="max-w-3xl text-4xl leading-[1.05] font-extrabold tracking-tight sm:text-6xl lg:text-7xl"
-      >
-        Забирай лучшие{" "}
-        <span className="bg-gradient-to-br from-neon via-neon to-flame bg-clip-text text-transparent">
-          бонусы и прогнозы
-        </span>{" "}
-        на спорт
-      </motion.h1>
-
-      <motion.p
-        variants={rise}
-        initial="hidden"
-        animate="show"
-        custom={0.16}
-        className="mt-5 max-w-xl text-base leading-relaxed text-white/65 sm:mt-6 sm:text-xl"
-      >
-        Эксклюзивные фрибеты и актуальная информация в наших каналах.
-      </motion.p>
-
-      <motion.div
-        variants={rise}
-        initial="hidden"
-        animate="show"
-        custom={0.24}
-        className="mt-9 flex flex-col gap-3 sm:mt-11 sm:flex-row sm:flex-wrap sm:gap-4"
-      >
-        <ChannelButton href={CHANNELS.telegram} icon={Send} primary>
-          Телеграм канал
-        </ChannelButton>
-        <ChannelButton href={CHANNELS.max} icon={MessageCircle}>
-          Канал в MAX
-        </ChannelButton>
-      </motion.div>
-
-      <motion.div
-        variants={rise}
-        initial="hidden"
-        animate="show"
-        custom={0.34}
-        className="mt-10 flex flex-col gap-3 sm:mt-14 sm:flex-row sm:items-center sm:gap-6"
-      >
-        <Link
-          to="/football/"
-          className="inline-flex min-h-11 items-center gap-2 text-sm font-semibold text-white/45 transition-colors hover:text-neon"
-        >
-          Футбол — матчи и экспресс
-        </Link>
-        <Link
-          to="/games/"
-          className="inline-flex min-h-11 items-center gap-2 text-sm font-semibold text-white/45 transition-colors hover:text-neon"
-        >
-          Игры — да/нет, кубик
-        </Link>
-        <a
-          href="#bonuses"
-          className="inline-flex min-h-11 items-center gap-2 text-sm font-semibold text-white/45 transition-colors hover:text-neon"
-        >
-          <ArrowDown className="h-4 w-4 animate-bounce" aria-hidden="true" />
-          Смотреть бонусы БК
-        </a>
-      </motion.div>
+  const now = useClock();
+  const today = moscowDate(now);
+  const { games, status, again } = useFixtures(today);
+  const [picked, setPicked] = useState("");
+  const [selected, select] = useState(null);
+  const days = [...new Set(games.map(g => moscowDate(g.time)))];
+  const future = games.filter(g=>g.time>now);
+  const first = future[0] || games[0];
+  const next = first && moscowDate(first.time);
+  const active = days.includes(picked) ? picked : next;
+  const list = games.filter(g => moscowDate(g.time) === active);
+  const pool = future.filter(g=>moscowDate(g.time) === next);
+  // Приоритет опубликованным разборам, затем вечерним встречам в районе 20:30 МСК.
+  const rank = g => Math.abs(g.time - Date.parse(next+"T20:30:00+03:00")) - (g.href ? 86400000 : 0);
+  const top = pool.sort((a,b)=>rank(a)-rank(b))[0];
+  const length = top && Math.max(top.home[1].length, top.away[1].length);
+  return <div className="fh-home" id="forecasts">
+    <section className="fh-banner">
+      <div className="fh-copy">
+        <p className="fh-label">{top ? next === today ? "Матч дня" : "Ближайший игровой день" : "FootHub"}</p>
+        <h1 className={length > 15 ? "long" : length > 11 ? "medium" : ""}>
+          {top ? <>{top.home[1]} <span>—</span><br/>{top.away[1]}</> : <>Футбольная<br/>афиша</>}
+        </h1>
+        {top && <p className="fh-meta"><span>{top.league}</span><span>{formatDate(next)}</span>
+          <time dateTime={new Date(top.time).toISOString()}>{stamp(top.time,msk,clock)} МСК</time></p>}
+        <div className="fh-actions">
+          {!top ? <Link to="/football/" className="fh-cta">Весь футбол <ArrowRight/></Link> :
+            top.href ? <a href={top.href} className="fh-cta">Разбор матча <ArrowRight/></a> :
+              <button className="fh-cta" onClick={()=>select(top)}>О матче <ArrowRight/></button>}
+          <a href="#schedule">Расписание <ArrowDown/></a>
+        </div>
+      </div>
     </section>
-  );
+    <section id="schedule" aria-labelledby="match-heading">
+      <div className="fh-datebar">
+        <h2 id="match-heading">Матчи дня <small>МСК</small></h2>
+        <div className="fh-days" role="group" aria-label="Дата по Москве">
+          {days.map(day=><button key={day} aria-pressed={active===day} onClick={()=>setPicked(day)}>
+            {stamp(Date.parse(day+"T12:00:00+03:00"),msk,date).replace(".","")}
+          </button>)}
+        </div>
+      </div>
+      <div role="status">
+        {status === "failed" ? <p>Не удалось обновить расписание. <button className="text-neon" onClick={again}>Повторить загрузку</button></p> :
+          !list.length && (status === "loading" ? "Загружаем расписание…" : "Пока нет подтверждённых встреч.")}
+      </div>
+      <ul className="fh-grid">
+        {list.map(g=><li key={g.key}><button className="fh-card" onClick={()=>select(g)}>
+          <span className="fh-tag"><span>{g.league}</span><time dateTime={new Date(g.time).toISOString()}>{stamp(g.time,msk,clock)}</time></span>
+          <Club club={g.home}/><Club club={g.away}/>
+        </button></li>)}
+      </ul>
+    </section>
+    <section className="fh-promo"><h2>Разборы и прогнозы FootHub</h2><Channels/></section>
+    {selected && <Details game={selected} close={()=>select(null)}/>}
+  </div>;
 }
