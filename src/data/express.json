@@ -1,16 +1,164 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "football": {
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "kind": "football",
     "slug": "",
     "source": "api-football",
     "source_url": "",
     "parlays": [],
-    "matches": []
+    "matches": [
+      {
+        "home": "Астон Вилла",
+        "away": "Лидс",
+        "kickoff": "15:30",
+        "league": "English Premier League",
+        "game": "Футбол",
+        "slug": "26-12-2026-aston-villa-leeds-united",
+        "line1x2": {
+          "values": [
+            2.05,
+            3.55,
+            3.6
+          ],
+          "book": "DraftKings",
+          "checked": 1798266328
+        },
+        "kickoffEpoch": 1798288200,
+        "page": "/football/26-12-2026-aston-villa-leeds-united",
+        "pick": "тотал больше 2.5",
+        "odd": 1.8
+      },
+      {
+        "home": "Эвертон",
+        "away": "Сандерленд",
+        "kickoff": "18:00",
+        "league": "English Premier League",
+        "game": "Футбол",
+        "slug": "26-12-2026-everton-sunderland",
+        "line1x2": {
+          "values": [
+            1.95,
+            3.35,
+            4.3
+          ],
+          "book": "DraftKings",
+          "checked": 1798266328
+        },
+        "kickoffEpoch": 1798297200,
+        "page": "/football/26-12-2026-everton-sunderland",
+        "pick": "тотал меньше 2.5",
+        "odd": 1.67
+      },
+      {
+        "home": "Фулхэм",
+        "away": "Брайтон",
+        "kickoff": "18:00",
+        "league": "English Premier League",
+        "game": "Футбол",
+        "slug": "26-12-2026-fulham-brighton-hove-albion",
+        "line1x2": {
+          "values": [
+            4.3,
+            3.75,
+            1.83
+          ],
+          "book": "DraftKings",
+          "checked": 1798266328
+        },
+        "kickoffEpoch": 1798297200,
+        "page": "/football/26-12-2026-fulham-brighton-hove-albion",
+        "pick": "Брайтон победит",
+        "odd": 1.83
+      },
+      {
+        "home": "Ипсвич Таун",
+        "away": "Брентфорд",
+        "kickoff": "18:00",
+        "league": "English Premier League",
+        "game": "Футбол",
+        "slug": "26-12-2026-ipswich-town-brentford",
+        "line1x2": {
+          "values": [
+            4.7,
+            4.2,
+            1.69
+          ],
+          "book": "DraftKings",
+          "checked": 1798266328
+        },
+        "kickoffEpoch": 1798297200,
+        "page": "/football/26-12-2026-ipswich-town-brentford",
+        "pick": "Брентфорд победит",
+        "odd": 1.69
+      },
+      {
+        "home": "Тоттенхэм",
+        "away": "Борнмут",
+        "kickoff": "18:00",
+        "league": "English Premier League",
+        "game": "Футбол",
+        "slug": "26-12-2026-tottenham-hotspur-afc-bournemouth",
+        "line1x2": {
+          "values": [
+            2.25,
+            3.5,
+            3.2
+          ],
+          "book": "DraftKings",
+          "checked": 1798266328
+        },
+        "kickoffEpoch": 1798297200,
+        "page": "/football/26-12-2026-tottenham-hotspur-afc-bournemouth",
+        "pick": "тотал меньше 2.5",
+        "odd": 2.1
+      },
+      {
+        "home": "Халл Сити",
+        "away": "Ливерпуль",
+        "kickoff": "20:30",
+        "league": "English Premier League",
+        "game": "Футбол",
+        "slug": "26-12-2026-hull-city-liverpool",
+        "line1x2": {
+          "values": [
+            5.5,
+            4.7,
+            1.53
+          ],
+          "book": "DraftKings",
+          "checked": 1798266328
+        },
+        "kickoffEpoch": 1798306200,
+        "page": "/football/26-12-2026-hull-city-liverpool",
+        "pick": "Ливерпуль победит",
+        "odd": 1.53
+      },
+      {
+        "home": "Ньюкасл",
+        "away": "Манчестер Сити",
+        "kickoff": "23:00",
+        "league": "English Premier League",
+        "game": "Футбол",
+        "slug": "26-12-2026-newcastle-united-manchester-city",
+        "line1x2": {
+          "values": [
+            3.55,
+            3.95,
+            1.95
+          ],
+          "book": "DraftKings",
+          "checked": 1798266328
+        },
+        "kickoffEpoch": 1798315200,
+        "page": "/football/26-12-2026-newcastle-united-manchester-city",
+        "pick": "Манчестер Сити победит",
+        "odd": 1.95
+      }
+    ]
   },
   "hockey": {
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "kind": "hockey",
     "slug": "",
     "source": "api-football",
