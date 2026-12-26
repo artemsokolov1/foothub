@@ -18,16 +18,16 @@
         "line1x2": {
           "values": [
             2.05,
-            3.55,
-            3.6
+            3.5,
+            3.7
           ],
           "book": "DraftKings",
-          "checked": 1798276801
+          "checked": 1798284473
         },
         "kickoffEpoch": 1798288200,
         "page": "/football/26-12-2026-aston-villa-leeds-united",
         "pick": "тотал больше 2.5",
-        "odd": 1.77
+        "odd": 1.8
       },
       {
         "home": "Эвертон",
@@ -43,12 +43,12 @@
             4.2
           ],
           "book": "DraftKings",
-          "checked": 1798276801
+          "checked": 1798284473
         },
         "kickoffEpoch": 1798297200,
         "page": "/football/26-12-2026-everton-sunderland",
         "pick": "тотал меньше 2.5",
-        "odd": 1.8
+        "odd": 1.74
       },
       {
         "home": "Фулхэм",
@@ -64,7 +64,7 @@
             1.83
           ],
           "book": "DraftKings",
-          "checked": 1798276801
+          "checked": 1798284473
         },
         "kickoffEpoch": 1798297200,
         "page": "/football/26-12-2026-fulham-brighton-hove-albion",
@@ -85,7 +85,7 @@
             1.69
           ],
           "book": "DraftKings",
-          "checked": 1798276801
+          "checked": 1798284473
         },
         "kickoffEpoch": 1798297200,
         "page": "/football/26-12-2026-ipswich-town-brentford",
@@ -106,7 +106,7 @@
             3.2
           ],
           "book": "DraftKings",
-          "checked": 1798276801
+          "checked": 1798284473
         },
         "kickoffEpoch": 1798297200,
         "page": "/football/26-12-2026-tottenham-hotspur-afc-bournemouth",
@@ -122,17 +122,17 @@
         "slug": "26-12-2026-hull-city-liverpool",
         "line1x2": {
           "values": [
-            6.5,
-            5.0,
-            1.45
+            6.0,
+            4.9,
+            1.48
           ],
           "book": "DraftKings",
-          "checked": 1798276801
+          "checked": 1798284473
         },
         "kickoffEpoch": 1798306200,
         "page": "/football/26-12-2026-hull-city-liverpool",
         "pick": "Ливерпуль победит",
-        "odd": 1.45
+        "odd": 1.48
       },
       {
         "home": "Ньюкасл",
@@ -148,7 +148,7 @@
             2.05
           ],
           "book": "DraftKings",
-          "checked": 1798276801
+          "checked": 1798284473
         },
         "kickoffEpoch": 1798315200,
         "page": "/football/26-12-2026-newcastle-united-manchester-city",
@@ -175,37 +175,26 @@
     "parlays": [],
     "matches": [
       {
-        "home": "RISE",
-        "away": "Froglings",
+        "home": "Team Tidebound",
+        "away": "Team Resilience",
         "game": "Dota 2",
-        "kickoff": "13:00",
-        "startTime": 1798279200,
-        "league": "EPL Masters IV",
+        "kickoff": "14:30",
+        "startTime": 1798284600,
+        "league": "ESL Challenger CN S4",
         "format": "Bo3",
         "source": "Liquipedia",
-        "slug": "dota-1798279200-RISE-Froglings"
-      },
-      {
-        "home": "RyVex Esports",
-        "away": "Execration",
-        "game": "Dota 2",
-        "kickoff": "13:00",
-        "startTime": 1798279200,
-        "league": "EPL World SEA S21",
-        "format": "Bo3",
-        "source": "Liquipedia",
-        "slug": "dota-1798279200-RyVex Esports-Execration"
+        "slug": "dota-1798284600-Team Tidebound-Team Resilience"
       },
       {
         "home": "Yellow Submarine",
         "away": "4Pirates",
         "game": "Dota 2",
-        "kickoff": "14:00",
-        "startTime": 1798282800,
+        "kickoff": "15:00",
+        "startTime": 1798286400,
         "league": "CIS Battle 5",
         "format": "Bo3",
         "source": "Liquipedia",
-        "slug": "dota-1798282800-Yellow Submarine-4Pirates"
+        "slug": "dota-1798286400-Yellow Submarine-4Pirates"
       },
       {
         "home": "LEGION",
@@ -272,6 +261,17 @@
         "format": "Bo3",
         "source": "Liquipedia",
         "slug": "dota-1798300800-Stariy Bog Club-NS Club"
+      },
+      {
+        "home": "MODUS",
+        "away": "ggsel",
+        "game": "Dota 2",
+        "kickoff": "20:00",
+        "startTime": 1798304400,
+        "league": "CIS Battle 5",
+        "format": "Bo3",
+        "source": "Liquipedia",
+        "slug": "dota-1798304400-MODUS-ggsel"
       }
     ]
   }

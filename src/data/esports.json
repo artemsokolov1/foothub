@@ -2,32 +2,20 @@
   "date": "2026-12-26",
   "items": [
     {
-      "match_id": "dota-1798279200-RISE-Froglings",
-      "start_time": 1798279200,
-      "home": "RISE",
-      "away": "Froglings",
-      "league": "EPL Masters IV",
+      "match_id": "dota-1798284600-Team Tidebound-Team Resilience",
+      "start_time": 1798284600,
+      "home": "Team Tidebound",
+      "away": "Team Resilience",
+      "league": "ESL Challenger CN S4",
       "format": "Bo3",
       "source": "Liquipedia",
-      "radiant": "RISE",
-      "dire": "Froglings",
+      "radiant": "Team Tidebound",
+      "dire": "Team Resilience",
       "kind": "dota2"
     },
     {
-      "match_id": "dota-1798279200-RyVex Esports-Execration",
-      "start_time": 1798279200,
-      "home": "RyVex Esports",
-      "away": "Execration",
-      "league": "EPL World SEA S21",
-      "format": "Bo3",
-      "source": "Liquipedia",
-      "radiant": "RyVex Esports",
-      "dire": "Execration",
-      "kind": "dota2"
-    },
-    {
-      "match_id": "dota-1798282800-Yellow Submarine-4Pirates",
-      "start_time": 1798282800,
+      "match_id": "dota-1798286400-Yellow Submarine-4Pirates",
+      "start_time": 1798286400,
       "home": "Yellow Submarine",
       "away": "4Pirates",
       "league": "CIS Battle 5",
@@ -95,6 +83,18 @@
       "source": "Liquipedia",
       "radiant": "Stariy Bog Club",
       "dire": "NS Club",
+      "kind": "dota2"
+    },
+    {
+      "match_id": "dota-1798304400-MODUS-ggsel",
+      "start_time": 1798304400,
+      "home": "MODUS",
+      "away": "ggsel",
+      "league": "CIS Battle 5",
+      "format": "Bo3",
+      "source": "Liquipedia",
+      "radiant": "MODUS",
+      "dire": "ggsel",
       "kind": "dota2"
     },
     {
