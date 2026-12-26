@@ -10,7 +10,7 @@ export default function SiuuuButton() {
 
   useEffect(() => {
     const audio = new Audio("/sfx/siuuu.mp3");
-    audio.preload = "auto";
+    audio.preload = "none";
     audioRef.current = audio;
     return () => {
       audio.pause();
@@ -35,7 +35,7 @@ export default function SiuuuButton() {
     <button
       type="button"
       onClick={yell}
-      aria-label="SIUUU"
+      aria-label="Воспроизвести звук"
       className={`siuuu-btn flex h-11 w-11 shrink-0 items-center justify-center rounded-full border border-white/10 bg-white/5 ${
         yelling ? "siuuu-yell" : ""
       }`}

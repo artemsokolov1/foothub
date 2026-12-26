@@ -2,6 +2,7 @@ import { MessageCircle, Send } from "lucide-react";
 import { Link } from "react-router-dom";
 import { CHANNELS } from "../data/bookmakers";
 import Logo from "./Logo";
+import SiuuuButton from "./SiuuuButton";
 
 export default function Footer() {
   return (
@@ -65,6 +66,9 @@ export default function Footer() {
           исключительно информационный характер. Азартные игры могут вызывать
           зависимость. Играйте ответственно.
         </p>
+        <div className="flex justify-center">
+          <SiuuuButton />
+        </div>
       </div>
     </footer>
   );

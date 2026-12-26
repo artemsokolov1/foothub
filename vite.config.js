@@ -2,6 +2,7 @@ import { defineConfig } from "vite";
 import react from "@vitejs/plugin-react";
 import tailwindcss from "@tailwindcss/vite";
 import { ROUTE_META, pagePath, matchPath } from "./src/routes.js";
+import { BOOKMAKERS } from "./src/data/bookmakers.js";
 import { existsSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
@@ -110,8 +111,25 @@ function prerenderMatches(route) {
   return `<ul style="list-style:none;margin:0;padding:0;display:grid;gap:.75rem">${items}</ul>`;
 }
 
-// Архив прогнозов состоит из статических файлов старых выпусков.
-// Меняем только внутренние адреса в итоговой сборке, сохраняя исходный архив.
+// Статические страницы не монтируют React. Ссылки добавляются в dist для
+// новых и архивных прогнозов, исходные публикации в public остаются на месте.
+function archiveOdds(html) {
+  const url = BOOKMAKERS.find(book => book.id === "pari")?.url;
+  if (!url || !url.startsWith("https://")) return html;
+  const href = url.replaceAll("&", "&amp;").replaceAll('"', "&quot;").replaceAll("<", "&lt;");
+  const marked = html.replace(/<span class="(odd|leg-odd)">(\d+(?:[.,]\d+)?)<\/span>/g,
+    (original, kind, value) => Number(value.replace(",", ".")) > 1
+      ? '<a class="' + kind + ' price-pari" href="' + href + '" target="_blank" rel="noopener noreferrer sponsored nofollow" aria-label="Коэффициент ' +
+        value + '. Открыть ПАРИ в новой вкладке, 18+">' + value + '<small>ПАРИ ↗</small></a>'
+      : original);
+  if (marked === html) return html;
+  return marked.replace("</head>", '<style>' +
+    'a.price-pari{display:inline-flex;flex:none;flex-direction:column;justify-content:center;align-items:center;min-height:44px;padding:3px 9px;border:1px solid #b6ff3c55;border-radius:9px;line-height:1.2;background:#b6ff3c0d;color:#b6ff3c;text-decoration:none}' +
+    '.price-pari small{font:700 10px/1.4 system-ui,sans-serif;color:#d4d7da}' +
+    '.price-pari:hover,.price-pari:focus-visible{outline:2px solid #b6ff3c;outline-offset:2px}.pick p,.leg-bot span{overflow-wrap:anywhere;min-width:0}' +
+    '</style></head>');
+}
+
 function normalizeArchive() {
   for (const sport of ["football", "hockey", "esports"]) {
     const dir = join("dist", sport);
@@ -120,7 +138,7 @@ function normalizeArchive() {
       const path = join(dir, item.name, "index.html");
       if (!existsSync(path)) continue;
       const source = readFileSync(path, "utf8");
-      const result = source.replace(
+      const result = archiveOdds(source).replace(
         /((?:href=|content=|"(?:item|url)"\s*:\s*)"(?:https:\/\/foothub\.ru)?\/(?:football|hockey|esports|games)(?:\/[^/"?#\s]+)?)"/g,
         '$1/"',
       );

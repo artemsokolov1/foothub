@@ -3,6 +3,7 @@ import { motion } from "framer-motion";
 import { Send } from "lucide-react";
 import { CHANNELS } from "../data/bookmakers";
 import express from "../data/express.json";
+import OddLink from "./OddLink";
 
 const MONTHS = [
   "января",
@@ -85,21 +86,22 @@ export default function ExpressOfDay({
       >
         {parlays.map((parlay, index) => {
           const href = matchPath(parlay.page);
+          const title = parlay.title || `Экспресс дня №${parlay.number ?? index + 1}`;
           const inner = (
             <>
               <div className="flex items-start justify-between gap-3">
-                <h3 className="text-xl font-extrabold tracking-tight sm:text-2xl">
-                  {parlay.title || `Экспресс дня №${parlay.number ?? index + 1}`}
+                <h3 className="min-w-0 text-xl font-extrabold tracking-tight wrap-anywhere sm:text-2xl">
+                  {title}
                 </h3>
                 <p className="shrink-0 text-right">
-                  <span className="block text-[10px] font-bold tracking-widest text-white/40 uppercase">
-                    кф
-                  </span>
-                  <span className="block text-2xl font-extrabold text-neon sm:text-3xl">
-                    {formatOdd(parlay.total_odd)}
-                  </span>
+                  <span className="mb-1 block text-xs font-bold text-white/70">Общий кф.</span>
+                  <OddLink large value={formatOdd(parlay.total_odd)} label={title} />
                 </p>
               </div>
+              {(formatOdd(parlay.total_odd) !== "—" ||
+                parlay.legs?.some(leg => formatOdd(leg.odd) !== "—")) && (
+                <p className="mt-2 text-xs text-white/70">Коэффициенты ведут на сайт ПАРИ · 18+</p>
+              )}
 
               <ol className="mt-5 flex flex-col gap-3">
                 {(parlay.legs || []).map((leg, legIndex) => (
@@ -117,34 +119,28 @@ export default function ExpressOfDay({
                         </span>
                       ) : null}
                     </div>
-                    <div className="mt-1.5 flex items-baseline justify-between gap-3">
+                    <div className="mt-1.5 flex items-center justify-between gap-3">
                       <p className="text-sm font-semibold text-white/70">{leg.pick}</p>
-                      <p className="font-mono text-sm font-extrabold text-flame">
-                        {formatOdd(leg.odd)}
-                      </p>
+                      <OddLink value={formatOdd(leg.odd)}
+                        label={`${leg.home} — ${leg.away}, ${leg.pick || "исход"}`} />
                     </div>
                   </li>
                 ))}
               </ol>
               {href ? (
-                <p className="mt-4 text-xs font-bold tracking-wide text-neon/80">
+                <a href={href} aria-label={`Открыть экспресс. ${title}`}
+                  className="mt-4 block text-sm font-bold text-neon after:absolute after:inset-0 after:rounded-2xl">
                   Открыть экспресс →
-                </p>
+                </a>
               ) : null}
             </>
           );
           const skin =
-            "edge-glow flex h-full flex-col rounded-2xl border border-white/8 bg-ink-900/80 p-5 sm:p-6" +
+            "edge-glow isolate flex h-full flex-col rounded-2xl border border-white/8 bg-ink-900/80 p-5 sm:p-6" +
             (href ? " transition-colors hover:border-neon/35" : "");
           return (
             <li key={parlay.number ?? index}>
-              {href ? (
-                <a href={href} className={skin}>
-                  {inner}
-                </a>
-              ) : (
-                <article className={skin}>{inner}</article>
-              )}
+              <article className={skin}>{inner}</article>
             </li>
           );
         })}

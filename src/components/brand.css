@@ -25,7 +25,11 @@ a:focus-visible,button:focus-visible{outline:3px solid #86bcff;outline-offset:3p
 .fh-home{padding:26px 0 56px}
 .fh-banner{isolation:isolate;position:relative;overflow:hidden;border-radius:22px;background:#090f16;min-height:420px;display:flex;align-items:center}
 .fh-banner:before,.fh-banner:after{content:"";position:absolute;inset:0;z-index:-1}
-.fh-banner:before{left:10%;background:url('/brand/duel.webp') 65% top /cover no-repeat}
+.fh-banner:before{left:12%;background:url('/brand/stadium.webp') 80% 75% /cover no-repeat}
+.fh-duel{position:absolute;inset:0 3% 3% 48%;display:flex;align-items:center;justify-content:center;gap:clamp(16px,2.4vw,36px);pointer-events:none}
+.fh-duel img,.fh-duel .fh-monogram{width:clamp(125px,14vw,184px);height:auto;aspect-ratio:1;object-fit:contain;filter:drop-shadow(0 0 2px #fff9) drop-shadow(0 10px 15px #000b)}
+.fh-duel .fh-monogram{display:grid;place-items:center;background:linear-gradient(145deg,#314459,#121d2c);border:3px solid #e6effc;border-radius:50%;color:white;font:800 clamp(40px,5vw,65px) Montserrat,sans-serif}
+.fh-vs{transform:skewX(-10deg);color:var(--color-neon);font:700 clamp(38px,4vw,56px)/1 Oswald,sans-serif;text-shadow:0 4px 12px #020508}
 .fh-banner:after{background:linear-gradient(90deg,#090f16 5%,#090f16f5 22%,#090f16ad 38%,transparent 62%),linear-gradient(0deg,#03070f80,transparent 35%);box-shadow:inset 0 0 0 1px #ffffff18;border-radius:inherit}
 .fh-copy{padding:38px 0 38px 48px;position:relative;width:52%;overflow-wrap:anywhere}
 .fh-label{font-size:12px;line-height:1.4;letter-spacing:1.3px;font-weight:800;text-transform:uppercase;color:var(--color-neon);gap:10px}
@@ -71,7 +75,7 @@ a:focus-visible,button:focus-visible{outline:3px solid #86bcff;outline-offset:3p
   .fh-head .fh-channels a{padding:9px}
   .fh-word{font-size:22px}
   .fh-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
-  .fh-banner:before{left:0;background-position:45% top}
+  .fh-banner:before{left:0;background-position:70% 70%}
   .fh-copy{padding-left:30px}
 }
 @media(max-width:860px){
@@ -86,9 +90,14 @@ a:focus-visible,button:focus-visible{outline:3px solid #86bcff;outline-offset:3p
   .fh-head nav a{font-size:12px}
   .fh-head nav a:first-child{display:none}
   .fh-banner{min-height:0;border-radius:16px;display:block}
-  .fh-banner:before{left:0;height:65%;background-position:78% top}
-  .fh-banner:after{background:linear-gradient(0deg,#090f16 35%,#090f16ee 41%,transparent 74%)}
-  .fh-copy{padding:clamp(134px,39vw,260px) 20px 22px;width:100%}
+  .fh-banner{--art:clamp(140px,44vw,250px)}
+  .fh-banner:before{left:0;height:calc(var(--art) + 35px);background-position:80% 78%}
+  .fh-banner:after{background:linear-gradient(0deg,#090f16 2%,transparent 42%);height:calc(var(--art) + 36px);border-radius:16px 16px 0 0;box-shadow:none}
+  .fh-duel{inset:0 0 auto;height:var(--art);gap:6vw}
+  .fh-duel img,.fh-duel .fh-monogram{width:clamp(82px,24vw,150px)}
+  .fh-duel .fh-monogram{font-size:clamp(30px,8vw,52px)}
+  .fh-vs{font-size:clamp(30px,8vw,48px)}
+  .fh-copy{padding:var(--art) 20px 22px;width:100%}
   .fh-banner h1{font-size:clamp(32px,10.4vw,50px);margin:10px 0 15px;line-height:1.04}
   .fh-banner h1.medium,.fh-banner h1.long{font-size:clamp(27px,7vw,42px)}
   .fh-label{font-size:10px;letter-spacing:1px}

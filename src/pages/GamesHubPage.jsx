@@ -1,7 +1,6 @@
 import { motion } from "framer-motion";
 import { Dices, HelpCircle, Swords } from "lucide-react";
 import { Link } from "react-router-dom";
-import SiuuuButton from "../components/SiuuuButton";
 import Footer from "../components/Footer";
 import Header from "../components/Header";
 import TiltCard from "../components/TiltCard";
@@ -47,7 +46,6 @@ export default function GamesHubPage() {
           сколько хочешь.
         </motion.p>
 
-        <div className="mt-5 flex items-center gap-3"><SiuuuButton /><span>Звук SIUUU</span></div>
         <ul className="mt-10 grid grid-cols-1 gap-4 sm:mt-12 sm:grid-cols-3 sm:gap-5">
           {GAMES.map((game, index) => {
             const Icon = ICONS[game.slug] ?? HelpCircle;

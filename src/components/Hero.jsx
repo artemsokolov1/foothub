@@ -66,12 +66,19 @@ function useFixtures(today) {
   return { games: [...games.values()].sort((a,b) => a.time-b.time), status, again: () => retry(n=>n+1) };
 }
 
+function Crest({club: [slug,name]}) {
+  const [failed,setFailed] = useState("");
+  const words = name.trim().split(/[\s-]+/).filter(Boolean);
+  const code = words.length > 1 ? words.slice(0,2).map(w=>w[0]).join("") : name.slice(0,2);
+  return slug && failed !== slug
+    ? <img src={"/brand/teams/"+slug+".png"} alt="" width="28" height="28" onError={()=>setFailed(slug)} />
+    : <span className="fh-monogram" aria-hidden="true">{code.toUpperCase()}</span>;
+}
+
 function Club({ club }) {
-  const [slug,name] = club;
   return <span className="fh-club">
-    {slug ? <img src={"/brand/teams/"+slug+".png"} alt="" width="28" height="28" /> :
-      <span className="fh-monogram" aria-hidden="true">{name.slice(0,2).toUpperCase()}</span>}
-    {name}
+    <Crest club={club}/>
+    {club[1]}
   </span>;
 }
 
@@ -106,19 +113,24 @@ export default function Hero() {
   const next = first && moscowDate(first.time);
   const active = days.includes(picked) ? picked : next;
   const list = games.filter(g => moscowDate(g.time) === active);
-  const pool = future.filter(g=>moscowDate(g.time) === next);
+  const pool = list.filter(g=>g.time>now);
   // Приоритет опубликованным разборам, затем вечерним встречам в районе 20:30 МСК.
-  const rank = g => Math.abs(g.time - Date.parse(next+"T20:30:00+03:00")) - (g.href ? 86400000 : 0);
+  const rank = g => Math.abs(g.time - Date.parse(active+"T20:30:00+03:00")) - (g.href ? 86400000 : 0);
   const top = pool.sort((a,b)=>rank(a)-rank(b))[0];
   const length = top && Math.max(top.home[1].length, top.away[1].length);
   return <div className="fh-home" id="forecasts">
     <section className="fh-banner">
+      {top && <div className="fh-duel" aria-hidden="true">
+        <Crest club={top.home}/>
+        <span className="fh-vs">VS</span>
+        <Crest club={top.away}/>
+      </div>}
       <div className="fh-copy">
-        <p className="fh-label">{top ? next === today ? "Матч дня" : "Ближайший игровой день" : "FootHub"}</p>
+        <p className="fh-label">{top ? "Матч дня" : "FootHub"}</p>
         <h1 className={length > 15 ? "long" : length > 11 ? "medium" : ""}>
           {top ? <>{top.home[1]} <span>—</span><br/>{top.away[1]}</> : <>Футбольная<br/>афиша</>}
         </h1>
-        {top && <p className="fh-meta"><span>{top.league}</span><span>{formatDate(next)}</span>
+        {top && <p className="fh-meta"><span>{top.league}</span><span>{formatDate(active)}</span>
           <time dateTime={new Date(top.time).toISOString()}>{stamp(top.time,msk,clock)} МСК</time></p>}
         <div className="fh-actions">
           {!top ? <Link to="/football/" className="fh-cta">Весь футбол <ArrowRight/></Link> :

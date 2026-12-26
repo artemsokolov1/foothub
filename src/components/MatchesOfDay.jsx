@@ -1,6 +1,7 @@
 import { matchPath } from "../routes";
 import { motion } from "framer-motion";
 import { useClock } from "../moscow";
+import OddLink from "./OddLink";
 
 function MatchPrices({ match, now }) {
   const line = match.line1x2;
@@ -15,15 +16,14 @@ function MatchPrices({ match, now }) {
   });
   return (
     <div className="mt-3">
-      <div className="flex gap-2 text-sm tabular-nums">
+      <div className="flex gap-1 sm:gap-2">
         {["П1", "Х", "П2"].map((name, i) => (
-          <span key={name} className="flex flex-1 items-baseline justify-between rounded-lg bg-white/5 px-2 py-2">
-            <span className="text-xs text-white/65">{name}</span>
-            <strong>{line.values[i].toFixed(2).replace(".", ",")}</strong>
-          </span>
+          <OddLink key={name} outcome={name} value={line.values[i].toFixed(2).replace(".", ",")}
+            label={`${match.home} — ${match.away}, ${name}`} />
         ))}
       </div>
       <p className="mt-2 text-xs text-white/65">Основное время · {line.book} · {stamp} МСК</p>
+      <p className="mt-1 text-xs text-white/70">Коэффициенты ведут на сайт ПАРИ · 18+</p>
     </div>
   );
 }
@@ -91,24 +91,19 @@ export default function MatchesOfDay({ matches, title = "Матчи дня" }) {
               </p>
               <MatchPrices match={match} now={now} />
               {href ? (
-                <p className="mt-2 text-xs font-bold tracking-wide text-neon/80">
+                <a href={href} aria-label={`Прогноз на матч ${match.home} — ${match.away}`}
+                  className="mt-3 block text-sm font-bold text-neon after:absolute after:inset-0 after:rounded-2xl">
                   Прогноз →
-                </p>
+                </a>
               ) : null}
             </>
           );
           const skin =
-            "block rounded-2xl border border-white/8 bg-ink-900/80 px-4 py-4 " +
+            "relative isolate block rounded-2xl border border-white/8 bg-ink-900/80 px-4 py-4 " +
             (href ? "transition-colors hover:border-neon/35" : "");
           return (
             <li key={`${match.slug || match.home}-${index}`}>
-              {href ? (
-                <a href={href} className={skin}>
-                  {inner}
-                </a>
-              ) : (
-                <div className={skin}>{inner}</div>
-              )}
+              <div className={skin}>{inner}</div>
             </li>
           );
         })}
