@@ -4,26 +4,36 @@ export function pagePath(route) {
   return route ? `/${route}/` : "/";
 }
 
+// Исторические адреса ручного выпуска. Основные пути подтверждены в
+// src/data/express.json за 26.12.2026 и в опубликованных статьях.
+export const MATCH_REDIRECTS = {
+  "/football/26-12-2026-fulham-brighton-and-hove-albion/": "/football/26-12-2026-fulham-brighton-hove-albion/",
+  "/football/26-12-2026-tottenham-hotspur-bournemouth/": "/football/26-12-2026-tottenham-hotspur-afc-bournemouth/",
+};
+
 export function matchPath(path) {
-  return path?.replace(/^(\/(?:football|hockey|esports)\/[^/?#]+)$/, "$1/") || "";
+  if (typeof path !== "string") return "";
+  const normal = path.replace(/^(\/(?:football|hockey|esports)\/[^/?#]+)$/, "$1/");
+  return Object.hasOwn(MATCH_REDIRECTS, normal) ? MATCH_REDIRECTS[normal] : normal;
 }
 
 export const ROUTE_META = {
   "": {
     title: "FootHub — расписание матчей и прогнозы на спорт",
-    description: "Афиша матчей по Москве и вашему времени. Футбол, хоккей, киберспорт, прогнозы и бонусы букмекеров на FootHub.",
+    description: "Футбол, хоккей и киберспорт на FootHub. Расписание матчей по Москве и вашему времени, разборы команд и прогнозы.",
+    heading: "FootHub — расписание матчей и прогнозы на спорт",
   },
   football: {
-    title: "Прогнозы на футбол сегодня — бесплатно | FootHub",
+    title: "Футбол сегодня — расписание матчей и прогнозы | FootHub",
     description:
-      "Бесплатные прогнозы на футбол на сегодня: матчи дня, ставки экспертов и коэффициенты. Смотри разбор каждого матча и забирай фрибет.",
-    heading: "Прогнозы на футбол сегодня",
+      "Футбольные матчи на сегодня и ближайшие дни. Время начала по Москве, коэффициенты и разборы отдельных встреч.",
+    heading: "Футбол сегодня",
   },
   hockey: {
-    title: "Прогнозы на хоккей и КХЛ сегодня — бесплатно | FootHub",
+    title: "Хоккей сегодня — расписание матчей КХЛ и НХЛ | FootHub",
     description:
-      "Бесплатные прогнозы на хоккей: матчи КХЛ на сегодня, ставки и коэффициенты. Разбор каждой игры и бонусы букмекеров.",
-    heading: "Прогнозы на хоккей и КХЛ сегодня",
+      "Календарь хоккейных матчей КХЛ и НХЛ. Команды, время начала по Москве и коэффициенты на ближайшие встречи.",
+    heading: "Хоккей сегодня",
   },
   esports: {
     title: "Расписание CS2 и Dota 2 на неделю | FootHub",

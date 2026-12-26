@@ -1,7 +1,8 @@
 import { defineConfig } from "vite";
 import react from "@vitejs/plugin-react";
 import tailwindcss from "@tailwindcss/vite";
-import { ROUTE_META, pagePath, matchPath } from "./src/routes.js";
+import { ROUTE_META, pagePath } from "./src/routes.js";
+import { archiveMeta, prerender, publishMap } from "./src/seo.js";
 import { BOOKMAKERS } from "./src/data/bookmakers.js";
 import { existsSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
@@ -44,7 +45,7 @@ function dropInternalFiles() {
  * GitHub Pages не умеет rewrite: копии index.html на вложенных путях и 404.
  *
  * Копия раздела получает свои title, description и canonical, а также
- * заголовок в <noscript> — краулеру без JS иначе достаётся пустой <div>.
+ * заголовок и навигацию в #root — краулеру без JS иначе достаётся пустой <div>.
  */
 /** Страница «не найдено» из той же оболочки: шапка, объяснение, ссылки. */
 function notFoundPage(html) {
@@ -71,46 +72,6 @@ function notFoundPage(html) {
     .replace(/<div id="root"><\/div>/, body);
 }
 
-/**
- * Список матчей раздела прямо в HTML. Без него до выполнения 414 КБ JS на
- * экране пусто: замер на дросселированном телефоне дал первый кадр 1380 мс
- * и полную загрузку 2.2 с, и владелец справедливо назвал это долгим.
- *
- * React при монтировании заменит эту разметку своей — содержимое то же,
- * данные те же самые, `express.json` собирается в бандл из этого же файла.
- * Заодно это единственный контент раздела, который видит Яндекс: он почти
- * не исполняет JS (ADR-143).
- */
-function prerenderMatches(route) {
-  let data;
-  try {
-    data = JSON.parse(readFileSync("src/data/express.json", "utf8"))[route];
-  } catch {
-    return "";
-  }
-  const rows = (data && data.matches) || [];
-  if (!rows.length) return "";
-  const esc = (s) =>
-    String(s == null ? "" : s).replace(/[&<>"]/g, (c) =>
-      ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
-  const items = rows
-    .slice(0, 12)
-    .map((m) => {
-      const title = `${esc(m.home)} — ${esc(m.away)}`;
-      const meta = [esc(m.game || ""), esc(m.league || "")].filter(Boolean).join(" · ");
-      const when = m.kickoff ? `${esc(m.kickoff)} МСК` : "";
-      const inner =
-        `<p style="margin:0 0 .25rem;font-size:.62rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#b6ff3c">${meta}` +
-        (when ? `<span style="float:right;color:#ffffff66;letter-spacing:0">${when}</span>` : "") +
-        `</p><p style="margin:0;font-size:1.05rem;font-weight:800">${title}</p>`;
-      return m.page
-        ? `<li><a href="${esc(matchPath(m.page))}" style="display:block;padding:1rem;border-radius:1rem;border:1px solid #ffffff14;background:#0a0c10cc;color:#eef1f6;text-decoration:none">${inner}</a></li>`
-        : `<li style="padding:1rem;border-radius:1rem;border:1px solid #ffffff14;background:#0a0c10cc">${inner}</li>`;
-    })
-    .join("");
-  return `<ul style="list-style:none;margin:0;padding:0;display:grid;gap:.75rem">${items}</ul>`;
-}
-
 // Статические страницы не монтируют React. Ссылки добавляются в dist для
 // новых и архивных прогнозов, исходные публикации в public остаются на месте.
 function archiveOdds(html) {
@@ -131,10 +92,12 @@ function archiveOdds(html) {
 }
 
 function normalizeArchive(indexHtml) {
+  const published = new Set();
   // Карточки матчей хранятся как отдельный HTML. Берём значки из той же сборки.
   const icons = indexHtml.match(/<link rel="icon"[^>]*>/g)?.join("\n    ");
   for (const sport of ["football", "hockey", "esports"]) {
     const dir = join("dist", sport);
+    if (!existsSync(dir)) continue;
     for (const item of readdirSync(dir, { withFileTypes: true })) {
       if (!item.isDirectory()) continue;
       const path = join(dir, item.name, "index.html");
@@ -143,17 +106,24 @@ function normalizeArchive(indexHtml) {
       const article = icons
         ? source.replace(/<link rel="icon" href="\/favicon\.png"[^>]*>/, icons)
         : source;
-      const result = archiveOdds(article).replace(
+      const normalized = archiveOdds(article).replace(
         /((?:href=|content=|"(?:item|url)"\s*:\s*)"(?:https:\/\/foothub\.ru)?\/(?:football|hockey|esports|games)(?:\/[^/"?#\s]+)?)"/g,
         '$1/"',
       );
+      const route = "/" + sport + "/" + item.name + "/";
+      const result = archiveMeta(normalized, route);
+      const canonical = result.match(/<link rel="canonical" href="([^"]+)"/)?.[1];
+      if (canonical === "https://foothub.ru" + route && !/<meta name="robots" content="[^"]*noindex/i.test(result)) {
+        published.add(route);
+      }
       if (result !== source) writeFileSync(path, result);
     }
   }
+  return published;
 }
 
 function spaFallbacks() {
-  const swap = (html, route, meta) => {
+  const swap = (html, route, meta, published) => {
     const url = `https://foothub.ru${pagePath(route)}`;
     return html
       .replace(/<title>[^<]*<\/title>/, `<title>${meta.title}</title>`)
@@ -171,11 +141,11 @@ function spaFallbacks() {
       .replace(/(<meta property="og:title" content=")[^"]*(")/, `$1${meta.title}$2`)
       .replace(
         /<div id="root"><\/div>/,
-        `<div id="root"><main style="max-width:64rem;margin:0 auto;padding:3rem 1rem;` +
+        () => `<div id="root"><main style="max-width:64rem;margin:0 auto;padding:3rem 1rem;` +
           `font-family:system-ui,sans-serif;color:#eef1f6">` +
           `<h1 style="font-size:1.9rem;line-height:1.15;margin:0 0 .6rem">${meta.heading}</h1>` +
           `<p style="color:#ffffffa6;margin:0 0 1.75rem">${meta.description}</p>` +
-          `${prerenderMatches(route)}</main></div>`,
+          `${prerender(route, published)}</main></div>`,
       );
   };
 
@@ -190,12 +160,12 @@ function spaFallbacks() {
       // человек искал счёт матча, а попал на непонятную витрину.
       // noindex обязателен: страница не должна попасть в выдачу сама.
       writeFileSync("dist/404.html", notFoundPage(html));
+      const published = normalizeArchive(html);
+      publishMap(published);
       for (const [rel, meta] of Object.entries(ROUTE_META)) {
-        if (!rel) continue;
         mkdirSync(join("dist", rel), { recursive: true });
-        writeFileSync(join("dist", rel, "index.html"), swap(html, rel, meta));
+        writeFileSync(join("dist", rel, "index.html"), swap(html, rel, meta, published));
       }
-      normalizeArchive(html);
     },
   };
 }
