@@ -175,39 +175,6 @@
     "parlays": [],
     "matches": [
       {
-        "home": "Kalmychata",
-        "away": "Yellow Submarine",
-        "game": "Dota 2",
-        "kickoff": "19:00",
-        "startTime": 1798300800,
-        "league": "EPL Masters IV",
-        "format": "Bo3",
-        "source": "Liquipedia",
-        "slug": "dota-1798300800-Kalmychata-Yellow Submarine"
-      },
-      {
-        "home": "Daxak Club",
-        "away": "GPK Club",
-        "game": "Dota 2",
-        "kickoff": "19:00",
-        "startTime": 1798300800,
-        "league": "WINLINE Star Series Season 5",
-        "format": "Bo3",
-        "source": "Liquipedia",
-        "slug": "dota-1798300800-Daxak Club-GPK Club"
-      },
-      {
-        "home": "MODUS",
-        "away": "ggsel",
-        "game": "Dota 2",
-        "kickoff": "20:00",
-        "startTime": 1798304400,
-        "league": "CIS Battle 5",
-        "format": "Bo3",
-        "source": "Liquipedia",
-        "slug": "dota-1798304400-MODUS-ggsel"
-      },
-      {
         "home": "Yangon Galacticos",
         "away": "RyVex Esports",
         "game": "Dota 2",
