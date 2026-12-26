@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "items": [
     {
       "match_id": "dota-1798344000-Yangon Galacticos-RyVex Esports",
@@ -38,18 +38,6 @@
       "kind": "dota2"
     },
     {
-      "match_id": "dota-1798365600-Daxak Club-NS Club",
-      "start_time": 1798365600,
-      "home": "Daxak Club",
-      "away": "NS Club",
-      "league": "WINLINE Star Series Season 5",
-      "format": "Bo3",
-      "source": "Liquipedia",
-      "radiant": "Daxak Club",
-      "dire": "NS Club",
-      "kind": "dota2"
-    },
-    {
       "match_id": "dota-1798369200-Zero Tenacity-MODUS",
       "start_time": 1798369200,
       "home": "Zero Tenacity",
@@ -59,6 +47,18 @@
       "source": "Liquipedia",
       "radiant": "Zero Tenacity",
       "dire": "MODUS",
+      "kind": "dota2"
+    },
+    {
+      "match_id": "dota-1798369200-Daxak Club-NS Club",
+      "start_time": 1798369200,
+      "home": "Daxak Club",
+      "away": "NS Club",
+      "league": "WINLINE Star Series Season 5",
+      "format": "Bo3",
+      "source": "Liquipedia",
+      "radiant": "Daxak Club",
+      "dire": "NS Club",
       "kind": "dota2"
     },
     {

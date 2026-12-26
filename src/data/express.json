@@ -167,7 +167,7 @@
     "matches": []
   },
   "esports": {
-    "date": "2026-12-26",
+    "date": "2026-12-27",
     "kind": "esports",
     "slug": "",
     "source": "esports",
@@ -208,17 +208,6 @@
         "slug": "dota-1798362000-Xtreme Gaming-Team Tidebound"
       },
       {
-        "home": "Daxak Club",
-        "away": "NS Club",
-        "game": "Dota 2",
-        "kickoff": "13:00",
-        "startTime": 1798365600,
-        "league": "WINLINE Star Series Season 5",
-        "format": "Bo3",
-        "source": "Liquipedia",
-        "slug": "dota-1798365600-Daxak Club-NS Club"
-      },
-      {
         "home": "Zero Tenacity",
         "away": "MODUS",
         "game": "Dota 2",
@@ -228,6 +217,17 @@
         "format": "Bo3",
         "source": "Liquipedia",
         "slug": "dota-1798369200-Zero Tenacity-MODUS"
+      },
+      {
+        "home": "Daxak Club",
+        "away": "NS Club",
+        "game": "Dota 2",
+        "kickoff": "14:00",
+        "startTime": 1798369200,
+        "league": "WINLINE Star Series Season 5",
+        "format": "Bo3",
+        "source": "Liquipedia",
+        "slug": "dota-1798369200-Daxak Club-NS Club"
       },
       {
         "home": "LUNTIKI",
