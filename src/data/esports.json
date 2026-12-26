@@ -2,18 +2,6 @@
   "date": "2026-12-26",
   "items": [
     {
-      "match_id": "dota-1798286400-Yellow Submarine-4Pirates",
-      "start_time": 1798286400,
-      "home": "Yellow Submarine",
-      "away": "4Pirates",
-      "league": "CIS Battle 5",
-      "format": "Bo3",
-      "source": "Liquipedia",
-      "radiant": "Yellow Submarine",
-      "dire": "4Pirates",
-      "kind": "dota2"
-    },
-    {
       "match_id": "dota-1798290000-LEGION-Natus Vincere",
       "start_time": 1798290000,
       "home": "LEGION",

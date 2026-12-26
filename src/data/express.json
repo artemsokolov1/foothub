@@ -17,12 +17,12 @@
         "slug": "26-12-2026-aston-villa-leeds-united",
         "line1x2": {
           "values": [
-            2.05,
+            2.1,
             3.5,
-            3.7
+            3.55
           ],
           "book": "DraftKings",
-          "checked": 1798284473
+          "checked": 1798287601
         },
         "kickoffEpoch": 1798288200,
         "page": "/football/26-12-2026-aston-villa-leeds-united",
@@ -38,17 +38,17 @@
         "slug": "26-12-2026-everton-sunderland",
         "line1x2": {
           "values": [
-            1.95,
-            3.4,
-            4.2
+            1.91,
+            3.45,
+            4.3
           ],
           "book": "DraftKings",
-          "checked": 1798284473
+          "checked": 1798287601
         },
         "kickoffEpoch": 1798297200,
         "page": "/football/26-12-2026-everton-sunderland",
-        "pick": "тотал меньше 2.5",
-        "odd": 1.74
+        "pick": "Эвертон победит",
+        "odd": 1.91
       },
       {
         "home": "Фулхэм",
@@ -64,7 +64,7 @@
             1.83
           ],
           "book": "DraftKings",
-          "checked": 1798284473
+          "checked": 1798287601
         },
         "kickoffEpoch": 1798297200,
         "page": "/football/26-12-2026-fulham-brighton-hove-albion",
@@ -85,7 +85,7 @@
             1.69
           ],
           "book": "DraftKings",
-          "checked": 1798284473
+          "checked": 1798287601
         },
         "kickoffEpoch": 1798297200,
         "page": "/football/26-12-2026-ipswich-town-brentford",
@@ -106,7 +106,7 @@
             3.2
           ],
           "book": "DraftKings",
-          "checked": 1798284473
+          "checked": 1798287601
         },
         "kickoffEpoch": 1798297200,
         "page": "/football/26-12-2026-tottenham-hotspur-afc-bournemouth",
@@ -124,15 +124,15 @@
           "values": [
             6.0,
             4.9,
-            1.48
+            1.47
           ],
           "book": "DraftKings",
-          "checked": 1798284473
+          "checked": 1798287601
         },
         "kickoffEpoch": 1798306200,
         "page": "/football/26-12-2026-hull-city-liverpool",
         "pick": "Ливерпуль победит",
-        "odd": 1.48
+        "odd": 1.47
       },
       {
         "home": "Ньюкасл",
@@ -148,7 +148,7 @@
             2.05
           ],
           "book": "DraftKings",
-          "checked": 1798284473
+          "checked": 1798287601
         },
         "kickoffEpoch": 1798315200,
         "page": "/football/26-12-2026-newcastle-united-manchester-city",
@@ -174,17 +174,6 @@
     "source_url": "",
     "parlays": [],
     "matches": [
-      {
-        "home": "Yellow Submarine",
-        "away": "4Pirates",
-        "game": "Dota 2",
-        "kickoff": "15:00",
-        "startTime": 1798286400,
-        "league": "CIS Battle 5",
-        "format": "Bo3",
-        "source": "Liquipedia",
-        "slug": "dota-1798286400-Yellow Submarine-4Pirates"
-      },
       {
         "home": "LEGION",
         "away": "Natus Vincere",
