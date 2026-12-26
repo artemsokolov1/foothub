@@ -50,18 +50,6 @@
       "kind": "dota2"
     },
     {
-      "match_id": "dota-1798369200-Daxak Club-NS Club",
-      "start_time": 1798369200,
-      "home": "Daxak Club",
-      "away": "NS Club",
-      "league": "WINLINE Star Series Season 5",
-      "format": "Bo3",
-      "source": "Liquipedia",
-      "radiant": "Daxak Club",
-      "dire": "NS Club",
-      "kind": "dota2"
-    },
-    {
       "match_id": "dota-1798376400-Yellow Submarine-RISE",
       "start_time": 1798376400,
       "home": "Yellow Submarine",
@@ -71,6 +59,18 @@
       "source": "Liquipedia",
       "radiant": "Yellow Submarine",
       "dire": "RISE",
+      "kind": "dota2"
+    },
+    {
+      "match_id": "dota-1798376400-Daxak Club-NS Club",
+      "start_time": 1798376400,
+      "home": "Daxak Club",
+      "away": "NS Club",
+      "league": "WINLINE Star Series Season 5",
+      "format": "Bo3",
+      "source": "Liquipedia",
+      "radiant": "Daxak Club",
+      "dire": "NS Club",
       "kind": "dota2"
     },
     {
