@@ -138,17 +138,6 @@
     "parlays": [],
     "matches": [
       {
-        "home": "LUNTIKI",
-        "away": "Team Nemesis",
-        "game": "CS2",
-        "kickoff": "15:00",
-        "startTime": 1798372800,
-        "league": "CyberClash Season 3",
-        "format": "Bo3",
-        "source": "Liquipedia",
-        "slug": "cs2-1798372800-LUNTIKI-Team Nemesis"
-      },
-      {
         "home": "Yellow Submarine",
         "away": "RISE",
         "game": "Dota 2",
@@ -169,6 +158,17 @@
         "format": "Bo3",
         "source": "Liquipedia",
         "slug": "dota-1798376400-Daxak Club-NS Club"
+      },
+      {
+        "home": "LUNTIKI",
+        "away": "Team Nemesis",
+        "game": "CS2",
+        "kickoff": "16:00",
+        "startTime": 1798376400,
+        "league": "CyberClash Season 3",
+        "format": "Bo3",
+        "source": "Liquipedia",
+        "slug": "cs2-1798376400-LUNTIKI-Team Nemesis"
       },
       {
         "home": "Monaspa",
@@ -196,12 +196,12 @@
         "home": "Lynn Vision Gaming",
         "away": "Wept Xyloid Melancholy",
         "game": "CS2",
-        "kickoff": "06:00",
-        "startTime": 1798426800,
+        "kickoff": "08:00",
+        "startTime": 1798434000,
         "league": "VOID Masters 2026",
         "format": "Bo3",
         "source": "Liquipedia",
-        "slug": "cs2-1798426800-Lynn Vision Gaming-Wept Xyloid Melancholy"
+        "slug": "cs2-1798434000-Lynn Vision Gaming-Wept Xyloid Melancholy"
       }
     ]
   }
