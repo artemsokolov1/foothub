@@ -17,17 +17,17 @@
         "slug": "27-12-2026-coventry-city-chelsea",
         "line1x2": {
           "values": [
-            5.0,
-            4.2,
-            1.65
+            4.8,
+            4.1,
+            1.69
           ],
           "book": "DraftKings",
-          "checked": 1798370877
+          "checked": 1798374002
         },
         "kickoffEpoch": 1798380000,
         "page": "/football/27-12-2026-coventry-city-chelsea",
         "pick": "Челси победит",
-        "odd": 1.65
+        "odd": 1.69
       },
       {
         "home": "Санта-Клара",
@@ -43,7 +43,7 @@
             4.0
           ],
           "book": "DraftKings",
-          "checked": 1798370877
+          "checked": 1798374002
         },
         "kickoffEpoch": 1798385400,
         "page": "/football/27-12-2026-santa-clara-estrela",
@@ -64,7 +64,7 @@
             3.45
           ],
           "book": "DraftKings",
-          "checked": 1798370877
+          "checked": 1798374002
         },
         "kickoffEpoch": 1798389000,
         "page": "/football/27-12-2026-manchester-united-nottingham-forest",
@@ -85,7 +85,7 @@
             1.39
           ],
           "book": "DraftKings",
-          "checked": 1798370877
+          "checked": 1798374002
         },
         "kickoffEpoch": 1798398000,
         "page": "/football/27-12-2026-crystal-palace-arsenal",
@@ -115,7 +115,7 @@
             4.7
           ],
           "book": "Winline",
-          "checked": 1798370880
+          "checked": 1798374004
         },
         "kickoffEpoch": 1798380000
       },
