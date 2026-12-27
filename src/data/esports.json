@@ -2,18 +2,6 @@
   "date": "2026-12-27",
   "items": [
     {
-      "match_id": "dota-1798344000-Yangon Galacticos-RyVex Esports",
-      "start_time": 1798344000,
-      "home": "Yangon Galacticos",
-      "away": "RyVex Esports",
-      "league": "EPL World SEA S21",
-      "format": "Bo3",
-      "source": "Liquipedia",
-      "radiant": "Yangon Galacticos",
-      "dire": "RyVex Esports",
-      "kind": "dota2"
-    },
-    {
       "match_id": "dota-1798358400-Legends Gaming-Yellow Submarine",
       "start_time": 1798358400,
       "home": "Legends Gaming",

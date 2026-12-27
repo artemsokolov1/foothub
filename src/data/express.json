@@ -175,17 +175,6 @@
     "parlays": [],
     "matches": [
       {
-        "home": "Yangon Galacticos",
-        "away": "RyVex Esports",
-        "game": "Dota 2",
-        "kickoff": "07:00",
-        "startTime": 1798344000,
-        "league": "EPL World SEA S21",
-        "format": "Bo3",
-        "source": "Liquipedia",
-        "slug": "dota-1798344000-Yangon Galacticos-RyVex Esports"
-      },
-      {
         "home": "Legends Gaming",
         "away": "Yellow Submarine",
         "game": "Dota 2",
