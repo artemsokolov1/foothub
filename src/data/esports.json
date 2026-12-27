@@ -2,30 +2,6 @@
   "date": "2026-12-27",
   "items": [
     {
-      "match_id": "dota-1798358400-Legends Gaming-Yellow Submarine",
-      "start_time": 1798358400,
-      "home": "Legends Gaming",
-      "away": "Yellow Submarine",
-      "league": "CIS Battle 5",
-      "format": "Bo3",
-      "source": "Liquipedia",
-      "radiant": "Legends Gaming",
-      "dire": "Yellow Submarine",
-      "kind": "dota2"
-    },
-    {
-      "match_id": "dota-1798362000-Xtreme Gaming-Team Tidebound",
-      "start_time": 1798362000,
-      "home": "Xtreme Gaming",
-      "away": "Team Tidebound",
-      "league": "ESL Challenger CN S4",
-      "format": "Bo5",
-      "source": "Liquipedia",
-      "radiant": "Xtreme Gaming",
-      "dire": "Team Tidebound",
-      "kind": "dota2"
-    },
-    {
       "match_id": "dota-1798369200-Zero Tenacity-MODUS",
       "start_time": 1798369200,
       "home": "Zero Tenacity",
