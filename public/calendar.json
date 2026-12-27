@@ -1,22 +1,6 @@
 {
   "football": [
     {
-      "startTime": 1798385400,
-      "kickoff": "18:30",
-      "home": "CD Santa Clara",
-      "away": "CF Estrela da Amadora",
-      "league": "Примейра-лига",
-      "game": "Футбол"
-    },
-    {
-      "startTime": 1798389000,
-      "kickoff": "19:30",
-      "home": "Манчестер Юнайтед",
-      "away": "Nottingham Forest",
-      "league": "АПЛ",
-      "game": "Футбол"
-    },
-    {
       "startTime": 1798398000,
       "kickoff": "22:00",
       "home": "Crystal Palace",
@@ -99,22 +83,6 @@
     {
       "startTime": 1798659000,
       "kickoff": "22:30",
-      "home": "Ньюкасл",
-      "away": "Nottingham Forest",
-      "league": "АПЛ",
-      "game": "Футбол"
-    },
-    {
-      "startTime": 1798659000,
-      "kickoff": "22:30",
-      "home": "Crystal Palace",
-      "away": "Борнмут",
-      "league": "АПЛ",
-      "game": "Футбол"
-    },
-    {
-      "startTime": 1798659000,
-      "kickoff": "22:30",
       "home": "Манчестер Юнайтед",
       "away": "Сандерленд",
       "league": "АПЛ",
@@ -125,6 +93,22 @@
       "kickoff": "22:30",
       "home": "Coventry City",
       "away": "Брентфорд",
+      "league": "АПЛ",
+      "game": "Футбол"
+    },
+    {
+      "startTime": 1798659000,
+      "kickoff": "22:30",
+      "home": "Ньюкасл",
+      "away": "Nottingham Forest",
+      "league": "АПЛ",
+      "game": "Футбол"
+    },
+    {
+      "startTime": 1798659000,
+      "kickoff": "22:30",
+      "home": "Crystal Palace",
+      "away": "Борнмут",
       "league": "АПЛ",
       "game": "Футбол"
     },
