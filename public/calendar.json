@@ -107,14 +107,6 @@
     {
       "startTime": 1798659000,
       "kickoff": "22:30",
-      "home": "Манчестер Юнайтед",
-      "away": "Сандерленд",
-      "league": "АПЛ",
-      "game": "Футбол"
-    },
-    {
-      "startTime": 1798659000,
-      "kickoff": "22:30",
       "home": "Coventry City",
       "away": "Брентфорд",
       "league": "АПЛ",
@@ -133,6 +125,14 @@
       "kickoff": "22:30",
       "home": "Crystal Palace",
       "away": "Борнмут",
+      "league": "АПЛ",
+      "game": "Футбол"
+    },
+    {
+      "startTime": 1798659000,
+      "kickoff": "22:30",
+      "home": "Манчестер Юнайтед",
+      "away": "Сандерленд",
       "league": "АПЛ",
       "game": "Футбол"
     },
@@ -177,7 +177,7 @@
           3.3
         ],
         "book": "Фонбет",
-        "checked": 1798340886
+        "checked": 1798351684
       },
       "source": "sports"
     },
@@ -195,7 +195,7 @@
           3.25
         ],
         "book": "Фонбет",
-        "checked": 1798340889
+        "checked": 1798351688
       },
       "source": "sports"
     },
@@ -208,12 +208,12 @@
       "game": "Хоккей",
       "line1x2": {
         "values": [
-          1.73,
+          1.67,
           4.4,
-          4.05
+          4.9
         ],
         "book": "Winline",
-        "checked": 1798340891
+        "checked": 1798351689
       },
       "source": "sports"
     },
