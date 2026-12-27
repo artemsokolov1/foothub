@@ -138,39 +138,6 @@
     "parlays": [],
     "matches": [
       {
-        "home": "Yellow Submarine",
-        "away": "RISE",
-        "game": "Dota 2",
-        "kickoff": "16:00",
-        "startTime": 1798376400,
-        "league": "EPL Masters IV",
-        "format": "Bo3",
-        "source": "Liquipedia",
-        "slug": "dota-1798376400-Yellow Submarine-RISE"
-      },
-      {
-        "home": "Daxak Club",
-        "away": "NS Club",
-        "game": "Dota 2",
-        "kickoff": "16:00",
-        "startTime": 1798376400,
-        "league": "WINLINE Star Series Season 5",
-        "format": "Bo3",
-        "source": "Liquipedia",
-        "slug": "dota-1798376400-Daxak Club-NS Club"
-      },
-      {
-        "home": "LUNTIKI",
-        "away": "Team Nemesis",
-        "game": "CS2",
-        "kickoff": "16:00",
-        "startTime": 1798376400,
-        "league": "CyberClash Season 3",
-        "format": "Bo3",
-        "source": "Liquipedia",
-        "slug": "cs2-1798376400-LUNTIKI-Team Nemesis"
-      },
-      {
         "home": "Monaspa",
         "away": "4Pirates",
         "game": "Dota 2",

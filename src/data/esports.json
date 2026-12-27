@@ -2,30 +2,6 @@
   "date": "2026-12-27",
   "items": [
     {
-      "match_id": "dota-1798376400-Yellow Submarine-RISE",
-      "start_time": 1798376400,
-      "home": "Yellow Submarine",
-      "away": "RISE",
-      "league": "EPL Masters IV",
-      "format": "Bo3",
-      "source": "Liquipedia",
-      "radiant": "Yellow Submarine",
-      "dire": "RISE",
-      "kind": "dota2"
-    },
-    {
-      "match_id": "dota-1798376400-Daxak Club-NS Club",
-      "start_time": 1798376400,
-      "home": "Daxak Club",
-      "away": "NS Club",
-      "league": "WINLINE Star Series Season 5",
-      "format": "Bo3",
-      "source": "Liquipedia",
-      "radiant": "Daxak Club",
-      "dire": "NS Club",
-      "kind": "dota2"
-    },
-    {
       "match_id": "dota-1798380000-Monaspa-4Pirates",
       "start_time": 1798380000,
       "home": "Monaspa",
@@ -48,16 +24,6 @@
       "radiant": "Team Spirit Academy",
       "dire": "ggsel",
       "kind": "dota2"
-    },
-    {
-      "match_id": "cs2-1798376400-LUNTIKI-Team Nemesis",
-      "start_time": 1798376400,
-      "home": "LUNTIKI",
-      "away": "Team Nemesis",
-      "league": "CyberClash Season 3",
-      "format": "Bo3",
-      "source": "Liquipedia",
-      "kind": "csgo"
     },
     {
       "match_id": "cs2-1798434000-Lynn Vision Gaming-Wept Xyloid Melancholy",
