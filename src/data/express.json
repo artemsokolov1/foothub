@@ -138,39 +138,6 @@
     "parlays": [],
     "matches": [
       {
-        "home": "LEGION",
-        "away": "Yellow Submarine",
-        "game": "Dota 2",
-        "kickoff": "19:00",
-        "startTime": 1798387200,
-        "league": "EPL Masters IV",
-        "format": "Bo3",
-        "source": "Liquipedia",
-        "slug": "dota-1798387200-LEGION-Yellow Submarine"
-      },
-      {
-        "home": "GPK Club",
-        "away": "Daxak Club",
-        "game": "Dota 2",
-        "kickoff": "19:00",
-        "startTime": 1798387200,
-        "league": "WINLINE Star Series Season 5",
-        "format": "Bo5",
-        "source": "Liquipedia",
-        "slug": "dota-1798387200-GPK Club-Daxak Club"
-      },
-      {
-        "home": "Team Spirit Academy",
-        "away": "ggsel",
-        "game": "Dota 2",
-        "kickoff": "20:00",
-        "startTime": 1798390800,
-        "league": "CIS Battle 5",
-        "format": "Bo3",
-        "source": "Liquipedia",
-        "slug": "dota-1798390800-Team Spirit Academy-ggsel"
-      },
-      {
         "home": "Lynn Vision Gaming",
         "away": "Wept Xyloid Melancholy",
         "game": "CS2",
@@ -180,6 +147,17 @@
         "format": "Bo3",
         "source": "Liquipedia",
         "slug": "cs2-1798434000-Lynn Vision Gaming-Wept Xyloid Melancholy"
+      },
+      {
+        "home": "MODUS",
+        "away": "Monaspa",
+        "game": "Dota 2",
+        "kickoff": "11:00",
+        "startTime": 1798444800,
+        "league": "CIS Battle 5",
+        "format": "Bo3",
+        "source": "Liquipedia",
+        "slug": "dota-1798444800-MODUS-Monaspa"
       },
       {
         "home": "Yellow Submarine",
