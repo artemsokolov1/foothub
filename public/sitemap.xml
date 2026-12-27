@@ -581,26 +581,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/26-11-2026-celtavigo-bournemouth/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://foothub.ru/football/26-11-2026-dinamozagreb-bayerleverkusen/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://foothub.ru/football/26-11-2026-olympiakospiraeus-acmilan/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://foothub.ru/football/26-11-2026-plzen-benfica/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://foothub.ru/football/26-12-2026-aston-villa-leeds-united/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -667,6 +647,26 @@
   </url>
   <url>
     <loc>https://foothub.ru/football/27-11-2026-werder-bremen-borussia-monchengladbach/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://foothub.ru/football/27-12-2026-coventry-city-chelsea/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://foothub.ru/football/27-12-2026-crystal-palace-arsenal/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://foothub.ru/football/27-12-2026-manchester-united-nottingham-forest/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://foothub.ru/football/27-12-2026-santa-clara-estrela/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>

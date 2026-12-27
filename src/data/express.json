@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "football": {
-    "date": "2026-12-26",
+    "date": "2026-12-27",
     "kind": "football",
     "slug": "",
     "source": "api-football",
@@ -9,162 +9,159 @@
     "parlays": [],
     "matches": [
       {
-        "home": "Астон Вилла",
-        "away": "Лидс",
-        "kickoff": "15:30",
-        "league": "English Premier League",
+        "home": "Ковентри Сити",
+        "away": "Челси",
+        "kickoff": "17:00",
+        "league": "Английская Премьер-лига",
         "game": "Футбол",
-        "slug": "26-12-2026-aston-villa-leeds-united",
+        "slug": "27-12-2026-coventry-city-chelsea",
+        "line1x2": {
+          "values": [
+            4.9,
+            4.1,
+            1.67
+          ],
+          "book": "DraftKings",
+          "checked": 1798352608
+        },
+        "kickoffEpoch": 1798380000,
+        "page": "/football/27-12-2026-coventry-city-chelsea",
+        "pick": "Челси победит",
+        "odd": 1.67
+      },
+      {
+        "home": "Санта-Клара",
+        "away": "Эштрела",
+        "kickoff": "18:30",
+        "league": "Примейра-лига",
+        "game": "Футбол",
+        "slug": "27-12-2026-santa-clara-estrela",
+        "line1x2": {
+          "values": [
+            1.87,
+            3.55,
+            4.2
+          ],
+          "book": "DraftKings",
+          "checked": 1798352608
+        },
+        "kickoffEpoch": 1798385400,
+        "page": "/football/27-12-2026-santa-clara-estrela",
+        "pick": "Санта-Клара победит",
+        "odd": 1.87
+      },
+      {
+        "home": "Манчестер Юнайтед",
+        "away": "Ноттингем Форест",
+        "kickoff": "19:30",
+        "league": "Английская Премьер-лига",
+        "game": "Футбол",
+        "slug": "27-12-2026-manchester-united-nottingham-forest",
         "line1x2": {
           "values": [
             2.1,
-            3.5,
-            3.55
+            3.7,
+            3.35
           ],
           "book": "DraftKings",
-          "checked": 1798287601
+          "checked": 1798352608
         },
-        "kickoffEpoch": 1798288200,
-        "page": "/football/26-12-2026-aston-villa-leeds-united",
-        "pick": "тотал больше 2.5",
-        "odd": 1.8
-      },
-      {
-        "home": "Эвертон",
-        "away": "Сандерленд",
-        "kickoff": "18:00",
-        "league": "English Premier League",
-        "game": "Футбол",
-        "slug": "26-12-2026-everton-sunderland",
-        "line1x2": {
-          "values": [
-            1.91,
-            3.45,
-            4.3
-          ],
-          "book": "DraftKings",
-          "checked": 1798287601
-        },
-        "kickoffEpoch": 1798297200,
-        "page": "/football/26-12-2026-everton-sunderland",
-        "pick": "Эвертон победит",
-        "odd": 1.91
-      },
-      {
-        "home": "Фулхэм",
-        "away": "Брайтон",
-        "kickoff": "18:00",
-        "league": "English Premier League",
-        "game": "Футбол",
-        "slug": "26-12-2026-fulham-brighton-hove-albion",
-        "line1x2": {
-          "values": [
-            4.3,
-            3.75,
-            1.83
-          ],
-          "book": "DraftKings",
-          "checked": 1798287601
-        },
-        "kickoffEpoch": 1798297200,
-        "page": "/football/26-12-2026-fulham-brighton-hove-albion",
-        "pick": "Брайтон победит",
-        "odd": 1.83
-      },
-      {
-        "home": "Ипсвич Таун",
-        "away": "Брентфорд",
-        "kickoff": "18:00",
-        "league": "English Premier League",
-        "game": "Футбол",
-        "slug": "26-12-2026-ipswich-town-brentford",
-        "line1x2": {
-          "values": [
-            4.6,
-            4.1,
-            1.69
-          ],
-          "book": "DraftKings",
-          "checked": 1798287601
-        },
-        "kickoffEpoch": 1798297200,
-        "page": "/football/26-12-2026-ipswich-town-brentford",
-        "pick": "Брентфорд победит",
-        "odd": 1.69
-      },
-      {
-        "home": "Тоттенхэм",
-        "away": "Борнмут",
-        "kickoff": "18:00",
-        "league": "English Premier League",
-        "game": "Футбол",
-        "slug": "26-12-2026-tottenham-hotspur-afc-bournemouth",
-        "line1x2": {
-          "values": [
-            2.25,
-            3.5,
-            3.2
-          ],
-          "book": "DraftKings",
-          "checked": 1798287601
-        },
-        "kickoffEpoch": 1798297200,
-        "page": "/football/26-12-2026-tottenham-hotspur-afc-bournemouth",
+        "kickoffEpoch": 1798389000,
+        "page": "/football/27-12-2026-manchester-united-nottingham-forest",
         "pick": "тотал меньше 2.5",
-        "odd": 2.15
+        "odd": 2.4
       },
       {
-        "home": "Халл Сити",
-        "away": "Ливерпуль",
-        "kickoff": "20:30",
-        "league": "English Premier League",
+        "home": "Кристал Пэлас",
+        "away": "Арсенал",
+        "kickoff": "22:00",
+        "league": "Английская Премьер-лига",
         "game": "Футбол",
-        "slug": "26-12-2026-hull-city-liverpool",
+        "slug": "27-12-2026-crystal-palace-arsenal",
         "line1x2": {
           "values": [
-            6.0,
+            8.0,
             4.9,
-            1.47
+            1.39
           ],
           "book": "DraftKings",
-          "checked": 1798287601
+          "checked": 1798352608
         },
-        "kickoffEpoch": 1798306200,
-        "page": "/football/26-12-2026-hull-city-liverpool",
-        "pick": "Ливерпуль победит",
-        "odd": 1.47
-      },
-      {
-        "home": "Ньюкасл",
-        "away": "Манчестер Сити",
-        "kickoff": "23:00",
-        "league": "English Premier League",
-        "game": "Футбол",
-        "slug": "26-12-2026-newcastle-united-manchester-city",
-        "line1x2": {
-          "values": [
-            3.4,
-            3.85,
-            2.05
-          ],
-          "book": "DraftKings",
-          "checked": 1798287601
-        },
-        "kickoffEpoch": 1798315200,
-        "page": "/football/26-12-2026-newcastle-united-manchester-city",
-        "pick": "Манчестер Сити победит",
-        "odd": 2.05
+        "kickoffEpoch": 1798398000,
+        "page": "/football/27-12-2026-crystal-palace-arsenal",
+        "pick": "тотал больше 2.5",
+        "odd": 1.61
       }
     ]
   },
   "hockey": {
-    "date": "2026-12-26",
+    "date": "2026-12-27",
     "kind": "hockey",
     "slug": "",
     "source": "api-football",
     "source_url": "",
     "parlays": [],
-    "matches": []
+    "matches": [
+      {
+        "home": "Авангард",
+        "away": "Динамо Москва",
+        "league": "КХЛ",
+        "game": "Хоккей",
+        "kickoff": "14:00",
+        "line1x2": {
+          "values": [
+            2.02,
+            4.0,
+            3.2
+          ],
+          "book": "Бетсити",
+          "checked": 1798352617
+        },
+        "kickoffEpoch": 1798369200
+      },
+      {
+        "home": "Трактор",
+        "away": "Нефтехимик",
+        "league": "КХЛ",
+        "game": "Хоккей",
+        "kickoff": "14:00",
+        "line1x2": {
+          "values": [
+            1.9,
+            4.3,
+            3.45
+          ],
+          "book": "Фонбет",
+          "checked": 1798352620
+        },
+        "kickoffEpoch": 1798369200
+      },
+      {
+        "home": "СКА",
+        "away": "Шанхай Дрэгонс",
+        "league": "КХЛ",
+        "game": "Хоккей",
+        "kickoff": "17:00",
+        "line1x2": {
+          "values": [
+            1.67,
+            4.4,
+            4.9
+          ],
+          "book": "Winline",
+          "checked": 1798352620
+        },
+        "kickoffEpoch": 1798380000
+      },
+      {
+        "home": "Чикаго",
+        "away": "Филадельфия",
+        "kickoff": "23:00",
+        "league": "НХЛ",
+        "game": "Хоккей",
+        "slug": "27-12-2026-chikago-filadelfiya"
+      }
+    ]
   },
   "esports": {
     "date": "2026-12-27",
