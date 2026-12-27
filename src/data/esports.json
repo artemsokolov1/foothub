@@ -2,18 +2,6 @@
   "date": "2026-12-27",
   "items": [
     {
-      "match_id": "dota-1798369200-Zero Tenacity-MODUS",
-      "start_time": 1798369200,
-      "home": "Zero Tenacity",
-      "away": "MODUS",
-      "league": "CIS Battle 5",
-      "format": "Bo3",
-      "source": "Liquipedia",
-      "radiant": "Zero Tenacity",
-      "dire": "MODUS",
-      "kind": "dota2"
-    },
-    {
       "match_id": "dota-1798376400-Yellow Submarine-RISE",
       "start_time": 1798376400,
       "home": "Yellow Submarine",
@@ -67,6 +55,16 @@
       "home": "LUNTIKI",
       "away": "Team Nemesis",
       "league": "CyberClash Season 3",
+      "format": "Bo3",
+      "source": "Liquipedia",
+      "kind": "csgo"
+    },
+    {
+      "match_id": "cs2-1798426800-Lynn Vision Gaming-Wept Xyloid Melancholy",
+      "start_time": 1798426800,
+      "home": "Lynn Vision Gaming",
+      "away": "Wept Xyloid Melancholy",
+      "league": "VOID Masters 2026",
       "format": "Bo3",
       "source": "Liquipedia",
       "kind": "csgo"

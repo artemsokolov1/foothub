@@ -22,7 +22,7 @@
             1.65
           ],
           "book": "DraftKings",
-          "checked": 1798363202
+          "checked": 1798370877
         },
         "kickoffEpoch": 1798380000,
         "page": "/football/27-12-2026-coventry-city-chelsea",
@@ -38,17 +38,17 @@
         "slug": "27-12-2026-santa-clara-estrela",
         "line1x2": {
           "values": [
-            1.91,
-            3.45,
-            4.1
+            1.95,
+            3.4,
+            4.0
           ],
           "book": "DraftKings",
-          "checked": 1798363202
+          "checked": 1798370877
         },
         "kickoffEpoch": 1798385400,
         "page": "/football/27-12-2026-santa-clara-estrela",
-        "pick": "Санта-Клара победит",
-        "odd": 1.91
+        "pick": "тотал больше 2.5",
+        "odd": 2.05
       },
       {
         "home": "Манчестер Юнайтед",
@@ -64,12 +64,12 @@
             3.45
           ],
           "book": "DraftKings",
-          "checked": 1798363202
+          "checked": 1798370877
         },
         "kickoffEpoch": 1798389000,
         "page": "/football/27-12-2026-manchester-united-nottingham-forest",
         "pick": "тотал меньше 2.5",
-        "odd": 2.2
+        "odd": 2.25
       },
       {
         "home": "Кристал Пэлас",
@@ -85,7 +85,7 @@
             1.39
           ],
           "book": "DraftKings",
-          "checked": 1798363202
+          "checked": 1798370877
         },
         "kickoffEpoch": 1798398000,
         "page": "/football/27-12-2026-crystal-palace-arsenal",
@@ -103,40 +103,6 @@
     "parlays": [],
     "matches": [
       {
-        "home": "Авангард",
-        "away": "Динамо Москва",
-        "league": "КХЛ",
-        "game": "Хоккей",
-        "kickoff": "14:00",
-        "line1x2": {
-          "values": [
-            2.0,
-            4.0,
-            3.3
-          ],
-          "book": "Фонбет",
-          "checked": 1798363208
-        },
-        "kickoffEpoch": 1798369200
-      },
-      {
-        "home": "Трактор",
-        "away": "Нефтехимик",
-        "league": "КХЛ",
-        "game": "Хоккей",
-        "kickoff": "14:00",
-        "line1x2": {
-          "values": [
-            1.85,
-            4.3,
-            3.6
-          ],
-          "book": "Фонбет",
-          "checked": 1798363211
-        },
-        "kickoffEpoch": 1798369200
-      },
-      {
         "home": "СКА",
         "away": "Шанхай Дрэгонс",
         "league": "КХЛ",
@@ -144,12 +110,12 @@
         "kickoff": "17:00",
         "line1x2": {
           "values": [
-            1.67,
+            1.7,
             4.4,
-            4.9
+            4.7
           ],
           "book": "Winline",
-          "checked": 1798363213
+          "checked": 1798370880
         },
         "kickoffEpoch": 1798380000
       },
@@ -171,17 +137,6 @@
     "source_url": "",
     "parlays": [],
     "matches": [
-      {
-        "home": "Zero Tenacity",
-        "away": "MODUS",
-        "game": "Dota 2",
-        "kickoff": "14:00",
-        "startTime": 1798369200,
-        "league": "CIS Battle 5",
-        "format": "Bo3",
-        "source": "Liquipedia",
-        "slug": "dota-1798369200-Zero Tenacity-MODUS"
-      },
       {
         "home": "LUNTIKI",
         "away": "Team Nemesis",
@@ -236,6 +191,17 @@
         "format": "Bo3",
         "source": "Liquipedia",
         "slug": "dota-1798390800-Team Spirit Academy-ggsel"
+      },
+      {
+        "home": "Lynn Vision Gaming",
+        "away": "Wept Xyloid Melancholy",
+        "game": "CS2",
+        "kickoff": "06:00",
+        "startTime": 1798426800,
+        "league": "VOID Masters 2026",
+        "format": "Bo3",
+        "source": "Liquipedia",
+        "slug": "cs2-1798426800-Lynn Vision Gaming-Wept Xyloid Melancholy"
       }
     ]
   }
