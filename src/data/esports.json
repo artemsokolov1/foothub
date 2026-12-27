@@ -2,8 +2,20 @@
   "date": "2026-12-27",
   "items": [
     {
-      "match_id": "dota-1798444800-MODUS-Monaspa",
-      "start_time": 1798444800,
+      "match_id": "dota-1798448400-Legends Gaming-ggsel",
+      "start_time": 1798448400,
+      "home": "Legends Gaming",
+      "away": "ggsel",
+      "league": "CIS Battle 5",
+      "format": "Bo3",
+      "source": "Liquipedia",
+      "radiant": "Legends Gaming",
+      "dire": "ggsel",
+      "kind": "dota2"
+    },
+    {
+      "match_id": "dota-1798459200-MODUS-Monaspa",
+      "start_time": 1798459200,
       "home": "MODUS",
       "away": "Monaspa",
       "league": "CIS Battle 5",
@@ -14,8 +26,20 @@
       "kind": "dota2"
     },
     {
-      "match_id": "dota-1798466400-Yellow Submarine-Zero Tenacity",
-      "start_time": 1798466400,
+      "match_id": "dota-1798473600-Natus Vincere-LEGION",
+      "start_time": 1798473600,
+      "home": "Natus Vincere",
+      "away": "LEGION",
+      "league": "EPL Masters IV",
+      "format": "Bo5",
+      "source": "Liquipedia",
+      "radiant": "Natus Vincere",
+      "dire": "LEGION",
+      "kind": "dota2"
+    },
+    {
+      "match_id": "dota-1798480800-Yellow Submarine-Zero Tenacity",
+      "start_time": 1798480800,
       "home": "Yellow Submarine",
       "away": "Zero Tenacity",
       "league": "CIS Battle 5",

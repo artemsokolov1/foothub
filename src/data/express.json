@@ -149,26 +149,48 @@
         "slug": "cs2-1798434000-Lynn Vision Gaming-Wept Xyloid Melancholy"
       },
       {
-        "home": "MODUS",
-        "away": "Monaspa",
+        "home": "Legends Gaming",
+        "away": "ggsel",
         "game": "Dota 2",
-        "kickoff": "11:00",
-        "startTime": 1798444800,
+        "kickoff": "12:00",
+        "startTime": 1798448400,
         "league": "CIS Battle 5",
         "format": "Bo3",
         "source": "Liquipedia",
-        "slug": "dota-1798444800-MODUS-Monaspa"
+        "slug": "dota-1798448400-Legends Gaming-ggsel"
+      },
+      {
+        "home": "MODUS",
+        "away": "Monaspa",
+        "game": "Dota 2",
+        "kickoff": "15:00",
+        "startTime": 1798459200,
+        "league": "CIS Battle 5",
+        "format": "Bo3",
+        "source": "Liquipedia",
+        "slug": "dota-1798459200-MODUS-Monaspa"
+      },
+      {
+        "home": "Natus Vincere",
+        "away": "LEGION",
+        "game": "Dota 2",
+        "kickoff": "19:00",
+        "startTime": 1798473600,
+        "league": "EPL Masters IV",
+        "format": "Bo5",
+        "source": "Liquipedia",
+        "slug": "dota-1798473600-Natus Vincere-LEGION"
       },
       {
         "home": "Yellow Submarine",
         "away": "Zero Tenacity",
         "game": "Dota 2",
-        "kickoff": "17:00",
-        "startTime": 1798466400,
+        "kickoff": "21:00",
+        "startTime": 1798480800,
         "league": "CIS Battle 5",
         "format": "Bo3",
         "source": "Liquipedia",
-        "slug": "dota-1798466400-Yellow Submarine-Zero Tenacity"
+        "slug": "dota-1798480800-Yellow Submarine-Zero Tenacity"
       }
     ]
   }
