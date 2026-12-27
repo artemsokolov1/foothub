@@ -2,15 +2,27 @@
   "date": "2026-12-27",
   "items": [
     {
-      "match_id": "dota-1798380000-Monaspa-4Pirates",
-      "start_time": 1798380000,
-      "home": "Monaspa",
-      "away": "4Pirates",
-      "league": "CIS Battle 5",
+      "match_id": "dota-1798387200-LEGION-Yellow Submarine",
+      "start_time": 1798387200,
+      "home": "LEGION",
+      "away": "Yellow Submarine",
+      "league": "EPL Masters IV",
       "format": "Bo3",
       "source": "Liquipedia",
-      "radiant": "Monaspa",
-      "dire": "4Pirates",
+      "radiant": "LEGION",
+      "dire": "Yellow Submarine",
+      "kind": "dota2"
+    },
+    {
+      "match_id": "dota-1798387200-GPK Club-Daxak Club",
+      "start_time": 1798387200,
+      "home": "GPK Club",
+      "away": "Daxak Club",
+      "league": "WINLINE Star Series Season 5",
+      "format": "Bo5",
+      "source": "Liquipedia",
+      "radiant": "GPK Club",
+      "dire": "Daxak Club",
       "kind": "dota2"
     },
     {
@@ -23,6 +35,18 @@
       "source": "Liquipedia",
       "radiant": "Team Spirit Academy",
       "dire": "ggsel",
+      "kind": "dota2"
+    },
+    {
+      "match_id": "dota-1798466400-Yellow Submarine-Zero Tenacity",
+      "start_time": 1798466400,
+      "home": "Yellow Submarine",
+      "away": "Zero Tenacity",
+      "league": "CIS Battle 5",
+      "format": "Bo3",
+      "source": "Liquipedia",
+      "radiant": "Yellow Submarine",
+      "dire": "Zero Tenacity",
       "kind": "dota2"
     },
     {
