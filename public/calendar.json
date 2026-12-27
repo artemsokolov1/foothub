@@ -1,14 +1,6 @@
 {
   "football": [
     {
-      "startTime": 1798380000,
-      "kickoff": "17:00",
-      "home": "Coventry City",
-      "away": "Челси",
-      "league": "АПЛ",
-      "game": "Футбол"
-    },
-    {
       "startTime": 1798385400,
       "kickoff": "18:30",
       "home": "CD Santa Clara",
@@ -67,16 +59,16 @@
     {
       "startTime": 1798572600,
       "kickoff": "22:30",
-      "home": "Тоттенхэм",
-      "away": "Брайтон",
+      "home": "Халл Сити",
+      "away": "Лидс",
       "league": "АПЛ",
       "game": "Футбол"
     },
     {
       "startTime": 1798572600,
       "kickoff": "22:30",
-      "home": "Халл Сити",
-      "away": "Лидс",
+      "home": "Тоттенхэм",
+      "away": "Брайтон",
       "league": "АПЛ",
       "game": "Футбол"
     },
@@ -94,6 +86,14 @@
       "home": "Sport Lisboa e Benfica",
       "away": "Sporting Clube de Portugal",
       "league": "Примейра-лига",
+      "game": "Футбол"
+    },
+    {
+      "startTime": 1798659000,
+      "kickoff": "22:30",
+      "home": "Фулхэм",
+      "away": "Арсенал",
+      "league": "АПЛ",
       "game": "Футбол"
     },
     {
@@ -129,22 +129,6 @@
       "game": "Футбол"
     },
     {
-      "startTime": 1798659000,
-      "kickoff": "22:30",
-      "home": "Фулхэм",
-      "away": "Арсенал",
-      "league": "АПЛ",
-      "game": "Футбол"
-    },
-    {
-      "startTime": 1798661700,
-      "kickoff": "23:15",
-      "home": "GD Estoril Praia",
-      "away": "Alverca",
-      "league": "Примейра-лига",
-      "game": "Футбол"
-    },
-    {
       "startTime": 1798661700,
       "kickoff": "23:15",
       "home": "Ипсвич Таун",
@@ -159,28 +143,18 @@
       "away": "Ливерпуль",
       "league": "АПЛ",
       "game": "Футбол"
+    },
+    {
+      "startTime": 1798661700,
+      "kickoff": "23:15",
+      "home": "GD Estoril Praia",
+      "away": "Alverca",
+      "league": "Примейра-лига",
+      "game": "Футбол"
     }
   ],
   "footballDate": "2026-12-27",
   "hockey": [
-    {
-      "startTime": 1798380000,
-      "kickoff": "17:00",
-      "home": "СКА",
-      "away": "Шанхай Дрэгонс",
-      "league": "КХЛ",
-      "game": "Хоккей",
-      "line1x2": {
-        "values": [
-          1.7,
-          4.4,
-          4.7
-        ],
-        "book": "Winline",
-        "checked": 1798373286
-      },
-      "source": "sports"
-    },
     {
       "startTime": 1798401600,
       "kickoff": "23:00",
