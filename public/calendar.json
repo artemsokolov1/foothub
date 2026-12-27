@@ -99,22 +99,6 @@
     {
       "startTime": 1798659000,
       "kickoff": "22:30",
-      "home": "Манчестер Юнайтед",
-      "away": "Сандерленд",
-      "league": "АПЛ",
-      "game": "Футбол"
-    },
-    {
-      "startTime": 1798659000,
-      "kickoff": "22:30",
-      "home": "Coventry City",
-      "away": "Брентфорд",
-      "league": "АПЛ",
-      "game": "Футбол"
-    },
-    {
-      "startTime": 1798659000,
-      "kickoff": "22:30",
       "home": "Ньюкасл",
       "away": "Nottingham Forest",
       "league": "АПЛ",
@@ -125,6 +109,22 @@
       "kickoff": "22:30",
       "home": "Crystal Palace",
       "away": "Борнмут",
+      "league": "АПЛ",
+      "game": "Футбол"
+    },
+    {
+      "startTime": 1798659000,
+      "kickoff": "22:30",
+      "home": "Манчестер Юнайтед",
+      "away": "Сандерленд",
+      "league": "АПЛ",
+      "game": "Футбол"
+    },
+    {
+      "startTime": 1798659000,
+      "kickoff": "22:30",
+      "home": "Coventry City",
+      "away": "Брентфорд",
       "league": "АПЛ",
       "game": "Футбол"
     },
@@ -164,42 +164,6 @@
   "footballDate": "2026-12-27",
   "hockey": [
     {
-      "startTime": 1798369200,
-      "kickoff": "14:00",
-      "home": "Авангард",
-      "away": "Динамо Москва",
-      "league": "КХЛ",
-      "game": "Хоккей",
-      "line1x2": {
-        "values": [
-          2.0,
-          4.0,
-          3.3
-        ],
-        "book": "Фонбет",
-        "checked": 1798362486
-      },
-      "source": "sports"
-    },
-    {
-      "startTime": 1798369200,
-      "kickoff": "14:00",
-      "home": "Трактор",
-      "away": "Нефтехимик",
-      "league": "КХЛ",
-      "game": "Хоккей",
-      "line1x2": {
-        "values": [
-          1.85,
-          4.3,
-          3.6
-        ],
-        "book": "Фонбет",
-        "checked": 1798362487
-      },
-      "source": "sports"
-    },
-    {
       "startTime": 1798380000,
       "kickoff": "17:00",
       "home": "СКА",
@@ -208,12 +172,12 @@
       "game": "Хоккей",
       "line1x2": {
         "values": [
-          1.67,
+          1.7,
           4.4,
-          4.9
+          4.7
         ],
         "book": "Winline",
-        "checked": 1798362489
+        "checked": 1798373286
       },
       "source": "sports"
     },
