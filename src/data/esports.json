@@ -1,6 +1,18 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "items": [
+    {
+      "match_id": "dota-1798545600-Zero Tenacity-Legends Gaming",
+      "start_time": 1798545600,
+      "home": "Zero Tenacity",
+      "away": "Legends Gaming",
+      "league": "CIS Battle 5",
+      "format": "Bo3",
+      "source": "Liquipedia",
+      "radiant": "Zero Tenacity",
+      "dire": "Legends Gaming",
+      "kind": "dota2"
+    },
     {
       "match_id": "cs2-1798513200-5star eSports-Lynn Vision Gaming",
       "start_time": 1798513200,
