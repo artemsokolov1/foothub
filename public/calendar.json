@@ -75,14 +75,6 @@
     {
       "startTime": 1798659000,
       "kickoff": "22:30",
-      "home": "Ньюкасл",
-      "away": "Nottingham Forest",
-      "league": "АПЛ",
-      "game": "Футбол"
-    },
-    {
-      "startTime": 1798659000,
-      "kickoff": "22:30",
       "home": "Crystal Palace",
       "away": "Борнмут",
       "league": "АПЛ",
@@ -101,6 +93,14 @@
       "kickoff": "22:30",
       "home": "Coventry City",
       "away": "Брентфорд",
+      "league": "АПЛ",
+      "game": "Футбол"
+    },
+    {
+      "startTime": 1798659000,
+      "kickoff": "22:30",
+      "home": "Ньюкасл",
+      "away": "Nottingham Forest",
       "league": "АПЛ",
       "game": "Футбол"
     },
@@ -138,15 +138,6 @@
       "away": "Сибирь",
       "league": "КХЛ",
       "game": "Хоккей",
-      "line1x2": {
-        "values": [
-          2.0,
-          4.0,
-          3.3
-        ],
-        "book": "Фонбет",
-        "checked": 1798438086
-      },
       "source": "sports"
     },
     {
@@ -158,12 +149,12 @@
       "game": "Хоккей",
       "line1x2": {
         "values": [
-          2.07,
-          4.2,
-          3.0
+          1.8,
+          4.3,
+          3.8
         ],
-        "book": "Бетсити",
-        "checked": 1798438088
+        "book": "Фонбет",
+        "checked": 1798448886
       },
       "source": "sports"
     },
@@ -177,11 +168,11 @@
       "line1x2": {
         "values": [
           2.8,
-          4.2,
-          2.18
+          4.15,
+          2.2
         ],
-        "book": "Фонбет",
-        "checked": 1798438089
+        "book": "Winline",
+        "checked": 1798448886
       },
       "source": "sports"
     },
@@ -195,11 +186,11 @@
       "line1x2": {
         "values": [
           1.3,
-          6.1,
+          6.0,
           9.0
         ],
         "book": "Winline",
-        "checked": 1798438091
+        "checked": 1798448887
       },
       "source": "sports"
     },
@@ -212,12 +203,12 @@
       "game": "Хоккей",
       "line1x2": {
         "values": [
-          2.1,
+          2.05,
           4.1,
-          3.0
+          3.1
         ],
         "book": "Фонбет",
-        "checked": 1798438094
+        "checked": 1798448887
       },
       "source": "sports"
     },
@@ -235,7 +226,7 @@
           3.1
         ],
         "book": "Фонбет",
-        "checked": 1798438095
+        "checked": 1798448888
       },
       "source": "sports"
     },
