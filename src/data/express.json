@@ -185,6 +185,17 @@
         "format": "Bo3",
         "source": "Liquipedia",
         "slug": "dota-1798480800-Yellow Submarine-Zero Tenacity"
+      },
+      {
+        "home": "5star eSports",
+        "away": "Lynn Vision Gaming",
+        "game": "CS2",
+        "kickoff": "06:00",
+        "startTime": 1798513200,
+        "league": "VOID Masters 2026",
+        "format": "Bo3",
+        "source": "Liquipedia",
+        "slug": "cs2-1798513200-5star eSports-Lynn Vision Gaming"
       }
     ]
   }
