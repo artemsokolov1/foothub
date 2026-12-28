@@ -2,18 +2,6 @@
   "date": "2026-12-28",
   "items": [
     {
-      "match_id": "dota-1798459200-MODUS-Monaspa",
-      "start_time": 1798459200,
-      "home": "MODUS",
-      "away": "Monaspa",
-      "league": "CIS Battle 5",
-      "format": "Bo3",
-      "source": "Liquipedia",
-      "radiant": "MODUS",
-      "dire": "Monaspa",
-      "kind": "dota2"
-    },
-    {
       "match_id": "dota-1798473600-Natus Vincere-LEGION",
       "start_time": 1798473600,
       "home": "Natus Vincere",

@@ -3,34 +3,34 @@
   "source": "Спорт-Экспресс",
   "items": [
     {
+      "title": "Источник: Бывший главный тренер «Спартака» Станкович возглавит «Пизу»",
+      "url": "https://www.sport-express.ru/football/italy/news/istochnik-byvshiy-glavnyy-trener-spartaka-stankovich-vozglavit-pizu-2490663/",
+      "source": "Спорт-Экспресс",
+      "hours": 0.1
+    },
+    {
+      "title": "Дюков — о 22-м пакете санкций ЕС: «Контрпродуктивное решение»",
+      "url": "https://www.sport-express.ru/football/rfpl/news/dyukov-o-22-m-pakete-sankciy-es-kontrproduktivnoe-reshenie-2490660/",
+      "source": "Спорт-Экспресс",
+      "hours": 0.5
+    },
+    {
+      "title": "Месси вошел в четверку претендентов на звание лучшего футболиста года в Южной Америке",
+      "url": "https://www.sport-express.ru/football/mls/news/messi-voshel-v-chetverku-pretendentov-na-zvanie-luchshego-futbolista-goda-v-yuzhnoy-amerike-2490661/",
+      "source": "Спорт-Экспресс",
+      "hours": 0.5
+    },
+    {
       "title": "Источник: «Галатасарай» хочет арендовать Кисляка у ЦСКА с обязательством выкупа после пяти матчей",
       "url": "https://www.sport-express.ru/football/rfpl/news/istochnik-galatasaray-hochet-arendovat-kislyaka-u-cska-s-obyazatelstvom-vykupa-posle-pyati-matchey-2490649/",
       "source": "Спорт-Экспресс",
-      "hours": 0.5
+      "hours": 1.4
     },
     {
       "title": "В футбольных федерациях 25 стран Азии поддержали переход России и Белоруссии в АФК",
       "url": "https://www.sport-express.ru/football/rusteam/news/v-futbolnyh-federaciyah-25-stran-azii-podderzhali-perehod-rossii-i-belorussii-v-afk-2490645/",
       "source": "Спорт-Экспресс",
-      "hours": 0.9
-    },
-    {
-      "title": "У ассистента судьи АПЛ возникли проблемы на службе в полиции из-за романа с подчиненной",
-      "url": "https://www.sport-express.ru/football/england/news/u-assistenta-sudi-apl-voznikli-problemy-na-sluzhbe-v-policii-iz-za-romana-s-podchinennoy-2490642/",
-      "source": "Спорт-Экспресс",
-      "hours": 1.0
-    },
-    {
-      "title": "Невилл о возможном переходе Рэшфорда из «Манчестер Юнайтед» в «Баварию»: «Это будет отличный ход для Маркуса»",
-      "url": "https://www.sport-express.ru/football/england/news/nevill-o-vozmozhnom-perehode-reshforda-iz-manchester-yunayted-v-bavariyu-eto-budet-otlichnyy-hod-dlya-markusa-2490643/",
-      "source": "Спорт-Экспресс",
-      "hours": 1.1
-    },
-    {
-      "title": "В «Факеле» оценили прогресс Бардачева: «Играя за нашу команду, он попал в десятку лучших молодых защитников мира»",
-      "url": "https://www.sport-express.ru/football/rfpl/news/v-fakele-ocenili-progress-bardacheva-igraya-za-nashu-komandu-on-popal-v-desyatku-luchshih-molodyh-zaschitnikov-mira-2490639/",
-      "source": "Спорт-Экспресс",
-      "hours": 1.3
+      "hours": 1.8
     }
   ]
 }
