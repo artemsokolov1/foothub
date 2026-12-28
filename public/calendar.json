@@ -1,22 +1,6 @@
 {
   "football": [
     {
-      "startTime": 1798483500,
-      "kickoff": "21:45",
-      "home": "Gil Vicente",
-      "away": "Arouca",
-      "league": "Примейра-лига",
-      "game": "Футбол"
-    },
-    {
-      "startTime": 1798490700,
-      "kickoff": "23:45",
-      "home": "Porto",
-      "away": "CD Nacional",
-      "league": "Примейра-лига",
-      "game": "Футбол"
-    },
-    {
       "startTime": 1798569900,
       "kickoff": "21:45",
       "home": "Casa Pia AC",
@@ -99,6 +83,14 @@
     {
       "startTime": 1798661700,
       "kickoff": "23:15",
+      "home": "Ипсвич Таун",
+      "away": "Челси",
+      "league": "АПЛ",
+      "game": "Футбол"
+    },
+    {
+      "startTime": 1798661700,
+      "kickoff": "23:15",
       "home": "Астон Вилла",
       "away": "Ливерпуль",
       "league": "АПЛ",
@@ -113,24 +105,16 @@
       "game": "Футбол"
     },
     {
-      "startTime": 1798661700,
-      "kickoff": "23:15",
-      "home": "Ипсвич Таун",
-      "away": "Челси",
+      "startTime": 1798833600,
+      "kickoff": "23:00",
+      "home": "Лидс",
+      "away": "Эвертон",
       "league": "АПЛ",
       "game": "Футбол"
     }
   ],
-  "footballDate": "2026-12-28",
+  "footballDate": "2026-12-29",
   "hockey": [
-    {
-      "startTime": 1798484400,
-      "kickoff": "22:00",
-      "home": "Миннесота",
-      "away": "Вегас",
-      "league": "НХЛ",
-      "game": "Хоккей"
-    },
     {
       "startTime": 1798502400,
       "kickoff": "03:00",
@@ -178,6 +162,78 @@
       "away": "Лос-Анджелес",
       "league": "НХЛ",
       "game": "Хоккей"
+    },
+    {
+      "startTime": 1798551000,
+      "kickoff": "16:30",
+      "home": "Авангард",
+      "away": "Нефтехимик",
+      "league": "КХЛ",
+      "game": "Хоккей",
+      "line1x2": {
+        "values": [
+          1.65,
+          4.4,
+          4.6
+        ],
+        "book": "Winline",
+        "checked": 1798492089
+      },
+      "source": "sports"
+    },
+    {
+      "startTime": 1798552800,
+      "kickoff": "17:00",
+      "home": "Барыс",
+      "away": "Динамо Москва",
+      "league": "КХЛ",
+      "game": "Хоккей",
+      "line1x2": {
+        "values": [
+          2.85,
+          4.2,
+          2.15
+        ],
+        "book": "Фонбет",
+        "checked": 1798492092
+      },
+      "source": "sports"
+    },
+    {
+      "startTime": 1798561800,
+      "kickoff": "19:30",
+      "home": "СКА",
+      "away": "Шанхай Дрэгонс",
+      "league": "КХЛ",
+      "game": "Хоккей",
+      "line1x2": {
+        "values": [
+          1.72,
+          4.3,
+          4.2
+        ],
+        "book": "Winline",
+        "checked": 1798492094
+      },
+      "source": "sports"
+    },
+    {
+      "startTime": 1798561800,
+      "kickoff": "19:30",
+      "home": "ЦСКА",
+      "away": "Спартак",
+      "league": "КХЛ",
+      "game": "Хоккей",
+      "line1x2": {
+        "values": [
+          1.85,
+          4.3,
+          3.95
+        ],
+        "book": "Фонбет",
+        "checked": 1798492095
+      },
+      "source": "sports"
     },
     {
       "startTime": 1798588800,
@@ -346,7 +402,47 @@
       "away": "Сент-Луис",
       "league": "НХЛ",
       "game": "Хоккей"
+    },
+    {
+      "startTime": 1798758000,
+      "kickoff": "02:00",
+      "home": "Юта",
+      "away": "Колорадо",
+      "league": "НХЛ",
+      "game": "Хоккей"
+    },
+    {
+      "startTime": 1798765200,
+      "kickoff": "04:00",
+      "home": "Калгари",
+      "away": "Виннипег",
+      "league": "НХЛ",
+      "game": "Хоккей"
+    },
+    {
+      "startTime": 1798768800,
+      "kickoff": "05:00",
+      "home": "Даллас",
+      "away": "Нью-Йорк Рейнджерс",
+      "league": "НХЛ",
+      "game": "Хоккей"
+    },
+    {
+      "startTime": 1798830000,
+      "kickoff": "22:00",
+      "home": "Нэшвилл",
+      "away": "Флорида",
+      "league": "НХЛ",
+      "game": "Хоккей"
+    },
+    {
+      "startTime": 1798833600,
+      "kickoff": "23:00",
+      "home": "Чикаго",
+      "away": "Бостон",
+      "league": "НХЛ",
+      "game": "Хоккей"
     }
   ],
-  "hockeyDate": "2026-12-28"
+  "hockeyDate": "2026-12-29"
 }
