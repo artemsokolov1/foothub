@@ -17,17 +17,17 @@
         "slug": "28-12-2026-maritimo-braga",
         "line1x2": {
           "values": [
-            4.9,
-            3.85,
-            1.69
+            5.25,
+            4.0,
+            1.62
           ],
           "book": "DraftKings",
-          "checked": 1798439337
+          "checked": 1798449601
         },
         "kickoffEpoch": 1798480800,
         "page": "/football/28-12-2026-maritimo-braga",
         "pick": "Брага победит",
-        "odd": 1.69
+        "odd": 1.62
       },
       {
         "home": "Gil Vicente",
@@ -38,12 +38,12 @@
         "slug": "28-12-2026-gil-vicente-arouca",
         "line1x2": {
           "values": [
-            2.1,
-            3.25,
-            3.65
+            2.05,
+            3.3,
+            3.8
           ],
           "book": "DraftKings",
-          "checked": 1798439337
+          "checked": 1798449601
         },
         "kickoffEpoch": 1798483500,
         "page": "/football/28-12-2026-gil-vicente-arouca",
@@ -59,12 +59,12 @@
         "slug": "28-12-2026-fc-porto-c-d-nacional",
         "line1x2": {
           "values": [
-            1.1,
+            1.09,
             10.5,
-            20.0
+            21.0
           ],
           "book": "DraftKings",
-          "checked": 1798439337
+          "checked": 1798449601
         },
         "kickoffEpoch": 1798490700
       }
@@ -79,23 +79,6 @@
     "parlays": [],
     "matches": [
       {
-        "home": "Амур",
-        "away": "Сибирь",
-        "league": "КХЛ",
-        "game": "Хоккей",
-        "kickoff": "12:00",
-        "line1x2": {
-          "values": [
-            2.0,
-            4.0,
-            3.3
-          ],
-          "book": "Фонбет",
-          "checked": 1798439340
-        },
-        "kickoffEpoch": 1798448400
-      },
-      {
         "home": "Адмирал",
         "away": "Сочи",
         "league": "КХЛ",
@@ -103,12 +86,12 @@
         "kickoff": "12:30",
         "line1x2": {
           "values": [
-            2.0,
+            1.8,
             4.3,
-            3.15
+            3.8
           ],
           "book": "Фонбет",
-          "checked": 1798439341
+          "checked": 1798449605
         },
         "kickoffEpoch": 1798450200
       },
@@ -121,11 +104,11 @@
         "line1x2": {
           "values": [
             2.8,
-            4.2,
-            2.18
+            4.15,
+            2.2
           ],
-          "book": "Фонбет",
-          "checked": 1798439342
+          "book": "Winline",
+          "checked": 1798449606
         },
         "kickoffEpoch": 1798466400
       },
@@ -138,11 +121,11 @@
         "line1x2": {
           "values": [
             1.3,
-            6.1,
+            6.0,
             9.0
           ],
           "book": "Winline",
-          "checked": 1798439344
+          "checked": 1798449608
         },
         "kickoffEpoch": 1798473600
       },
@@ -154,12 +137,12 @@
         "kickoff": "19:30",
         "line1x2": {
           "values": [
-            2.1,
+            2.05,
             4.1,
-            3.0
+            3.1
           ],
           "book": "Фонбет",
-          "checked": 1798439345
+          "checked": 1798449608
         },
         "kickoffEpoch": 1798475400
       },
@@ -175,8 +158,8 @@
             4.2,
             3.1
           ],
-          "book": "Winline",
-          "checked": 1798439346
+          "book": "Фонбет",
+          "checked": 1798449610
         },
         "kickoffEpoch": 1798475400
       },
@@ -198,17 +181,6 @@
     "source_url": "",
     "parlays": [],
     "matches": [
-      {
-        "home": "Legends Gaming",
-        "away": "ggsel",
-        "game": "Dota 2",
-        "kickoff": "12:00",
-        "startTime": 1798448400,
-        "league": "CIS Battle 5",
-        "format": "Bo3",
-        "source": "Liquipedia",
-        "slug": "dota-1798448400-Legends Gaming-ggsel"
-      },
       {
         "home": "MODUS",
         "away": "Monaspa",
