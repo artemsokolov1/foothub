@@ -22,7 +22,7 @@
             1.62
           ],
           "book": "DraftKings",
-          "checked": 1798449601
+          "checked": 1798457337
         },
         "kickoffEpoch": 1798480800,
         "page": "/football/28-12-2026-maritimo-braga",
@@ -39,11 +39,11 @@
         "line1x2": {
           "values": [
             2.05,
-            3.3,
-            3.8
+            3.25,
+            3.75
           ],
           "book": "DraftKings",
-          "checked": 1798449601
+          "checked": 1798457337
         },
         "kickoffEpoch": 1798483500,
         "page": "/football/28-12-2026-gil-vicente-arouca",
@@ -64,7 +64,7 @@
             21.0
           ],
           "book": "DraftKings",
-          "checked": 1798449601
+          "checked": 1798457337
         },
         "kickoffEpoch": 1798490700
       }
@@ -79,23 +79,6 @@
     "parlays": [],
     "matches": [
       {
-        "home": "Адмирал",
-        "away": "Сочи",
-        "league": "КХЛ",
-        "game": "Хоккей",
-        "kickoff": "12:30",
-        "line1x2": {
-          "values": [
-            1.8,
-            4.3,
-            3.8
-          ],
-          "book": "Фонбет",
-          "checked": 1798449605
-        },
-        "kickoffEpoch": 1798450200
-      },
-      {
         "home": "Салават Юлаев",
         "away": "Металлург Мг",
         "league": "КХЛ",
@@ -107,8 +90,8 @@
             4.15,
             2.2
           ],
-          "book": "Winline",
-          "checked": 1798449606
+          "book": "Фонбет",
+          "checked": 1798457340
         },
         "kickoffEpoch": 1798466400
       },
@@ -120,12 +103,12 @@
         "kickoff": "19:00",
         "line1x2": {
           "values": [
-            1.3,
-            6.0,
-            9.0
+            1.32,
+            5.7,
+            8.5
           ],
           "book": "Winline",
-          "checked": 1798449608
+          "checked": 1798457341
         },
         "kickoffEpoch": 1798473600
       },
@@ -137,12 +120,12 @@
         "kickoff": "19:30",
         "line1x2": {
           "values": [
-            2.05,
+            2.08,
             4.1,
-            3.1
+            3.0
           ],
-          "book": "Фонбет",
-          "checked": 1798449608
+          "book": "Бетсити",
+          "checked": 1798457344
         },
         "kickoffEpoch": 1798475400
       },
@@ -159,7 +142,7 @@
             3.1
           ],
           "book": "Фонбет",
-          "checked": 1798449610
+          "checked": 1798457345
         },
         "kickoffEpoch": 1798475400
       },
