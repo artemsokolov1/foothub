@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "football": {
-    "date": "2026-12-27",
+    "date": "2026-12-28",
     "kind": "football",
     "slug": "",
     "source": "api-football",
@@ -9,93 +9,69 @@
     "parlays": [],
     "matches": [
       {
-        "home": "Ковентри Сити",
-        "away": "Челси",
-        "kickoff": "17:00",
-        "league": "Английская Премьер-лига",
+        "home": "Маритиму",
+        "away": "Брага",
+        "kickoff": "21:00",
+        "league": "Примейра-лига",
         "game": "Футбол",
-        "slug": "27-12-2026-coventry-city-chelsea",
+        "slug": "28-12-2026-maritimo-braga",
         "line1x2": {
           "values": [
-            4.8,
-            4.1,
+            4.9,
+            3.85,
             1.69
           ],
           "book": "DraftKings",
-          "checked": 1798374002
+          "checked": 1798439337
         },
-        "kickoffEpoch": 1798380000,
-        "page": "/football/27-12-2026-coventry-city-chelsea",
-        "pick": "Челси победит",
+        "kickoffEpoch": 1798480800,
+        "page": "/football/28-12-2026-maritimo-braga",
+        "pick": "Брага победит",
         "odd": 1.69
       },
       {
-        "home": "Санта-Клара",
-        "away": "Эштрела",
-        "kickoff": "18:30",
+        "home": "Gil Vicente",
+        "away": "Арока",
+        "kickoff": "21:45",
         "league": "Примейра-лига",
         "game": "Футбол",
-        "slug": "27-12-2026-santa-clara-estrela",
+        "slug": "28-12-2026-gil-vicente-arouca",
         "line1x2": {
           "values": [
-            1.95,
-            3.4,
-            4.0
+            2.1,
+            3.25,
+            3.65
           ],
           "book": "DraftKings",
-          "checked": 1798374002
+          "checked": 1798439337
         },
-        "kickoffEpoch": 1798385400,
-        "page": "/football/27-12-2026-santa-clara-estrela",
-        "pick": "тотал больше 2.5",
-        "odd": 2.05
-      },
-      {
-        "home": "Манчестер Юнайтед",
-        "away": "Ноттингем Форест",
-        "kickoff": "19:30",
-        "league": "Английская Премьер-лига",
-        "game": "Футбол",
-        "slug": "27-12-2026-manchester-united-nottingham-forest",
-        "line1x2": {
-          "values": [
-            2.05,
-            3.65,
-            3.45
-          ],
-          "book": "DraftKings",
-          "checked": 1798374002
-        },
-        "kickoffEpoch": 1798389000,
-        "page": "/football/27-12-2026-manchester-united-nottingham-forest",
+        "kickoffEpoch": 1798483500,
+        "page": "/football/28-12-2026-gil-vicente-arouca",
         "pick": "тотал меньше 2.5",
-        "odd": 2.25
+        "odd": 1.69
       },
       {
-        "home": "Кристал Пэлас",
-        "away": "Арсенал",
-        "kickoff": "22:00",
-        "league": "Английская Премьер-лига",
+        "home": "Порту",
+        "away": "C.D. Nacional",
+        "kickoff": "23:45",
+        "league": "Примейра-лига",
         "game": "Футбол",
-        "slug": "27-12-2026-crystal-palace-arsenal",
+        "slug": "28-12-2026-fc-porto-c-d-nacional",
         "line1x2": {
           "values": [
-            8.0,
-            4.9,
-            1.39
+            1.1,
+            10.5,
+            20.0
           ],
           "book": "DraftKings",
-          "checked": 1798374002
+          "checked": 1798439337
         },
-        "kickoffEpoch": 1798398000,
-        "page": "/football/27-12-2026-crystal-palace-arsenal",
-        "pick": "тотал больше 2.5",
-        "odd": 1.61
+        "kickoffEpoch": 1798490700
       }
     ]
   },
   "hockey": {
-    "date": "2026-12-27",
+    "date": "2026-12-28",
     "kind": "hockey",
     "slug": "",
     "source": "api-football",
@@ -103,29 +79,114 @@
     "parlays": [],
     "matches": [
       {
-        "home": "СКА",
-        "away": "Шанхай Дрэгонс",
+        "home": "Амур",
+        "away": "Сибирь",
+        "league": "КХЛ",
+        "game": "Хоккей",
+        "kickoff": "12:00",
+        "line1x2": {
+          "values": [
+            2.0,
+            4.0,
+            3.3
+          ],
+          "book": "Фонбет",
+          "checked": 1798439340
+        },
+        "kickoffEpoch": 1798448400
+      },
+      {
+        "home": "Адмирал",
+        "away": "Сочи",
+        "league": "КХЛ",
+        "game": "Хоккей",
+        "kickoff": "12:30",
+        "line1x2": {
+          "values": [
+            2.0,
+            4.3,
+            3.15
+          ],
+          "book": "Фонбет",
+          "checked": 1798439341
+        },
+        "kickoffEpoch": 1798450200
+      },
+      {
+        "home": "Салават Юлаев",
+        "away": "Металлург Мг",
         "league": "КХЛ",
         "game": "Хоккей",
         "kickoff": "17:00",
         "line1x2": {
           "values": [
-            1.7,
-            4.4,
-            4.7
+            2.8,
+            4.2,
+            2.18
           ],
-          "book": "Winline",
-          "checked": 1798374004
+          "book": "Фонбет",
+          "checked": 1798439342
         },
-        "kickoffEpoch": 1798380000
+        "kickoffEpoch": 1798466400
       },
       {
-        "home": "Чикаго",
-        "away": "Филадельфия",
-        "kickoff": "23:00",
+        "home": "Локомотив",
+        "away": "Лада",
+        "league": "КХЛ",
+        "game": "Хоккей",
+        "kickoff": "19:00",
+        "line1x2": {
+          "values": [
+            1.3,
+            6.1,
+            9.0
+          ],
+          "book": "Winline",
+          "checked": 1798439344
+        },
+        "kickoffEpoch": 1798473600
+      },
+      {
+        "home": "Динамо Минск",
+        "away": "Северсталь",
+        "league": "КХЛ",
+        "game": "Хоккей",
+        "kickoff": "19:30",
+        "line1x2": {
+          "values": [
+            2.1,
+            4.1,
+            3.0
+          ],
+          "book": "Фонбет",
+          "checked": 1798439345
+        },
+        "kickoffEpoch": 1798475400
+      },
+      {
+        "home": "Торпедо",
+        "away": "Ак Барс",
+        "league": "КХЛ",
+        "game": "Хоккей",
+        "kickoff": "19:30",
+        "line1x2": {
+          "values": [
+            2.15,
+            4.2,
+            3.1
+          ],
+          "book": "Winline",
+          "checked": 1798439346
+        },
+        "kickoffEpoch": 1798475400
+      },
+      {
+        "home": "Миннесота",
+        "away": "Вегас",
+        "kickoff": "22:00",
         "league": "НХЛ",
         "game": "Хоккей",
-        "slug": "27-12-2026-chikago-filadelfiya"
+        "slug": "28-12-2026-minnesota-vegas"
       }
     ]
   },
