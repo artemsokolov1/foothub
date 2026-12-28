@@ -48,16 +48,6 @@
       "radiant": "Yellow Submarine",
       "dire": "Zero Tenacity",
       "kind": "dota2"
-    },
-    {
-      "match_id": "cs2-1798434000-Lynn Vision Gaming-Wept Xyloid Melancholy",
-      "start_time": 1798434000,
-      "home": "Lynn Vision Gaming",
-      "away": "Wept Xyloid Melancholy",
-      "league": "VOID Masters 2026",
-      "format": "Bo3",
-      "source": "Liquipedia",
-      "kind": "csgo"
     }
   ]
 }

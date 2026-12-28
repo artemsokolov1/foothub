@@ -138,17 +138,6 @@
     "parlays": [],
     "matches": [
       {
-        "home": "Lynn Vision Gaming",
-        "away": "Wept Xyloid Melancholy",
-        "game": "CS2",
-        "kickoff": "08:00",
-        "startTime": 1798434000,
-        "league": "VOID Masters 2026",
-        "format": "Bo3",
-        "source": "Liquipedia",
-        "slug": "cs2-1798434000-Lynn Vision Gaming-Wept Xyloid Melancholy"
-      },
-      {
         "home": "Legends Gaming",
         "away": "ggsel",
         "game": "Dota 2",
