@@ -1,14 +1,6 @@
 {
   "football": [
     {
-      "startTime": 1798480800,
-      "kickoff": "21:00",
-      "home": "CS Marítimo",
-      "away": "Sporting Clube de Braga",
-      "league": "Примейра-лига",
-      "game": "Футбол"
-    },
-    {
       "startTime": 1798483500,
       "kickoff": "21:45",
       "home": "Gil Vicente",
@@ -35,16 +27,16 @@
     {
       "startTime": 1798572600,
       "kickoff": "22:30",
-      "home": "Тоттенхэм",
-      "away": "Брайтон",
+      "home": "Халл Сити",
+      "away": "Лидс",
       "league": "АПЛ",
       "game": "Футбол"
     },
     {
       "startTime": 1798572600,
       "kickoff": "22:30",
-      "home": "Халл Сити",
-      "away": "Лидс",
+      "home": "Тоттенхэм",
+      "away": "Брайтон",
       "league": "АПЛ",
       "game": "Футбол"
     },
@@ -62,6 +54,14 @@
       "home": "Sport Lisboa e Benfica",
       "away": "Sporting Clube de Portugal",
       "league": "Примейра-лига",
+      "game": "Футбол"
+    },
+    {
+      "startTime": 1798659000,
+      "kickoff": "22:30",
+      "home": "Фулхэм",
+      "away": "Арсенал",
+      "league": "АПЛ",
       "game": "Футбол"
     },
     {
@@ -97,10 +97,10 @@
       "game": "Футбол"
     },
     {
-      "startTime": 1798659000,
-      "kickoff": "22:30",
-      "home": "Фулхэм",
-      "away": "Арсенал",
+      "startTime": 1798661700,
+      "kickoff": "23:15",
+      "home": "Астон Вилла",
+      "away": "Ливерпуль",
       "league": "АПЛ",
       "game": "Футбол"
     },
@@ -119,72 +119,10 @@
       "away": "Челси",
       "league": "АПЛ",
       "game": "Футбол"
-    },
-    {
-      "startTime": 1798661700,
-      "kickoff": "23:15",
-      "home": "Астон Вилла",
-      "away": "Ливерпуль",
-      "league": "АПЛ",
-      "game": "Футбол"
     }
   ],
   "footballDate": "2026-12-28",
   "hockey": [
-    {
-      "startTime": 1798473600,
-      "kickoff": "19:00",
-      "home": "Локомотив",
-      "away": "Лада",
-      "league": "КХЛ",
-      "game": "Хоккей",
-      "line1x2": {
-        "values": [
-          1.32,
-          5.7,
-          8.5
-        ],
-        "book": "Winline",
-        "checked": 1798470487
-      },
-      "source": "sports"
-    },
-    {
-      "startTime": 1798475400,
-      "kickoff": "19:30",
-      "home": "Динамо Минск",
-      "away": "Северсталь",
-      "league": "КХЛ",
-      "game": "Хоккей",
-      "line1x2": {
-        "values": [
-          1.97,
-          4.15,
-          3.3
-        ],
-        "book": "Фонбет",
-        "checked": 1798470489
-      },
-      "source": "sports"
-    },
-    {
-      "startTime": 1798475400,
-      "kickoff": "19:30",
-      "home": "Торпедо",
-      "away": "Ак Барс",
-      "league": "КХЛ",
-      "game": "Хоккей",
-      "line1x2": {
-        "values": [
-          2.16,
-          4.2,
-          3.0
-        ],
-        "book": "Бетсити",
-        "checked": 1798470490
-      },
-      "source": "sports"
-    },
     {
       "startTime": 1798484400,
       "kickoff": "22:00",
