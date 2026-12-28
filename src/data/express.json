@@ -165,17 +165,6 @@
     "parlays": [],
     "matches": [
       {
-        "home": "Natus Vincere",
-        "away": "LEGION",
-        "game": "Dota 2",
-        "kickoff": "19:00",
-        "startTime": 1798473600,
-        "league": "EPL Masters IV",
-        "format": "Bo5",
-        "source": "Liquipedia",
-        "slug": "dota-1798473600-Natus Vincere-LEGION"
-      },
-      {
         "home": "Yellow Submarine",
         "away": "Zero Tenacity",
         "game": "Dota 2",

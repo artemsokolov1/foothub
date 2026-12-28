@@ -2,18 +2,6 @@
   "date": "2026-12-28",
   "items": [
     {
-      "match_id": "dota-1798473600-Natus Vincere-LEGION",
-      "start_time": 1798473600,
-      "home": "Natus Vincere",
-      "away": "LEGION",
-      "league": "EPL Masters IV",
-      "format": "Bo5",
-      "source": "Liquipedia",
-      "radiant": "Natus Vincere",
-      "dire": "LEGION",
-      "kind": "dota2"
-    },
-    {
       "match_id": "dota-1798480800-Yellow Submarine-Zero Tenacity",
       "start_time": 1798480800,
       "home": "Yellow Submarine",
