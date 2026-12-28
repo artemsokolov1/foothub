@@ -2,18 +2,6 @@
   "date": "2026-12-28",
   "items": [
     {
-      "match_id": "dota-1798480800-Yellow Submarine-Zero Tenacity",
-      "start_time": 1798480800,
-      "home": "Yellow Submarine",
-      "away": "Zero Tenacity",
-      "league": "CIS Battle 5",
-      "format": "Bo3",
-      "source": "Liquipedia",
-      "radiant": "Yellow Submarine",
-      "dire": "Zero Tenacity",
-      "kind": "dota2"
-    },
-    {
       "match_id": "cs2-1798513200-5star eSports-Lynn Vision Gaming",
       "start_time": 1798513200,
       "home": "5star eSports",

@@ -165,17 +165,6 @@
     "parlays": [],
     "matches": [
       {
-        "home": "Yellow Submarine",
-        "away": "Zero Tenacity",
-        "game": "Dota 2",
-        "kickoff": "21:00",
-        "startTime": 1798480800,
-        "league": "CIS Battle 5",
-        "format": "Bo3",
-        "source": "Liquipedia",
-        "slug": "dota-1798480800-Yellow Submarine-Zero Tenacity"
-      },
-      {
         "home": "5star eSports",
         "away": "Lynn Vision Gaming",
         "game": "CS2",
