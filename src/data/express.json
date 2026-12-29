@@ -22,7 +22,7 @@
             2.55
           ],
           "book": "DraftKings",
-          "checked": 1798543468
+          "checked": 1798546802
         },
         "kickoffEpoch": 1798569900,
         "page": "/football/29-12-2026-casa-pia-fc-famalicao",
@@ -43,7 +43,7 @@
             1.8
           ],
           "book": "DraftKings",
-          "checked": 1798543468
+          "checked": 1798546802
         },
         "kickoffEpoch": 1798572600,
         "page": "/football/29-12-2026-hull-city-leeds-united",
@@ -64,7 +64,7 @@
             2.25
           ],
           "book": "DraftKings",
-          "checked": 1798543468
+          "checked": 1798546802
         },
         "kickoffEpoch": 1798572600,
         "page": "/football/29-12-2026-tottenham-hotspur-brighton-hove-albion",
@@ -80,17 +80,17 @@
         "slug": "29-12-2026-everton-manchester-city",
         "line1x2": {
           "values": [
-            5.0,
+            5.25,
             4.3,
             1.61
           ],
           "book": "DraftKings",
-          "checked": 1798543468
+          "checked": 1798546802
         },
         "kickoffEpoch": 1798575300,
         "page": "/football/29-12-2026-everton-manchester-city",
         "pick": "тотал больше 2.5",
-        "odd": 1.59
+        "odd": 1.57
       },
       {
         "home": "Бенфика",
@@ -106,7 +106,7 @@
             4.8
           ],
           "book": "DraftKings",
-          "checked": 1798543468
+          "checked": 1798546802
         },
         "kickoffEpoch": 1798577100,
         "page": "/football/29-12-2026-benfica-sporting-cp",
@@ -132,17 +132,6 @@
     "source_url": "",
     "parlays": [],
     "matches": [
-      {
-        "home": "Zero Tenacity",
-        "away": "Legends Gaming",
-        "game": "Dota 2",
-        "kickoff": "15:00",
-        "startTime": 1798545600,
-        "league": "CIS Battle 5",
-        "format": "Bo3",
-        "source": "Liquipedia",
-        "slug": "dota-1798545600-Zero Tenacity-Legends Gaming"
-      },
       {
         "home": "Lynn Vision Gaming",
         "away": "Wept Xyloid Melancholy",
