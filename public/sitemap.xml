@@ -646,36 +646,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/28-11-2026-elche-cf-atl-tico-madrid/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://foothub.ru/football/28-11-2026-ipswich-town-aston-villa/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://foothub.ru/football/28-11-2026-leeds-united-coventry-city/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://foothub.ru/football/28-11-2026-m-laga-athletic-bilbao/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://foothub.ru/football/28-11-2026-manchester-united-brentford/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://foothub.ru/football/28-11-2026-torino-lazio/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://foothub.ru/football/28-12-2026-gil-vicente-arouca/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -717,6 +687,31 @@
   </url>
   <url>
     <loc>https://foothub.ru/football/29-11-2026-tsg-hoffenheim-augsburg/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://foothub.ru/football/29-12-2026-benfica-sporting-cp/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://foothub.ru/football/29-12-2026-casa-pia-fc-famalicao/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://foothub.ru/football/29-12-2026-everton-manchester-city/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://foothub.ru/football/29-12-2026-hull-city-leeds-united/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://foothub.ru/football/29-12-2026-tottenham-hotspur-brighton-hove-albion/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
