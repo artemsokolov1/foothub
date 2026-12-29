@@ -12,16 +12,6 @@
       "radiant": "Zero Tenacity",
       "dire": "Legends Gaming",
       "kind": "dota2"
-    },
-    {
-      "match_id": "cs2-1798513200-5star eSports-Lynn Vision Gaming",
-      "start_time": 1798513200,
-      "home": "5star eSports",
-      "away": "Lynn Vision Gaming",
-      "league": "VOID Masters 2026",
-      "format": "Bo3",
-      "source": "Liquipedia",
-      "kind": "csgo"
     }
   ]
 }
