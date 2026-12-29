@@ -22,12 +22,12 @@
             2.55
           ],
           "book": "DraftKings",
-          "checked": 1798525288
+          "checked": 1798536001
         },
         "kickoffEpoch": 1798569900,
         "page": "/football/29-12-2026-casa-pia-fc-famalicao",
         "pick": "тотал меньше 2.5",
-        "odd": 1.71
+        "odd": 1.69
       },
       {
         "home": "Халл Сити",
@@ -38,17 +38,17 @@
         "slug": "29-12-2026-hull-city-leeds-united",
         "line1x2": {
           "values": [
-            4.5,
-            3.55,
-            1.83
+            4.8,
+            3.6,
+            1.77
           ],
           "book": "DraftKings",
-          "checked": 1798525288
+          "checked": 1798536001
         },
         "kickoffEpoch": 1798572600,
         "page": "/football/29-12-2026-hull-city-leeds-united",
         "pick": "Лидс победит",
-        "odd": 1.83
+        "odd": 1.77
       },
       {
         "home": "Тоттенхэм",
@@ -59,17 +59,17 @@
         "slug": "29-12-2026-tottenham-hotspur-brighton-hove-albion",
         "line1x2": {
           "values": [
-            3.15,
-            3.4,
-            2.3
+            3.2,
+            3.45,
+            2.25
           ],
           "book": "DraftKings",
-          "checked": 1798525288
+          "checked": 1798536001
         },
         "kickoffEpoch": 1798572600,
         "page": "/football/29-12-2026-tottenham-hotspur-brighton-hove-albion",
         "pick": "тотал больше 2.5",
-        "odd": 1.8
+        "odd": 1.77
       },
       {
         "home": "Эвертон",
@@ -80,12 +80,12 @@
         "slug": "29-12-2026-everton-manchester-city",
         "line1x2": {
           "values": [
-            5.25,
+            5.0,
             4.3,
             1.61
           ],
           "book": "DraftKings",
-          "checked": 1798525288
+          "checked": 1798536001
         },
         "kickoffEpoch": 1798575300,
         "page": "/football/29-12-2026-everton-manchester-city",
@@ -101,17 +101,17 @@
         "slug": "29-12-2026-benfica-sporting-cp",
         "line1x2": {
           "values": [
-            1.59,
-            4.3,
-            5.0
+            1.74,
+            3.9,
+            4.5
           ],
           "book": "DraftKings",
-          "checked": 1798525288
+          "checked": 1798536001
         },
         "kickoffEpoch": 1798577100,
         "page": "/football/29-12-2026-benfica-sporting-cp",
         "pick": "Бенфика победит",
-        "odd": 1.59
+        "odd": 1.74
       }
     ]
   },
