@@ -1,50 +1,18 @@
 {
   "football": [
     {
-      "startTime": 1798569900,
-      "kickoff": "21:45",
-      "home": "Casa Pia AC",
-      "away": "Famalicão",
-      "league": "Примейра-лига",
-      "game": "Футбол"
-    },
-    {
-      "startTime": 1798572600,
+      "startTime": 1798659000,
       "kickoff": "22:30",
-      "home": "Халл Сити",
-      "away": "Лидс",
+      "home": "Coventry City",
+      "away": "Брентфорд",
       "league": "АПЛ",
-      "game": "Футбол"
-    },
-    {
-      "startTime": 1798572600,
-      "kickoff": "22:30",
-      "home": "Тоттенхэм",
-      "away": "Брайтон",
-      "league": "АПЛ",
-      "game": "Футбол"
-    },
-    {
-      "startTime": 1798575300,
-      "kickoff": "23:15",
-      "home": "Эвертон",
-      "away": "Манчестер Сити",
-      "league": "АПЛ",
-      "game": "Футбол"
-    },
-    {
-      "startTime": 1798577100,
-      "kickoff": "23:45",
-      "home": "Sport Lisboa e Benfica",
-      "away": "Sporting Clube de Portugal",
-      "league": "Примейра-лига",
       "game": "Футбол"
     },
     {
       "startTime": 1798659000,
       "kickoff": "22:30",
-      "home": "Фулхэм",
-      "away": "Арсенал",
+      "home": "Ньюкасл",
+      "away": "Nottingham Forest",
       "league": "АПЛ",
       "game": "Футбол"
     },
@@ -67,17 +35,17 @@
     {
       "startTime": 1798659000,
       "kickoff": "22:30",
-      "home": "Coventry City",
-      "away": "Брентфорд",
+      "home": "Фулхэм",
+      "away": "Арсенал",
       "league": "АПЛ",
       "game": "Футбол"
     },
     {
-      "startTime": 1798659000,
-      "kickoff": "22:30",
-      "home": "Ньюкасл",
-      "away": "Nottingham Forest",
-      "league": "АПЛ",
+      "startTime": 1798661700,
+      "kickoff": "23:15",
+      "home": "GD Estoril Praia",
+      "away": "Alverca",
+      "league": "Примейра-лига",
       "game": "Футбол"
     },
     {
@@ -97,23 +65,191 @@
       "game": "Футбол"
     },
     {
-      "startTime": 1798661700,
-      "kickoff": "23:15",
-      "home": "GD Estoril Praia",
-      "away": "Alverca",
-      "league": "Примейра-лига",
-      "game": "Футбол"
-    },
-    {
       "startTime": 1798833600,
       "kickoff": "23:00",
       "home": "Лидс",
       "away": "Эвертон",
       "league": "АПЛ",
       "game": "Футбол"
+    },
+    {
+      "startTime": 1798889400,
+      "kickoff": "14:30",
+      "home": "Кальяри",
+      "away": "Дженоа",
+      "league": "Серия А",
+      "game": "Футбол"
+    },
+    {
+      "startTime": 1798893000,
+      "kickoff": "15:30",
+      "home": "Брайтон",
+      "away": "Манчестер Юнайтед",
+      "league": "АПЛ",
+      "game": "Футбол"
+    },
+    {
+      "startTime": 1798894800,
+      "kickoff": "16:00",
+      "home": "Rayo Vallecano de Madrid",
+      "away": "Club Atlético de Madrid",
+      "league": "Ла Лига",
+      "game": "Футбол"
+    },
+    {
+      "startTime": 1798898400,
+      "kickoff": "17:00",
+      "home": "Торино",
+      "away": "Venezia",
+      "league": "Серия А",
+      "game": "Футбол"
+    },
+    {
+      "startTime": 1798898400,
+      "kickoff": "17:00",
+      "home": "Фиорентина",
+      "away": "Лацио",
+      "league": "Серия А",
+      "game": "Футбол"
+    },
+    {
+      "startTime": 1798902000,
+      "kickoff": "18:00",
+      "home": "Брентфорд",
+      "away": "Crystal Palace",
+      "league": "АПЛ",
+      "game": "Футбол"
+    },
+    {
+      "startTime": 1798902000,
+      "kickoff": "18:00",
+      "home": "Арсенал",
+      "away": "Ипсвич Таун",
+      "league": "АПЛ",
+      "game": "Футбол"
+    },
+    {
+      "startTime": 1798902000,
+      "kickoff": "18:00",
+      "home": "Ливерпуль",
+      "away": "Coventry City",
+      "league": "АПЛ",
+      "game": "Футбол"
+    },
+    {
+      "startTime": 1798902000,
+      "kickoff": "18:00",
+      "home": "Nottingham Forest",
+      "away": "Фулхэм",
+      "league": "АПЛ",
+      "game": "Футбол"
+    },
+    {
+      "startTime": 1798902000,
+      "kickoff": "18:00",
+      "home": "Сандерленд",
+      "away": "Халл Сити",
+      "league": "АПЛ",
+      "game": "Футбол"
+    },
+    {
+      "startTime": 1798902900,
+      "kickoff": "18:15",
+      "home": "Levante UD",
+      "away": "Valencia CF",
+      "league": "Ла Лига",
+      "game": "Футбол"
+    },
+    {
+      "startTime": 1798905600,
+      "kickoff": "19:00",
+      "home": "Stade Brestois 29",
+      "away": "Olympique de Marseille",
+      "league": "Лига 1",
+      "game": "Футбол"
+    },
+    {
+      "startTime": 1798909200,
+      "kickoff": "20:00",
+      "home": "Рома",
+      "away": "Frosinone Calcio",
+      "league": "Серия А",
+      "game": "Футбол"
+    },
+    {
+      "startTime": 1798911000,
+      "kickoff": "20:30",
+      "home": "Real Sociedad de Fútbol",
+      "away": "CA Osasuna",
+      "league": "Ла Лига",
+      "game": "Футбол"
+    },
+    {
+      "startTime": 1798911000,
+      "kickoff": "20:30",
+      "home": "Борнмут",
+      "away": "Астон Вилла",
+      "league": "АПЛ",
+      "game": "Футбол"
+    },
+    {
+      "startTime": 1798919100,
+      "kickoff": "22:45",
+      "home": "Монца",
+      "away": "Милан",
+      "league": "Серия А",
+      "game": "Футбол"
+    },
+    {
+      "startTime": 1798920000,
+      "kickoff": "23:00",
+      "home": "ES Troyes AC",
+      "away": "Stade Rennais FC 1901",
+      "league": "Лига 1",
+      "game": "Футбол"
+    },
+    {
+      "startTime": 1798920000,
+      "kickoff": "23:00",
+      "home": "AS Monaco",
+      "away": "OGC Nice",
+      "league": "Лига 1",
+      "game": "Футбол"
+    },
+    {
+      "startTime": 1798920000,
+      "kickoff": "23:00",
+      "home": "Toulouse",
+      "away": "Angers SCO",
+      "league": "Лига 1",
+      "game": "Футбол"
+    },
+    {
+      "startTime": 1798920000,
+      "kickoff": "23:00",
+      "home": "RCD Espanyol de Barcelona",
+      "away": "Барселона",
+      "league": "Ла Лига",
+      "game": "Футбол"
+    },
+    {
+      "startTime": 1798920000,
+      "kickoff": "23:00",
+      "home": "Lorient",
+      "away": "AJ Auxerre",
+      "league": "Лига 1",
+      "game": "Футбол"
+    },
+    {
+      "startTime": 1798921800,
+      "kickoff": "23:30",
+      "home": "Sporting Clube de Portugal",
+      "away": "CD Santa Clara",
+      "league": "Примейра-лига",
+      "game": "Футбол"
     }
   ],
-  "footballDate": "2026-12-29",
+  "footballDate": "2026-12-30",
   "hockey": [
     {
       "startTime": 1798588800,
@@ -202,6 +338,114 @@
       "away": "Торонто",
       "league": "НХЛ",
       "game": "Хоккей"
+    },
+    {
+      "startTime": 1798621200,
+      "kickoff": "12:00",
+      "home": "Амур",
+      "away": "Сочи",
+      "league": "КХЛ",
+      "game": "Хоккей",
+      "line1x2": {
+        "values": [
+          1.6,
+          4.5,
+          4.7
+        ],
+        "book": "Фонбет",
+        "checked": 1798578484
+      },
+      "source": "sports"
+    },
+    {
+      "startTime": 1798623000,
+      "kickoff": "12:30",
+      "home": "Адмирал",
+      "away": "Сибирь",
+      "league": "КХЛ",
+      "game": "Хоккей",
+      "line1x2": {
+        "values": [
+          2.6,
+          4.15,
+          2.3
+        ],
+        "book": "Фонбет",
+        "checked": 1798578485
+      },
+      "source": "sports"
+    },
+    {
+      "startTime": 1798639200,
+      "kickoff": "17:00",
+      "home": "Автомобилист",
+      "away": "Металлург Мг",
+      "league": "КХЛ",
+      "game": "Хоккей",
+      "line1x2": {
+        "values": [
+          2.55,
+          4.2,
+          2.35
+        ],
+        "book": "Фонбет",
+        "checked": 1798578485
+      },
+      "source": "sports"
+    },
+    {
+      "startTime": 1798648200,
+      "kickoff": "19:30",
+      "home": "Динамо Минск",
+      "away": "Лада",
+      "league": "КХЛ",
+      "game": "Хоккей",
+      "line1x2": {
+        "values": [
+          5.2,
+          5.0,
+          1.4
+        ],
+        "book": "Бетсити",
+        "checked": 1798578488
+      },
+      "source": "sports"
+    },
+    {
+      "startTime": 1798648200,
+      "kickoff": "19:30",
+      "home": "Локомотив",
+      "away": "Ак Барс",
+      "league": "КХЛ",
+      "game": "Хоккей",
+      "line1x2": {
+        "values": [
+          1.88,
+          4.15,
+          3.85
+        ],
+        "book": "Фонбет",
+        "checked": 1798578489
+      },
+      "source": "sports"
+    },
+    {
+      "startTime": 1798648200,
+      "kickoff": "19:30",
+      "home": "Торпедо",
+      "away": "Северсталь",
+      "league": "КХЛ",
+      "game": "Хоккей",
+      "line1x2": {
+        "values": [
+          2.1,
+          4.3,
+          2.9
+        ],
+        "book": "Фонбет",
+        "checked": 1798578490
+      },
+      "source": "sports"
     },
     {
       "startTime": 1798664400,
@@ -322,7 +566,47 @@
       "away": "Бостон",
       "league": "НХЛ",
       "game": "Хоккей"
+    },
+    {
+      "startTime": 1798837200,
+      "kickoff": "00:00",
+      "home": "Анахайм",
+      "away": "Нью-Джерси",
+      "league": "НХЛ",
+      "game": "Хоккей"
+    },
+    {
+      "startTime": 1798837200,
+      "kickoff": "00:00",
+      "home": "Сан-Хосе",
+      "away": "Филадельфия",
+      "league": "НХЛ",
+      "game": "Хоккей"
+    },
+    {
+      "startTime": 1798844400,
+      "kickoff": "02:00",
+      "home": "Питтсбург",
+      "away": "Миннесота",
+      "league": "НХЛ",
+      "game": "Хоккей"
+    },
+    {
+      "startTime": 1798912800,
+      "kickoff": "21:00",
+      "home": "Флорида",
+      "away": "Монреаль",
+      "league": "НХЛ",
+      "game": "Хоккей"
+    },
+    {
+      "startTime": 1798921800,
+      "kickoff": "23:30",
+      "home": "Детройт",
+      "away": "Эдмонтон",
+      "league": "НХЛ",
+      "game": "Хоккей"
     }
   ],
-  "hockeyDate": "2026-12-29"
+  "hockeyDate": "2026-12-30"
 }
