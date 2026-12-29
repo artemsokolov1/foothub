@@ -43,6 +43,14 @@
     {
       "startTime": 1798659000,
       "kickoff": "22:30",
+      "home": "Ньюкасл",
+      "away": "Nottingham Forest",
+      "league": "АПЛ",
+      "game": "Футбол"
+    },
+    {
+      "startTime": 1798659000,
+      "kickoff": "22:30",
       "home": "Crystal Palace",
       "away": "Борнмут",
       "league": "АПЛ",
@@ -61,14 +69,6 @@
       "kickoff": "22:30",
       "home": "Coventry City",
       "away": "Брентфорд",
-      "league": "АПЛ",
-      "game": "Футбол"
-    },
-    {
-      "startTime": 1798659000,
-      "kickoff": "22:30",
-      "home": "Ньюкасл",
-      "away": "Nottingham Forest",
       "league": "АПЛ",
       "game": "Футбол"
     },
@@ -116,14 +116,6 @@
   "footballDate": "2026-12-29",
   "hockey": [
     {
-      "startTime": 1798511400,
-      "kickoff": "05:30",
-      "home": "Ванкувер",
-      "away": "Лос-Анджелес",
-      "league": "НХЛ",
-      "game": "Хоккей"
-    },
-    {
       "startTime": 1798551000,
       "kickoff": "16:30",
       "home": "Авангард",
@@ -137,7 +129,7 @@
           4.6
         ],
         "book": "Фонбет",
-        "checked": 1798502889
+        "checked": 1798513684
       },
       "source": "sports"
     },
@@ -155,7 +147,7 @@
           2.15
         ],
         "book": "Фонбет",
-        "checked": 1798502891
+        "checked": 1798513687
       },
       "source": "sports"
     },
@@ -173,7 +165,7 @@
           4.2
         ],
         "book": "Winline",
-        "checked": 1798502893
+        "checked": 1798513689
       },
       "source": "sports"
     },
@@ -191,7 +183,7 @@
           3.95
         ],
         "book": "Фонбет",
-        "checked": 1798502893
+        "checked": 1798513690
       },
       "source": "sports"
     },
