@@ -11,16 +11,16 @@
     {
       "startTime": 1798572600,
       "kickoff": "22:30",
-      "home": "Тоттенхэм",
-      "away": "Брайтон",
+      "home": "Халл Сити",
+      "away": "Лидс",
       "league": "АПЛ",
       "game": "Футбол"
     },
     {
       "startTime": 1798572600,
       "kickoff": "22:30",
-      "home": "Халл Сити",
-      "away": "Лидс",
+      "home": "Тоттенхэм",
+      "away": "Брайтон",
       "league": "АПЛ",
       "game": "Футбол"
     },
@@ -43,8 +43,8 @@
     {
       "startTime": 1798659000,
       "kickoff": "22:30",
-      "home": "Ньюкасл",
-      "away": "Nottingham Forest",
+      "home": "Фулхэм",
+      "away": "Арсенал",
       "league": "АПЛ",
       "game": "Футбол"
     },
@@ -75,17 +75,9 @@
     {
       "startTime": 1798659000,
       "kickoff": "22:30",
-      "home": "Фулхэм",
-      "away": "Арсенал",
+      "home": "Ньюкасл",
+      "away": "Nottingham Forest",
       "league": "АПЛ",
-      "game": "Футбол"
-    },
-    {
-      "startTime": 1798661700,
-      "kickoff": "23:15",
-      "home": "GD Estoril Praia",
-      "away": "Alverca",
-      "league": "Примейра-лига",
       "game": "Футбол"
     },
     {
@@ -102,6 +94,14 @@
       "home": "Астон Вилла",
       "away": "Ливерпуль",
       "league": "АПЛ",
+      "game": "Футбол"
+    },
+    {
+      "startTime": 1798661700,
+      "kickoff": "23:15",
+      "home": "GD Estoril Praia",
+      "away": "Alverca",
+      "league": "Примейра-лига",
       "game": "Футбол"
     },
     {
@@ -128,8 +128,8 @@
           4.4,
           4.6
         ],
-        "book": "Фонбет",
-        "checked": 1798513684
+        "book": "Бетсити",
+        "checked": 1798524488
       },
       "source": "sports"
     },
@@ -142,12 +142,12 @@
       "game": "Хоккей",
       "line1x2": {
         "values": [
-          2.85,
+          2.8,
           4.2,
-          2.15
+          2.17
         ],
-        "book": "Фонбет",
-        "checked": 1798513687
+        "book": "Бетсити",
+        "checked": 1798524490
       },
       "source": "sports"
     },
@@ -165,7 +165,7 @@
           4.2
         ],
         "book": "Winline",
-        "checked": 1798513689
+        "checked": 1798524492
       },
       "source": "sports"
     },
@@ -182,8 +182,8 @@
           4.3,
           3.95
         ],
-        "book": "Фонбет",
-        "checked": 1798513690
+        "book": "Winline",
+        "checked": 1798524493
       },
       "source": "sports"
     },
