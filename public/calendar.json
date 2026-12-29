@@ -11,16 +11,16 @@
     {
       "startTime": 1798572600,
       "kickoff": "22:30",
-      "home": "Халл Сити",
-      "away": "Лидс",
+      "home": "Тоттенхэм",
+      "away": "Брайтон",
       "league": "АПЛ",
       "game": "Футбол"
     },
     {
       "startTime": 1798572600,
       "kickoff": "22:30",
-      "home": "Тоттенхэм",
-      "away": "Брайтон",
+      "home": "Халл Сити",
+      "away": "Лидс",
       "league": "АПЛ",
       "game": "Футбол"
     },
@@ -38,22 +38,6 @@
       "home": "Sport Lisboa e Benfica",
       "away": "Sporting Clube de Portugal",
       "league": "Примейра-лига",
-      "game": "Футбол"
-    },
-    {
-      "startTime": 1798659000,
-      "kickoff": "22:30",
-      "home": "Фулхэм",
-      "away": "Арсенал",
-      "league": "АПЛ",
-      "game": "Футбол"
-    },
-    {
-      "startTime": 1798659000,
-      "kickoff": "22:30",
-      "home": "Ньюкасл",
-      "away": "Nottingham Forest",
-      "league": "АПЛ",
       "game": "Футбол"
     },
     {
@@ -81,6 +65,30 @@
       "game": "Футбол"
     },
     {
+      "startTime": 1798659000,
+      "kickoff": "22:30",
+      "home": "Ньюкасл",
+      "away": "Nottingham Forest",
+      "league": "АПЛ",
+      "game": "Футбол"
+    },
+    {
+      "startTime": 1798659000,
+      "kickoff": "22:30",
+      "home": "Фулхэм",
+      "away": "Арсенал",
+      "league": "АПЛ",
+      "game": "Футбол"
+    },
+    {
+      "startTime": 1798661700,
+      "kickoff": "23:15",
+      "home": "GD Estoril Praia",
+      "away": "Alverca",
+      "league": "Примейра-лига",
+      "game": "Футбол"
+    },
+    {
       "startTime": 1798661700,
       "kickoff": "23:15",
       "home": "Ипсвич Таун",
@@ -97,14 +105,6 @@
       "game": "Футбол"
     },
     {
-      "startTime": 1798661700,
-      "kickoff": "23:15",
-      "home": "GD Estoril Praia",
-      "away": "Alverca",
-      "league": "Примейра-лига",
-      "game": "Футбол"
-    },
-    {
       "startTime": 1798833600,
       "kickoff": "23:00",
       "home": "Лидс",
@@ -115,46 +115,6 @@
   ],
   "footballDate": "2026-12-29",
   "hockey": [
-    {
-      "startTime": 1798502400,
-      "kickoff": "03:00",
-      "home": "Баффало",
-      "away": "Детройт",
-      "league": "НХЛ",
-      "game": "Хоккей"
-    },
-    {
-      "startTime": 1798502400,
-      "kickoff": "03:00",
-      "home": "Флорида",
-      "away": "Нэшвилл",
-      "league": "НХЛ",
-      "game": "Хоккей"
-    },
-    {
-      "startTime": 1798502400,
-      "kickoff": "03:00",
-      "home": "Вашингтон",
-      "away": "Эдмонтон",
-      "league": "НХЛ",
-      "game": "Хоккей"
-    },
-    {
-      "startTime": 1798502400,
-      "kickoff": "03:00",
-      "home": "Каролина",
-      "away": "Тампа-Бэй",
-      "league": "НХЛ",
-      "game": "Хоккей"
-    },
-    {
-      "startTime": 1798502400,
-      "kickoff": "03:00",
-      "home": "Виннипег",
-      "away": "Сан-Хосе",
-      "league": "НХЛ",
-      "game": "Хоккей"
-    },
     {
       "startTime": 1798511400,
       "kickoff": "05:30",
@@ -176,8 +136,8 @@
           4.4,
           4.6
         ],
-        "book": "Winline",
-        "checked": 1798492089
+        "book": "Фонбет",
+        "checked": 1798502889
       },
       "source": "sports"
     },
@@ -195,7 +155,7 @@
           2.15
         ],
         "book": "Фонбет",
-        "checked": 1798492092
+        "checked": 1798502891
       },
       "source": "sports"
     },
@@ -213,7 +173,7 @@
           4.2
         ],
         "book": "Winline",
-        "checked": 1798492094
+        "checked": 1798502893
       },
       "source": "sports"
     },
@@ -231,7 +191,7 @@
           3.95
         ],
         "book": "Фонбет",
-        "checked": 1798492095
+        "checked": 1798502893
       },
       "source": "sports"
     },
