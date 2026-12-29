@@ -22,7 +22,7 @@
             2.55
           ],
           "book": "DraftKings",
-          "checked": 1798536001
+          "checked": 1798543468
         },
         "kickoffEpoch": 1798569900,
         "page": "/football/29-12-2026-casa-pia-fc-famalicao",
@@ -38,17 +38,17 @@
         "slug": "29-12-2026-hull-city-leeds-united",
         "line1x2": {
           "values": [
-            4.8,
+            4.7,
             3.6,
-            1.77
+            1.8
           ],
           "book": "DraftKings",
-          "checked": 1798536001
+          "checked": 1798543468
         },
         "kickoffEpoch": 1798572600,
         "page": "/football/29-12-2026-hull-city-leeds-united",
         "pick": "Лидс победит",
-        "odd": 1.77
+        "odd": 1.8
       },
       {
         "home": "Тоттенхэм",
@@ -59,12 +59,12 @@
         "slug": "29-12-2026-tottenham-hotspur-brighton-hove-albion",
         "line1x2": {
           "values": [
-            3.2,
+            3.15,
             3.45,
             2.25
           ],
           "book": "DraftKings",
-          "checked": 1798536001
+          "checked": 1798543468
         },
         "kickoffEpoch": 1798572600,
         "page": "/football/29-12-2026-tottenham-hotspur-brighton-hove-albion",
@@ -85,7 +85,7 @@
             1.61
           ],
           "book": "DraftKings",
-          "checked": 1798536001
+          "checked": 1798543468
         },
         "kickoffEpoch": 1798575300,
         "page": "/football/29-12-2026-everton-manchester-city",
@@ -101,17 +101,17 @@
         "slug": "29-12-2026-benfica-sporting-cp",
         "line1x2": {
           "values": [
-            1.74,
-            3.9,
-            4.5
+            1.67,
+            4.0,
+            4.8
           ],
           "book": "DraftKings",
-          "checked": 1798536001
+          "checked": 1798543468
         },
         "kickoffEpoch": 1798577100,
         "page": "/football/29-12-2026-benfica-sporting-cp",
         "pick": "Бенфика победит",
-        "odd": 1.74
+        "odd": 1.67
       }
     ]
   },
@@ -142,6 +142,17 @@
         "format": "Bo3",
         "source": "Liquipedia",
         "slug": "dota-1798545600-Zero Tenacity-Legends Gaming"
+      },
+      {
+        "home": "Lynn Vision Gaming",
+        "away": "Wept Xyloid Melancholy",
+        "game": "CS2",
+        "kickoff": "06:00",
+        "startTime": 1798599600,
+        "league": "VOID Masters 2026",
+        "format": "Bo3",
+        "source": "Liquipedia",
+        "slug": "cs2-1798599600-Lynn Vision Gaming-Wept Xyloid Melancholy"
       }
     ]
   }

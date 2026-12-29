@@ -12,6 +12,16 @@
       "radiant": "Zero Tenacity",
       "dire": "Legends Gaming",
       "kind": "dota2"
+    },
+    {
+      "match_id": "cs2-1798599600-Lynn Vision Gaming-Wept Xyloid Melancholy",
+      "start_time": 1798599600,
+      "home": "Lynn Vision Gaming",
+      "away": "Wept Xyloid Melancholy",
+      "league": "VOID Masters 2026",
+      "format": "Bo3",
+      "source": "Liquipedia",
+      "kind": "csgo"
     }
   ]
 }
