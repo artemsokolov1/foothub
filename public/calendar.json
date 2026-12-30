@@ -3,14 +3,6 @@
     {
       "startTime": 1798659000,
       "kickoff": "22:30",
-      "home": "Ньюкасл",
-      "away": "Nottingham Forest",
-      "league": "АПЛ",
-      "game": "Футбол"
-    },
-    {
-      "startTime": 1798659000,
-      "kickoff": "22:30",
       "home": "Crystal Palace",
       "away": "Борнмут",
       "league": "АПЛ",
@@ -35,6 +27,14 @@
     {
       "startTime": 1798659000,
       "kickoff": "22:30",
+      "home": "Ньюкасл",
+      "away": "Nottingham Forest",
+      "league": "АПЛ",
+      "game": "Футбол"
+    },
+    {
+      "startTime": 1798659000,
+      "kickoff": "22:30",
       "home": "Фулхэм",
       "away": "Арсенал",
       "league": "АПЛ",
@@ -51,16 +51,16 @@
     {
       "startTime": 1798661700,
       "kickoff": "23:15",
-      "home": "Астон Вилла",
-      "away": "Ливерпуль",
+      "home": "Ипсвич Таун",
+      "away": "Челси",
       "league": "АПЛ",
       "game": "Футбол"
     },
     {
       "startTime": 1798661700,
       "kickoff": "23:15",
-      "home": "Ипсвич Таун",
-      "away": "Челси",
+      "home": "Астон Вилла",
+      "away": "Ливерпуль",
       "league": "АПЛ",
       "game": "Футбол"
     },
@@ -99,16 +99,16 @@
     {
       "startTime": 1798898400,
       "kickoff": "17:00",
-      "home": "Торино",
-      "away": "Venezia",
+      "home": "Фиорентина",
+      "away": "Лацио",
       "league": "Серия А",
       "game": "Футбол"
     },
     {
       "startTime": 1798898400,
       "kickoff": "17:00",
-      "home": "Фиорентина",
-      "away": "Лацио",
+      "home": "Торино",
+      "away": "Venezia",
       "league": "Серия А",
       "game": "Футбол"
     },
@@ -179,17 +179,17 @@
     {
       "startTime": 1798911000,
       "kickoff": "20:30",
-      "home": "Real Sociedad de Fútbol",
-      "away": "CA Osasuna",
-      "league": "Ла Лига",
+      "home": "Борнмут",
+      "away": "Астон Вилла",
+      "league": "АПЛ",
       "game": "Футбол"
     },
     {
       "startTime": 1798911000,
       "kickoff": "20:30",
-      "home": "Борнмут",
-      "away": "Астон Вилла",
-      "league": "АПЛ",
+      "home": "Real Sociedad de Fútbol",
+      "away": "CA Osasuna",
+      "league": "Ла Лига",
       "game": "Футбол"
     },
     {
@@ -203,14 +203,6 @@
     {
       "startTime": 1798920000,
       "kickoff": "23:00",
-      "home": "ES Troyes AC",
-      "away": "Stade Rennais FC 1901",
-      "league": "Лига 1",
-      "game": "Футбол"
-    },
-    {
-      "startTime": 1798920000,
-      "kickoff": "23:00",
       "home": "AS Monaco",
       "away": "OGC Nice",
       "league": "Лига 1",
@@ -219,8 +211,8 @@
     {
       "startTime": 1798920000,
       "kickoff": "23:00",
-      "home": "Toulouse",
-      "away": "Angers SCO",
+      "home": "ES Troyes AC",
+      "away": "Stade Rennais FC 1901",
       "league": "Лига 1",
       "game": "Футбол"
     },
@@ -241,6 +233,14 @@
       "game": "Футбол"
     },
     {
+      "startTime": 1798920000,
+      "kickoff": "23:00",
+      "home": "Toulouse",
+      "away": "Angers SCO",
+      "league": "Лига 1",
+      "game": "Футбол"
+    },
+    {
       "startTime": 1798921800,
       "kickoff": "23:30",
       "home": "Sporting Clube de Portugal",
@@ -251,24 +251,6 @@
   ],
   "footballDate": "2026-12-30",
   "hockey": [
-    {
-      "startTime": 1798621200,
-      "kickoff": "12:00",
-      "home": "Амур",
-      "away": "Сочи",
-      "league": "КХЛ",
-      "game": "Хоккей",
-      "line1x2": {
-        "values": [
-          1.6,
-          4.5,
-          4.7
-        ],
-        "book": "Фонбет",
-        "checked": 1798610885
-      },
-      "source": "sports"
-    },
     {
       "startTime": 1798623000,
       "kickoff": "12:30",
@@ -283,7 +265,7 @@
           2.3
         ],
         "book": "Фонбет",
-        "checked": 1798610887
+        "checked": 1798621688
       },
       "source": "sports"
     },
@@ -300,8 +282,8 @@
           4.2,
           2.35
         ],
-        "book": "Winline",
-        "checked": 1798610887
+        "book": "Фонбет",
+        "checked": 1798621688
       },
       "source": "sports"
     },
@@ -314,12 +296,12 @@
       "game": "Хоккей",
       "line1x2": {
         "values": [
-          1.35,
-          6.3,
-          6.8
+          5.2,
+          5.0,
+          1.4
         ],
-        "book": "Winline",
-        "checked": 1798610890
+        "book": "Бетсити",
+        "checked": 1798621691
       },
       "source": "sports"
     },
@@ -336,8 +318,8 @@
           4.15,
           3.85
         ],
-        "book": "Winline",
-        "checked": 1798610891
+        "book": "Фонбет",
+        "checked": 1798621692
       },
       "source": "sports"
     },
@@ -350,12 +332,12 @@
       "game": "Хоккей",
       "line1x2": {
         "values": [
-          2.1,
-          4.3,
-          2.9
+          2.15,
+          4.1,
+          2.85
         ],
-        "book": "Winline",
-        "checked": 1798610891
+        "book": "Фонбет",
+        "checked": 1798621694
       },
       "source": "sports"
     },
