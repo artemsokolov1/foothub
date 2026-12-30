@@ -3,16 +3,8 @@
     {
       "startTime": 1798659000,
       "kickoff": "22:30",
-      "home": "Crystal Palace",
-      "away": "Борнмут",
-      "league": "АПЛ",
-      "game": "Футбол"
-    },
-    {
-      "startTime": 1798659000,
-      "kickoff": "22:30",
-      "home": "Манчестер Юнайтед",
-      "away": "Сандерленд",
+      "home": "Фулхэм",
+      "away": "Арсенал",
       "league": "АПЛ",
       "game": "Футбол"
     },
@@ -35,17 +27,17 @@
     {
       "startTime": 1798659000,
       "kickoff": "22:30",
-      "home": "Фулхэм",
-      "away": "Арсенал",
+      "home": "Crystal Palace",
+      "away": "Борнмут",
       "league": "АПЛ",
       "game": "Футбол"
     },
     {
-      "startTime": 1798661700,
-      "kickoff": "23:15",
-      "home": "GD Estoril Praia",
-      "away": "Alverca",
-      "league": "Примейра-лига",
+      "startTime": 1798659000,
+      "kickoff": "22:30",
+      "home": "Манчестер Юнайтед",
+      "away": "Сандерленд",
+      "league": "АПЛ",
       "game": "Футбол"
     },
     {
@@ -62,6 +54,14 @@
       "home": "Астон Вилла",
       "away": "Ливерпуль",
       "league": "АПЛ",
+      "game": "Футбол"
+    },
+    {
+      "startTime": 1798661700,
+      "kickoff": "23:15",
+      "home": "GD Estoril Praia",
+      "away": "Alverca",
+      "league": "Примейра-лига",
       "game": "Футбол"
     },
     {
@@ -99,24 +99,32 @@
     {
       "startTime": 1798898400,
       "kickoff": "17:00",
-      "home": "Фиорентина",
-      "away": "Лацио",
-      "league": "Серия А",
-      "game": "Футбол"
-    },
-    {
-      "startTime": 1798898400,
-      "kickoff": "17:00",
       "home": "Торино",
       "away": "Venezia",
       "league": "Серия А",
       "game": "Футбол"
     },
     {
+      "startTime": 1798898400,
+      "kickoff": "17:00",
+      "home": "Фиорентина",
+      "away": "Лацио",
+      "league": "Серия А",
+      "game": "Футбол"
+    },
+    {
       "startTime": 1798902000,
       "kickoff": "18:00",
-      "home": "Ливерпуль",
-      "away": "Coventry City",
+      "home": "Nottingham Forest",
+      "away": "Фулхэм",
+      "league": "АПЛ",
+      "game": "Футбол"
+    },
+    {
+      "startTime": 1798902000,
+      "kickoff": "18:00",
+      "home": "Сандерленд",
+      "away": "Халл Сити",
       "league": "АПЛ",
       "game": "Футбол"
     },
@@ -139,16 +147,8 @@
     {
       "startTime": 1798902000,
       "kickoff": "18:00",
-      "home": "Сандерленд",
-      "away": "Халл Сити",
-      "league": "АПЛ",
-      "game": "Футбол"
-    },
-    {
-      "startTime": 1798902000,
-      "kickoff": "18:00",
-      "home": "Nottingham Forest",
-      "away": "Фулхэм",
+      "home": "Ливерпуль",
+      "away": "Coventry City",
       "league": "АПЛ",
       "game": "Футбол"
     },
@@ -179,17 +179,17 @@
     {
       "startTime": 1798911000,
       "kickoff": "20:30",
-      "home": "Борнмут",
-      "away": "Астон Вилла",
-      "league": "АПЛ",
+      "home": "Real Sociedad de Fútbol",
+      "away": "CA Osasuna",
+      "league": "Ла Лига",
       "game": "Футбол"
     },
     {
       "startTime": 1798911000,
       "kickoff": "20:30",
-      "home": "Real Sociedad de Fútbol",
-      "away": "CA Osasuna",
-      "league": "Ла Лига",
+      "home": "Борнмут",
+      "away": "Астон Вилла",
+      "league": "АПЛ",
       "game": "Футбол"
     },
     {
@@ -203,16 +203,8 @@
     {
       "startTime": 1798920000,
       "kickoff": "23:00",
-      "home": "AS Monaco",
-      "away": "OGC Nice",
-      "league": "Лига 1",
-      "game": "Футбол"
-    },
-    {
-      "startTime": 1798920000,
-      "kickoff": "23:00",
-      "home": "ES Troyes AC",
-      "away": "Stade Rennais FC 1901",
+      "home": "Toulouse",
+      "away": "Angers SCO",
       "league": "Лига 1",
       "game": "Футбол"
     },
@@ -235,8 +227,16 @@
     {
       "startTime": 1798920000,
       "kickoff": "23:00",
-      "home": "Toulouse",
-      "away": "Angers SCO",
+      "home": "ES Troyes AC",
+      "away": "Stade Rennais FC 1901",
+      "league": "Лига 1",
+      "game": "Футбол"
+    },
+    {
+      "startTime": 1798920000,
+      "kickoff": "23:00",
+      "home": "AS Monaco",
+      "away": "OGC Nice",
       "league": "Лига 1",
       "game": "Футбол"
     },
@@ -252,54 +252,6 @@
   "footballDate": "2026-12-30",
   "hockey": [
     {
-      "startTime": 1798592400,
-      "kickoff": "04:00",
-      "home": "Чикаго",
-      "away": "Вегас",
-      "league": "НХЛ",
-      "game": "Хоккей"
-    },
-    {
-      "startTime": 1798592400,
-      "kickoff": "04:00",
-      "home": "Калгари",
-      "away": "Сан-Хосе",
-      "league": "НХЛ",
-      "game": "Хоккей"
-    },
-    {
-      "startTime": 1798596000,
-      "kickoff": "05:00",
-      "home": "Колорадо",
-      "away": "Сент-Луис",
-      "league": "НХЛ",
-      "game": "Хоккей"
-    },
-    {
-      "startTime": 1798596000,
-      "kickoff": "05:00",
-      "home": "Юта",
-      "away": "Нью-Джерси",
-      "league": "НХЛ",
-      "game": "Хоккей"
-    },
-    {
-      "startTime": 1798598400,
-      "kickoff": "05:40",
-      "home": "Сиэтл",
-      "away": "Филадельфия",
-      "league": "НХЛ",
-      "game": "Хоккей"
-    },
-    {
-      "startTime": 1798599600,
-      "kickoff": "06:00",
-      "home": "Анахайм",
-      "away": "Торонто",
-      "league": "НХЛ",
-      "game": "Хоккей"
-    },
-    {
       "startTime": 1798621200,
       "kickoff": "12:00",
       "home": "Амур",
@@ -313,7 +265,7 @@
           4.7
         ],
         "book": "Фонбет",
-        "checked": 1798589286
+        "checked": 1798600086
       },
       "source": "sports"
     },
@@ -331,7 +283,7 @@
           2.3
         ],
         "book": "Фонбет",
-        "checked": 1798589287
+        "checked": 1798600087
       },
       "source": "sports"
     },
@@ -348,8 +300,8 @@
           4.2,
           2.35
         ],
-        "book": "Фонбет",
-        "checked": 1798589290
+        "book": "Winline",
+        "checked": 1798600090
       },
       "source": "sports"
     },
@@ -367,7 +319,7 @@
           1.4
         ],
         "book": "Бетсити",
-        "checked": 1798589292
+        "checked": 1798600092
       },
       "source": "sports"
     },
@@ -385,7 +337,7 @@
           3.85
         ],
         "book": "Фонбет",
-        "checked": 1798589292
+        "checked": 1798600093
       },
       "source": "sports"
     },
@@ -403,7 +355,7 @@
           2.9
         ],
         "book": "Фонбет",
-        "checked": 1798589294
+        "checked": 1798600096
       },
       "source": "sports"
     },
