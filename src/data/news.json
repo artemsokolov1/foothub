@@ -3,34 +3,34 @@
   "source": "Спорт-Экспресс",
   "items": [
     {
+      "title": "«Крылья Советов» расторгли контракт с Ахметовым",
+      "url": "https://www.sport-express.ru/football/rfpl/news/krylya-sovetov-rastorgli-kontrakt-s-ahmetovym-2491310/",
+      "source": "Спорт-Экспресс",
+      "hours": 0.2
+    },
+    {
       "title": "Вратарь «Сантоса» Диогенес пропал без вести после крушения катера в Бразилии",
       "url": "https://www.sport-express.ru/football/braziliya/news/vratar-santosa-diogenes-propal-bez-vesti-posle-krusheniya-katera-v-brazilii-2491274/",
       "source": "Спорт-Экспресс",
-      "hours": 1.2
+      "hours": 3.2
     },
     {
       "title": "«Локомотив» объявил об уходе Веры и Рамиреса",
       "url": "https://www.sport-express.ru/football/rfpl/news/lokomotiv-obyavil-ob-uhode-very-i-ramiresa-2491267/",
       "source": "Спорт-Экспресс",
-      "hours": 1.5
+      "hours": 3.6
     },
     {
       "title": "«Краснодар» объявил о переходе колумбийского нападающего Ангуло",
       "url": "https://www.sport-express.ru/football/rfpl/news/krasnodar-obyavil-o-perehode-kolumbiyskogo-napadayuschego-angulo-2491249/",
       "source": "Спорт-Экспресс",
-      "hours": 2.1
+      "hours": 4.2
     },
     {
       "title": "Макаллистер хочет продлить контракт с «Ливерпулем».",
       "url": "https://www.sport-express.ru/football/england/news/makallister-hochet-prodlit-kontrakt-s-liverpulem-2491209/",
       "source": "Спорт-Экспресс",
-      "hours": 7.0
-    },
-    {
-      "title": "Макаллистер сравнил «Ливерпуль» с «Бока Хуниорс», а «Манчестер Юнайтед» — с «Ривер Плейт»",
-      "url": "https://www.sport-express.ru/football/england/news/makallister-sravnil-liverpul-s-bokoy-huniors-a-manchester-yunayted-s-river-pleyt-2491208/",
-      "source": "Спорт-Экспресс",
-      "hours": 7.3
+      "hours": 9.0
     }
   ]
 }
