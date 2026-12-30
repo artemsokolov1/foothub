@@ -17,17 +17,17 @@
         "slug": "30-12-2026-fulham-arsenal",
         "line1x2": {
           "values": [
-            6.5,
+            6.0,
             4.2,
-            1.53
+            1.54
           ],
           "book": "DraftKings",
-          "checked": 1798611868
+          "checked": 1798622402
         },
         "kickoffEpoch": 1798659000,
         "page": "/football/30-12-2026-fulham-arsenal",
         "pick": "Арсенал победит",
-        "odd": 1.53
+        "odd": 1.54
       },
       {
         "home": "Манчестер Юнайтед",
@@ -43,7 +43,7 @@
             5.25
           ],
           "book": "DraftKings",
-          "checked": 1798611868
+          "checked": 1798622402
         },
         "kickoffEpoch": 1798659000,
         "page": "/football/30-12-2026-manchester-united-sunderland",
@@ -64,7 +64,7 @@
             1.74
           ],
           "book": "DraftKings",
-          "checked": 1798611868
+          "checked": 1798622402
         },
         "kickoffEpoch": 1798659000,
         "page": "/football/30-12-2026-coventry-city-brentford",
@@ -80,12 +80,12 @@
         "slug": "30-12-2026-crystal-palace-afc-bournemouth",
         "line1x2": {
           "values": [
+            3.6,
             3.65,
-            3.7,
             2.0
           ],
           "book": "DraftKings",
-          "checked": 1798611868
+          "checked": 1798622402
         },
         "kickoffEpoch": 1798659000,
         "page": "/football/30-12-2026-crystal-palace-afc-bournemouth",
@@ -106,7 +106,7 @@
             3.55
           ],
           "book": "DraftKings",
-          "checked": 1798611868
+          "checked": 1798622402
         },
         "kickoffEpoch": 1798659000,
         "page": "/football/30-12-2026-newcastle-united-nottingham-forest",
@@ -127,7 +127,7 @@
             2.55
           ],
           "book": "DraftKings",
-          "checked": 1798611868
+          "checked": 1798622402
         },
         "kickoffEpoch": 1798661700,
         "page": "/football/30-12-2026-aston-villa-liverpool",
@@ -143,12 +143,12 @@
         "slug": "30-12-2026-ipswich-town-chelsea",
         "line1x2": {
           "values": [
-            4.9,
-            4.1,
+            5.0,
+            4.0,
             1.67
           ],
           "book": "DraftKings",
-          "checked": 1798611868
+          "checked": 1798622402
         },
         "kickoffEpoch": 1798661700,
         "page": "/football/30-12-2026-ipswich-town-chelsea",
@@ -169,7 +169,7 @@
             2.75
           ],
           "book": "DraftKings",
-          "checked": 1798611868
+          "checked": 1798622402
         },
         "kickoffEpoch": 1798661700,
         "page": "/football/30-12-2026-estoril-alverca",

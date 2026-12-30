@@ -3,34 +3,34 @@
   "source": "Спорт-Экспресс",
   "items": [
     {
+      "title": "Вратарь «Сантоса» Диогенес пропал без вести после крушения катера в Бразилии",
+      "url": "https://www.sport-express.ru/football/braziliya/news/vratar-santosa-diogenes-propal-bez-vesti-posle-krusheniya-katera-v-brazilii-2491274/",
+      "source": "Спорт-Экспресс",
+      "hours": 1.2
+    },
+    {
+      "title": "«Локомотив» объявил об уходе Веры и Рамиреса",
+      "url": "https://www.sport-express.ru/football/rfpl/news/lokomotiv-obyavil-ob-uhode-very-i-ramiresa-2491267/",
+      "source": "Спорт-Экспресс",
+      "hours": 1.5
+    },
+    {
+      "title": "«Краснодар» объявил о переходе колумбийского нападающего Ангуло",
+      "url": "https://www.sport-express.ru/football/rfpl/news/krasnodar-obyavil-o-perehode-kolumbiyskogo-napadayuschego-angulo-2491249/",
+      "source": "Спорт-Экспресс",
+      "hours": 2.1
+    },
+    {
       "title": "Макаллистер хочет продлить контракт с «Ливерпулем».",
       "url": "https://www.sport-express.ru/football/england/news/makallister-hochet-prodlit-kontrakt-s-liverpulem-2491209/",
       "source": "Спорт-Экспресс",
-      "hours": 4.1
+      "hours": 7.0
     },
     {
       "title": "Макаллистер сравнил «Ливерпуль» с «Бока Хуниорс», а «Манчестер Юнайтед» — с «Ривер Плейт»",
       "url": "https://www.sport-express.ru/football/england/news/makallister-sravnil-liverpul-s-bokoy-huniors-a-manchester-yunayted-s-river-pleyt-2491208/",
       "source": "Спорт-Экспресс",
-      "hours": 4.4
-    },
-    {
-      "title": "Де Дзерби: «Я работаю на благо «Тоттенхэма», а не ради себя»",
-      "url": "https://www.sport-express.ru/football/england/news/roberto-de-dzerbi-kommentariy-po-nichey-tottenhema-i-braytona-v-matche-apl-2491202/",
-      "source": "Спорт-Экспресс",
-      "hours": 5.3
-    },
-    {
-      "title": "Хюрцелер: «В первом тайме «Брайтон» был лучше «Тоттенхэма»",
-      "url": "https://www.sport-express.ru/football/england/news/fabian-hyurceler-kommentariy-po-nichey-tottenhema-i-braytona-v-matche-apl-2491201/",
-      "source": "Спорт-Экспресс",
-      "hours": 5.7
-    },
-    {
-      "title": "Мареска: «Может ли Рульи стать основным вратарем «Сити» вместо Доннаруммы? Пока рано говорить об этом»",
-      "url": "https://www.sport-express.ru/football/england/news/enco-mareska-kommentariy-po-igre-golkipera-heronimo-ruli-protiv-evertona-2491186/",
-      "source": "Спорт-Экспресс",
-      "hours": 6.3
+      "hours": 7.3
     }
   ]
 }
