@@ -3,34 +3,34 @@
   "source": "Спорт-Экспресс",
   "items": [
     {
+      "title": "Чистое игровое время в Бразилии выросло почти на шесть минут",
+      "url": "https://www.sport-express.ru/football/braziliya/news/chistoe-igrovoe-vremya-v-brazilii-vyroslo-pochti-na-shest-minut-2491326/",
+      "source": "Спорт-Экспресс",
+      "hours": 0.2
+    },
+    {
+      "title": "УЕФА поставил властям Палермо ультиматум в связи с проведением Евро-2032",
+      "url": "https://www.sport-express.ru/football/euro/news/uefa-postavil-vlastyam-palermo-ultimatum-v-svyazi-s-provedeniem-evro-2032-2491320/",
+      "source": "Спорт-Экспресс",
+      "hours": 0.6
+    },
+    {
+      "title": "Transfermarkt: состав «Комо» сильнее всех подорожал в 2026 году, у «Марселя» — самый подешевевший",
+      "url": "https://www.sport-express.ru/football/italy/news/transfermarkt-sostav-komo-silnee-vseh-podorozhal-v-2026-godu-u-marselya-samyy-podeshevevshiy-2491318/",
+      "source": "Спорт-Экспресс",
+      "hours": 0.7
+    },
+    {
       "title": "«Крылья Советов» расторгли контракт с Ахметовым",
       "url": "https://www.sport-express.ru/football/rfpl/news/krylya-sovetov-rastorgli-kontrakt-s-ahmetovym-2491310/",
       "source": "Спорт-Экспресс",
-      "hours": 0.2
+      "hours": 1.2
     },
     {
       "title": "Вратарь «Сантоса» Диогенес пропал без вести после крушения катера в Бразилии",
       "url": "https://www.sport-express.ru/football/braziliya/news/vratar-santosa-diogenes-propal-bez-vesti-posle-krusheniya-katera-v-brazilii-2491274/",
       "source": "Спорт-Экспресс",
-      "hours": 3.2
-    },
-    {
-      "title": "«Локомотив» объявил об уходе Веры и Рамиреса",
-      "url": "https://www.sport-express.ru/football/rfpl/news/lokomotiv-obyavil-ob-uhode-very-i-ramiresa-2491267/",
-      "source": "Спорт-Экспресс",
-      "hours": 3.6
-    },
-    {
-      "title": "«Краснодар» объявил о переходе колумбийского нападающего Ангуло",
-      "url": "https://www.sport-express.ru/football/rfpl/news/krasnodar-obyavil-o-perehode-kolumbiyskogo-napadayuschego-angulo-2491249/",
-      "source": "Спорт-Экспресс",
       "hours": 4.2
-    },
-    {
-      "title": "Макаллистер хочет продлить контракт с «Ливерпулем».",
-      "url": "https://www.sport-express.ru/football/england/news/makallister-hochet-prodlit-kontrakt-s-liverpulem-2491209/",
-      "source": "Спорт-Экспресс",
-      "hours": 9.0
     }
   ]
 }

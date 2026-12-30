@@ -22,7 +22,7 @@
             1.53
           ],
           "book": "DraftKings",
-          "checked": 1798629748
+          "checked": 1798633201
         },
         "kickoffEpoch": 1798659000,
         "page": "/football/30-12-2026-fulham-arsenal",
@@ -43,7 +43,7 @@
             5.5
           ],
           "book": "DraftKings",
-          "checked": 1798629748
+          "checked": 1798633201
         },
         "kickoffEpoch": 1798659000,
         "page": "/football/30-12-2026-manchester-united-sunderland",
@@ -64,7 +64,7 @@
             1.74
           ],
           "book": "DraftKings",
-          "checked": 1798629748
+          "checked": 1798633201
         },
         "kickoffEpoch": 1798659000,
         "page": "/football/30-12-2026-coventry-city-brentford",
@@ -85,7 +85,7 @@
             2.0
           ],
           "book": "DraftKings",
-          "checked": 1798629748
+          "checked": 1798633201
         },
         "kickoffEpoch": 1798659000,
         "page": "/football/30-12-2026-crystal-palace-afc-bournemouth",
@@ -106,7 +106,7 @@
             3.7
           ],
           "book": "DraftKings",
-          "checked": 1798629748
+          "checked": 1798633201
         },
         "kickoffEpoch": 1798659000,
         "page": "/football/30-12-2026-newcastle-united-nottingham-forest",
@@ -123,11 +123,11 @@
         "line1x2": {
           "values": [
             2.5,
-            3.9,
+            3.85,
             2.55
           ],
           "book": "DraftKings",
-          "checked": 1798629748
+          "checked": 1798633201
         },
         "kickoffEpoch": 1798661700,
         "page": "/football/30-12-2026-aston-villa-liverpool",
@@ -148,7 +148,7 @@
             1.67
           ],
           "book": "DraftKings",
-          "checked": 1798629748
+          "checked": 1798633201
         },
         "kickoffEpoch": 1798661700,
         "page": "/football/30-12-2026-ipswich-town-chelsea",
@@ -169,7 +169,7 @@
             2.6
           ],
           "book": "DraftKings",
-          "checked": 1798629748
+          "checked": 1798633202
         },
         "kickoffEpoch": 1798661700,
         "page": "/football/30-12-2026-estoril-alverca",
