@@ -1,24 +1,6 @@
 {
   "football": [
     {
-      "startTime": 1798704000,
-      "kickoff": "11:00",
-      "home": "Сентрал Кост Маринерс",
-      "away": "Мельбурн Сити",
-      "league": "Австралия",
-      "game": "Футбол",
-      "line1x2": {
-        "values": [
-          5.0,
-          4.2,
-          1.6
-        ],
-        "book": "Фонбет",
-        "checked": 1798697284
-      },
-      "source": "sports"
-    },
-    {
       "startTime": 1798715700,
       "kickoff": "14:15",
       "home": "Аль-Карх",
@@ -57,6 +39,15 @@
     {
       "startTime": 1798722000,
       "kickoff": "16:00",
+      "home": "Пирамидс",
+      "away": "ФК Национальный банк Египта",
+      "league": "Кубок · Египет",
+      "game": "Футбол",
+      "source": "sports"
+    },
+    {
+      "startTime": 1798722000,
+      "kickoff": "16:00",
       "home": "Аль-Садака",
       "away": "Benghazi Al Jadida",
       "league": "Ливия",
@@ -73,11 +64,11 @@
       "line1x2": {
         "values": [
           1.85,
-          3.9,
+          3.85,
           3.55
         ],
         "book": "Фонбет",
-        "checked": 1798697286
+        "checked": 1798708089
       },
       "source": "sports"
     },
@@ -100,15 +91,6 @@
       "source": "sports"
     },
     {
-      "startTime": 1798729200,
-      "kickoff": "18:00",
-      "home": "Пирамидс",
-      "away": "ФК Национальный банк Египта",
-      "league": "Кубок · Египет",
-      "game": "Футбол",
-      "source": "sports"
-    },
-    {
       "startTime": 1798729800,
       "kickoff": "18:10",
       "home": "Аль-Холуд",
@@ -117,12 +99,12 @@
       "game": "Футбол",
       "line1x2": {
         "values": [
-          1.98,
+          2.0,
           3.75,
-          3.2
+          3.15
         ],
         "book": "Фонбет",
-        "checked": 1798697289
+        "checked": 1798708092
       },
       "source": "sports"
     },
@@ -181,11 +163,11 @@
       "line1x2": {
         "values": [
           1.48,
-          4.4,
-          5.6
+          4.5,
+          5.8
         ],
-        "book": "Бетсити",
-        "checked": 1798697291
+        "book": "Фонбет",
+        "checked": 1798708095
       },
       "source": "sports"
     },
@@ -257,22 +239,6 @@
     {
       "startTime": 1798902000,
       "kickoff": "18:00",
-      "home": "Ливерпуль",
-      "away": "Coventry City",
-      "league": "АПЛ",
-      "game": "Футбол"
-    },
-    {
-      "startTime": 1798902000,
-      "kickoff": "18:00",
-      "home": "Брентфорд",
-      "away": "Crystal Palace",
-      "league": "АПЛ",
-      "game": "Футбол"
-    },
-    {
-      "startTime": 1798902000,
-      "kickoff": "18:00",
       "home": "Nottingham Forest",
       "away": "Фулхэм",
       "league": "АПЛ",
@@ -283,6 +249,22 @@
       "kickoff": "18:00",
       "home": "Арсенал",
       "away": "Ипсвич Таун",
+      "league": "АПЛ",
+      "game": "Футбол"
+    },
+    {
+      "startTime": 1798902000,
+      "kickoff": "18:00",
+      "home": "Ливерпуль",
+      "away": "Coventry City",
+      "league": "АПЛ",
+      "game": "Футбол"
+    },
+    {
+      "startTime": 1798902000,
+      "kickoff": "18:00",
+      "home": "Брентфорд",
+      "away": "Crystal Palace",
       "league": "АПЛ",
       "game": "Футбол"
     },
@@ -345,6 +327,14 @@
     {
       "startTime": 1798920000,
       "kickoff": "23:00",
+      "home": "AS Monaco",
+      "away": "OGC Nice",
+      "league": "Лига 1",
+      "game": "Футбол"
+    },
+    {
+      "startTime": 1798920000,
+      "kickoff": "23:00",
       "home": "RCD Espanyol de Barcelona",
       "away": "Барселона",
       "league": "Ла Лига",
@@ -363,14 +353,6 @@
       "kickoff": "23:00",
       "home": "ES Troyes AC",
       "away": "Stade Rennais FC 1901",
-      "league": "Лига 1",
-      "game": "Футбол"
-    },
-    {
-      "startTime": 1798920000,
-      "kickoff": "23:00",
-      "home": "AS Monaco",
-      "away": "OGC Nice",
       "league": "Лига 1",
       "game": "Футбол"
     },
@@ -449,16 +431,16 @@
     {
       "startTime": 1798992900,
       "kickoff": "19:15",
-      "home": "Lille OSC",
-      "away": "RC Strasbourg Alsace",
+      "home": "Paris",
+      "away": "Le Havre AC",
       "league": "Лига 1",
       "game": "Футбол"
     },
     {
       "startTime": 1798992900,
       "kickoff": "19:15",
-      "home": "Paris",
-      "away": "Le Havre AC",
+      "home": "Lille OSC",
+      "away": "RC Strasbourg Alsace",
       "league": "Лига 1",
       "game": "Футбол"
     },
