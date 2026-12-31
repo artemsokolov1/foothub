@@ -3,34 +3,34 @@
   "source": "Спорт-Экспресс",
   "items": [
     {
-      "title": "Куртуа получил травму на открытой тренировке «Реала»",
-      "url": "https://www.sport-express.ru/football/spain/news/kurtua-poluchil-travmu-na-otkrytoy-trenirovke-reala-2491631/",
+      "title": "Вратарь «Реала» Куртуа выбыл на три недели из-за травмы голеностопа",
+      "url": "https://www.sport-express.ru/football/spain/news/vratar-reala-kurtua-vybyl-na-tri-nedeli-iz-za-travmy-golenostopa-2491641/",
       "source": "Спорт-Экспресс",
       "hours": 0.2
     },
     {
-      "title": "Турецкий журналист: «Галатасарай» намерен предложить Кисляку зарплату в 3,25 миллиона евро за сезон",
-      "url": "https://www.sport-express.ru/football/turkey/news/tureckiy-zhurnalist-galatasaray-nameren-predlozhit-kislyaku-zarplatu-v-3-25-milliona-evro-za-sezon-2491626/",
+      "title": "«Сантос» продолжит выплачивать зарплату семье погибшего вратаря Диогенеса",
+      "url": "https://www.sport-express.ru/football/braziliya/news/santos-prodolzhit-vyplachivat-zarplatu-pogibshemu-vrataryu-diogenesu-2491637/",
+      "source": "Спорт-Экспресс",
+      "hours": 0.6
+    },
+    {
+      "title": "«Манчестер Юнайтед» сделал запрос о трансфере Влаховича",
+      "url": "https://www.sport-express.ru/football/england/news/manchester-yunayted-sdelal-zapros-o-transfere-vlahovicha-2491638/",
+      "source": "Спорт-Экспресс",
+      "hours": 0.6
+    },
+    {
+      "title": "«Торпедо» подало апелляцию на решение КДК РФС о проведении матчей без зрителей",
+      "url": "https://www.sport-express.ru/football/rus_d1/news/torpedo-podalo-apellyaciyu-na-reshenie-kdk-rfs-o-provedenii-matchey-bez-zriteley-2491635/",
       "source": "Спорт-Экспресс",
       "hours": 0.8
     },
     {
-      "title": "Агент Головина о возможном переходе в «Спартак»: «У Саши контракт с «Монако» до 2029 года»",
-      "url": "https://www.sport-express.ru/football/france/news/agent-golovina-o-vozmozhnom-perehode-v-spartak-u-sashi-kontrakt-s-monako-do-2029-goda-2491614/",
+      "title": "В Бахрейне исключили вероятность проведения матча со сборной России",
+      "url": "https://www.sport-express.ru/football/rusteam/news/v-bahreyne-isklyuchili-veroyatnost-provedeniya-matcha-so-sbornoy-rossii-2491634/",
       "source": "Спорт-Экспресс",
-      "hours": 1.6
-    },
-    {
-      "title": "Махачкалинское «Динамо» просит у «Рубина» 80 миллионов рублей за Агаларова",
-      "url": "https://www.sport-express.ru/football/rfpl/news/mahachkalinskoe-dinamo-prosit-u-rubina-80-millionov-rubley-za-agalarova-2491612/",
-      "source": "Спорт-Экспресс",
-      "hours": 1.8
-    },
-    {
-      "title": "Адиев стал главным тренером сборной Казахстана по футболу",
-      "url": "https://www.sport-express.ru/kazakhstan/football/news/adiev-stal-glavnym-trenerom-sbornoy-kazahstana-po-futbolu-2491608/",
-      "source": "Спорт-Экспресс",
-      "hours": 2.0
+      "hours": 1.0
     }
   ]
 }
