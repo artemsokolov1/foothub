@@ -63,12 +63,12 @@
       "game": "Футбол",
       "line1x2": {
         "values": [
-          1.85,
-          3.85,
+          1.87,
+          3.8,
           3.55
         ],
         "book": "Фонбет",
-        "checked": 1798708089
+        "checked": 1798718887
       },
       "source": "sports"
     },
@@ -99,12 +99,12 @@
       "game": "Футбол",
       "line1x2": {
         "values": [
-          2.0,
-          3.75,
+          2.03,
+          3.65,
           3.15
         ],
         "book": "Фонбет",
-        "checked": 1798708092
+        "checked": 1798718890
       },
       "source": "sports"
     },
@@ -162,12 +162,12 @@
       "game": "Футбол",
       "line1x2": {
         "values": [
-          1.48,
-          4.5,
-          5.8
+          1.47,
+          4.6,
+          5.9
         ],
         "book": "Фонбет",
-        "checked": 1798708095
+        "checked": 1798718893
       },
       "source": "sports"
     },
@@ -239,6 +239,14 @@
     {
       "startTime": 1798902000,
       "kickoff": "18:00",
+      "home": "Брентфорд",
+      "away": "Crystal Palace",
+      "league": "АПЛ",
+      "game": "Футбол"
+    },
+    {
+      "startTime": 1798902000,
+      "kickoff": "18:00",
       "home": "Nottingham Forest",
       "away": "Фулхэм",
       "league": "АПЛ",
@@ -257,14 +265,6 @@
       "kickoff": "18:00",
       "home": "Ливерпуль",
       "away": "Coventry City",
-      "league": "АПЛ",
-      "game": "Футбол"
-    },
-    {
-      "startTime": 1798902000,
-      "kickoff": "18:00",
-      "home": "Брентфорд",
-      "away": "Crystal Palace",
       "league": "АПЛ",
       "game": "Футбол"
     },
@@ -383,17 +383,17 @@
     {
       "startTime": 1798984800,
       "kickoff": "17:00",
-      "home": "Como 1907",
-      "away": "Лечче",
-      "league": "Серия А",
+      "home": "Челси",
+      "away": "Ньюкасл",
+      "league": "АПЛ",
       "game": "Футбол"
     },
     {
       "startTime": 1798984800,
       "kickoff": "17:00",
-      "home": "Челси",
-      "away": "Ньюкасл",
-      "league": "АПЛ",
+      "home": "Como 1907",
+      "away": "Лечче",
+      "league": "Серия А",
       "game": "Футбол"
     },
     {
