@@ -1,191 +1,55 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "football": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "kind": "football",
+    "slug": "",
+    "source": "api-football",
+    "source_url": "",
+    "parlays": [],
+    "matches": []
+  },
+  "hockey": {
+    "date": "2026-12-31",
+    "kind": "hockey",
     "slug": "",
     "source": "api-football",
     "source_url": "",
     "parlays": [],
     "matches": [
       {
-        "home": "Фулхэм",
-        "away": "Арсенал",
-        "kickoff": "22:30",
-        "league": "Английская Премьер-лига",
-        "game": "Футбол",
-        "slug": "30-12-2026-fulham-arsenal",
-        "line1x2": {
-          "values": [
-            6.5,
-            4.2,
-            1.53
-          ],
-          "book": "DraftKings",
-          "checked": 1798633201
-        },
-        "kickoffEpoch": 1798659000,
-        "page": "/football/30-12-2026-fulham-arsenal",
-        "pick": "Арсенал победит",
-        "odd": 1.53
+        "home": "Оттава",
+        "away": "Питтсбург",
+        "kickoff": "22:00",
+        "league": "НХЛ",
+        "game": "Хоккей",
+        "slug": "31-12-2026-ottava-pittsburg"
       },
       {
-        "home": "Манчестер Юнайтед",
-        "away": "Сандерленд",
-        "kickoff": "22:30",
-        "league": "Английская Премьер-лига",
-        "game": "Футбол",
-        "slug": "30-12-2026-manchester-united-sunderland",
-        "line1x2": {
-          "values": [
-            1.59,
-            4.3,
-            5.5
-          ],
-          "book": "DraftKings",
-          "checked": 1798633201
-        },
-        "kickoffEpoch": 1798659000,
-        "page": "/football/30-12-2026-manchester-united-sunderland",
-        "pick": "Манчестер Юнайтед победит",
-        "odd": 1.59
+        "home": "Детройт",
+        "away": "Каролина",
+        "kickoff": "22:00",
+        "league": "НХЛ",
+        "game": "Хоккей",
+        "slug": "31-12-2026-detroit-karolina"
       },
       {
-        "home": "Ковентри Сити",
-        "away": "Брентфорд",
-        "kickoff": "22:30",
-        "league": "Английская Премьер-лига",
-        "game": "Футбол",
-        "slug": "30-12-2026-coventry-city-brentford",
-        "line1x2": {
-          "values": [
-            4.4,
-            4.1,
-            1.74
-          ],
-          "book": "DraftKings",
-          "checked": 1798633201
-        },
-        "kickoffEpoch": 1798659000,
-        "page": "/football/30-12-2026-coventry-city-brentford",
-        "pick": "Брентфорд победит",
-        "odd": 1.74
+        "home": "Тампа-Бэй",
+        "away": "Монреаль",
+        "kickoff": "22:00",
+        "league": "НХЛ",
+        "game": "Хоккей",
+        "slug": "31-12-2026-tampabei-monreal"
       },
       {
-        "home": "Кристал Пэлас",
-        "away": "Борнмут",
-        "kickoff": "22:30",
-        "league": "Английская Премьер-лига",
-        "game": "Футбол",
-        "slug": "30-12-2026-crystal-palace-afc-bournemouth",
-        "line1x2": {
-          "values": [
-            3.6,
-            3.65,
-            2.0
-          ],
-          "book": "DraftKings",
-          "checked": 1798633201
-        },
-        "kickoffEpoch": 1798659000,
-        "page": "/football/30-12-2026-crystal-palace-afc-bournemouth",
-        "pick": "тотал больше 2.5",
-        "odd": 1.77
-      },
-      {
-        "home": "Ньюкасл",
-        "away": "Ноттингем Форест",
-        "kickoff": "22:30",
-        "league": "Английская Премьер-лига",
-        "game": "Футбол",
-        "slug": "30-12-2026-newcastle-united-nottingham-forest",
-        "line1x2": {
-          "values": [
-            2.0,
-            3.55,
-            3.7
-          ],
-          "book": "DraftKings",
-          "checked": 1798633201
-        },
-        "kickoffEpoch": 1798659000,
-        "page": "/football/30-12-2026-newcastle-united-nottingham-forest",
-        "pick": "тотал меньше 2.5",
-        "odd": 2.0
-      },
-      {
-        "home": "Астон Вилла",
-        "away": "Ливерпуль",
-        "kickoff": "23:15",
-        "league": "Английская Премьер-лига",
-        "game": "Футбол",
-        "slug": "30-12-2026-aston-villa-liverpool",
-        "line1x2": {
-          "values": [
-            2.5,
-            3.85,
-            2.55
-          ],
-          "book": "DraftKings",
-          "checked": 1798633201
-        },
-        "kickoffEpoch": 1798661700,
-        "page": "/football/30-12-2026-aston-villa-liverpool",
-        "pick": "Астон Вилла победит",
-        "odd": 2.5
-      },
-      {
-        "home": "Ипсвич Таун",
-        "away": "Челси",
-        "kickoff": "23:15",
-        "league": "Английская Премьер-лига",
-        "game": "Футбол",
-        "slug": "30-12-2026-ipswich-town-chelsea",
-        "line1x2": {
-          "values": [
-            5.0,
-            4.0,
-            1.67
-          ],
-          "book": "DraftKings",
-          "checked": 1798633201
-        },
-        "kickoffEpoch": 1798661700,
-        "page": "/football/30-12-2026-ipswich-town-chelsea",
-        "pick": "Челси победит",
-        "odd": 1.67
-      },
-      {
-        "home": "Эшторил",
-        "away": "Alverca",
-        "kickoff": "23:15",
-        "league": "Примейра-лига",
-        "game": "Футбол",
-        "slug": "30-12-2026-estoril-alverca",
-        "line1x2": {
-          "values": [
-            2.65,
-            3.4,
-            2.6
-          ],
-          "book": "DraftKings",
-          "checked": 1798633202
-        },
-        "kickoffEpoch": 1798661700,
-        "page": "/football/30-12-2026-estoril-alverca",
-        "pick": "тотал больше 2.5",
-        "odd": 1.83
+        "home": "Коламбус",
+        "away": "Вашингтон",
+        "kickoff": "22:00",
+        "league": "НХЛ",
+        "game": "Хоккей",
+        "slug": "31-12-2026-kolambus-vashington"
       }
     ]
-  },
-  "hockey": {
-    "date": "2026-12-30",
-    "kind": "hockey",
-    "slug": "",
-    "source": "api-football",
-    "source_url": "",
-    "parlays": [],
-    "matches": []
   },
   "esports": {
     "date": "2026-12-31",
