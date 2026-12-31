@@ -55,24 +55,6 @@
       "source": "sports"
     },
     {
-      "startTime": 1798722600,
-      "kickoff": "16:10",
-      "home": "Аль-Иттифак",
-      "away": "Аль-Фейха",
-      "league": "Саудовская Аравия",
-      "game": "Футбол",
-      "line1x2": {
-        "values": [
-          1.87,
-          3.8,
-          3.55
-        ],
-        "book": "Фонбет",
-        "checked": 1798718887
-      },
-      "source": "sports"
-    },
-    {
       "startTime": 1798723800,
       "kickoff": "16:30",
       "home": "Al Gharraf",
@@ -99,12 +81,12 @@
       "game": "Футбол",
       "line1x2": {
         "values": [
-          2.03,
-          3.65,
-          3.15
+          1.98,
+          3.75,
+          3.25
         ],
         "book": "Фонбет",
-        "checked": 1798718890
+        "checked": 1798729686
       },
       "source": "sports"
     },
@@ -162,12 +144,12 @@
       "game": "Футбол",
       "line1x2": {
         "values": [
-          1.47,
-          4.6,
-          5.9
+          1.48,
+          4.4,
+          5.6
         ],
-        "book": "Фонбет",
-        "checked": 1798718893
+        "book": "Бетсити",
+        "checked": 1798729689
       },
       "source": "sports"
     },
@@ -239,22 +221,6 @@
     {
       "startTime": 1798902000,
       "kickoff": "18:00",
-      "home": "Брентфорд",
-      "away": "Crystal Palace",
-      "league": "АПЛ",
-      "game": "Футбол"
-    },
-    {
-      "startTime": 1798902000,
-      "kickoff": "18:00",
-      "home": "Nottingham Forest",
-      "away": "Фулхэм",
-      "league": "АПЛ",
-      "game": "Футбол"
-    },
-    {
-      "startTime": 1798902000,
-      "kickoff": "18:00",
       "home": "Арсенал",
       "away": "Ипсвич Таун",
       "league": "АПЛ",
@@ -265,6 +231,22 @@
       "kickoff": "18:00",
       "home": "Ливерпуль",
       "away": "Coventry City",
+      "league": "АПЛ",
+      "game": "Футбол"
+    },
+    {
+      "startTime": 1798902000,
+      "kickoff": "18:00",
+      "home": "Брентфорд",
+      "away": "Crystal Palace",
+      "league": "АПЛ",
+      "game": "Футбол"
+    },
+    {
+      "startTime": 1798902000,
+      "kickoff": "18:00",
+      "home": "Nottingham Forest",
+      "away": "Фулхэм",
       "league": "АПЛ",
       "game": "Футбол"
     },
@@ -327,14 +309,6 @@
     {
       "startTime": 1798920000,
       "kickoff": "23:00",
-      "home": "AS Monaco",
-      "away": "OGC Nice",
-      "league": "Лига 1",
-      "game": "Футбол"
-    },
-    {
-      "startTime": 1798920000,
-      "kickoff": "23:00",
       "home": "RCD Espanyol de Barcelona",
       "away": "Барселона",
       "league": "Ла Лига",
@@ -353,6 +327,14 @@
       "kickoff": "23:00",
       "home": "ES Troyes AC",
       "away": "Stade Rennais FC 1901",
+      "league": "Лига 1",
+      "game": "Футбол"
+    },
+    {
+      "startTime": 1798920000,
+      "kickoff": "23:00",
+      "home": "AS Monaco",
+      "away": "OGC Nice",
       "league": "Лига 1",
       "game": "Футбол"
     },
@@ -383,14 +365,6 @@
     {
       "startTime": 1798984800,
       "kickoff": "17:00",
-      "home": "Челси",
-      "away": "Ньюкасл",
-      "league": "АПЛ",
-      "game": "Футбол"
-    },
-    {
-      "startTime": 1798984800,
-      "kickoff": "17:00",
       "home": "Como 1907",
       "away": "Лечче",
       "league": "Серия А",
@@ -399,9 +373,9 @@
     {
       "startTime": 1798984800,
       "kickoff": "17:00",
-      "home": "Udinese Calcio",
-      "away": "Аталанта",
-      "league": "Серия А",
+      "home": "Челси",
+      "away": "Ньюкасл",
+      "league": "АПЛ",
       "game": "Футбол"
     },
     {
@@ -410,6 +384,14 @@
       "home": "Le Mans",
       "away": "Olympique Lyonnais",
       "league": "Лига 1",
+      "game": "Футбол"
+    },
+    {
+      "startTime": 1798984800,
+      "kickoff": "17:00",
+      "home": "Udinese Calcio",
+      "away": "Аталанта",
+      "league": "Серия А",
       "game": "Футбол"
     },
     {
