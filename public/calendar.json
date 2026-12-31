@@ -1,123 +1,6 @@
 {
   "football": [
     {
-      "startTime": 1798715700,
-      "kickoff": "14:15",
-      "home": "Аль-Карх",
-      "away": "Захо",
-      "league": "Ирак",
-      "game": "Футбол",
-      "source": "sports"
-    },
-    {
-      "startTime": 1798715700,
-      "kickoff": "14:15",
-      "home": "Духок",
-      "away": "Аль-Кахрабаа",
-      "league": "Ирак",
-      "game": "Футбол",
-      "source": "sports"
-    },
-    {
-      "startTime": 1798722000,
-      "kickoff": "16:00",
-      "home": "Замалек",
-      "away": "ЕНППИ",
-      "league": "Кубок · Египет",
-      "game": "Футбол",
-      "source": "sports"
-    },
-    {
-      "startTime": 1798722000,
-      "kickoff": "16:00",
-      "home": "Пирамидс",
-      "away": "ФК Национальный банк Египта",
-      "league": "Кубок · Египет",
-      "game": "Футбол",
-      "source": "sports"
-    },
-    {
-      "startTime": 1798722000,
-      "kickoff": "16:00",
-      "home": "Аль-Садака",
-      "away": "Benghazi Al Jadida",
-      "league": "Ливия",
-      "game": "Футбол",
-      "source": "sports"
-    },
-    {
-      "startTime": 1798723800,
-      "kickoff": "16:30",
-      "home": "Al Gharraf",
-      "away": "Аль-Карма",
-      "league": "Ирак",
-      "game": "Футбол",
-      "source": "sports"
-    },
-    {
-      "startTime": 1798723800,
-      "kickoff": "16:30",
-      "home": "Халидж-Сарт",
-      "away": "Аль-Таадди",
-      "league": "Ливия",
-      "game": "Футбол",
-      "source": "sports"
-    },
-    {
-      "startTime": 1798731000,
-      "kickoff": "18:30",
-      "home": "Al Shomooa",
-      "away": "Assabah",
-      "league": "Ливия",
-      "game": "Футбол",
-      "source": "sports"
-    },
-    {
-      "startTime": 1798732800,
-      "kickoff": "19:00",
-      "home": "Нафт Майсан",
-      "away": "Кербела",
-      "league": "Ирак",
-      "game": "Футбол",
-      "source": "sports"
-    },
-    {
-      "startTime": 1798732800,
-      "kickoff": "19:00",
-      "home": "Аль-Хилаль Бенгази",
-      "away": "Аль-Ахли Бенгази",
-      "league": "Ливия",
-      "game": "Футбол",
-      "source": "sports"
-    },
-    {
-      "startTime": 1798732800,
-      "kickoff": "19:00",
-      "home": "N'Zidane",
-      "away": "Кедия",
-      "league": "Мавритания",
-      "game": "Футбол",
-      "source": "sports"
-    },
-    {
-      "startTime": 1798736400,
-      "kickoff": "20:00",
-      "home": "Nouakchott Academy",
-      "away": "АС Дуан",
-      "league": "Мавритания",
-      "game": "Футбол",
-      "source": "sports"
-    },
-    {
-      "startTime": 1798746600,
-      "kickoff": "22:50",
-      "home": "Жендрим",
-      "away": "СНИМ",
-      "league": "Мавритания",
-      "game": "Футбол",
-      "source": "sports"
-    },
-    {
       "startTime": 1798833600,
       "kickoff": "23:00",
       "home": "Лидс",
@@ -168,22 +51,6 @@
     {
       "startTime": 1798902000,
       "kickoff": "18:00",
-      "home": "Ливерпуль",
-      "away": "Coventry City",
-      "league": "АПЛ",
-      "game": "Футбол"
-    },
-    {
-      "startTime": 1798902000,
-      "kickoff": "18:00",
-      "home": "Брентфорд",
-      "away": "Crystal Palace",
-      "league": "АПЛ",
-      "game": "Футбол"
-    },
-    {
-      "startTime": 1798902000,
-      "kickoff": "18:00",
       "home": "Nottingham Forest",
       "away": "Фулхэм",
       "league": "АПЛ",
@@ -194,6 +61,22 @@
       "kickoff": "18:00",
       "home": "Арсенал",
       "away": "Ипсвич Таун",
+      "league": "АПЛ",
+      "game": "Футбол"
+    },
+    {
+      "startTime": 1798902000,
+      "kickoff": "18:00",
+      "home": "Ливерпуль",
+      "away": "Coventry City",
+      "league": "АПЛ",
+      "game": "Футбол"
+    },
+    {
+      "startTime": 1798902000,
+      "kickoff": "18:00",
+      "home": "Брентфорд",
+      "away": "Crystal Palace",
       "league": "АПЛ",
       "game": "Футбол"
     },
@@ -232,17 +115,17 @@
     {
       "startTime": 1798911000,
       "kickoff": "20:30",
-      "home": "Борнмут",
-      "away": "Астон Вилла",
-      "league": "АПЛ",
+      "home": "Real Sociedad de Fútbol",
+      "away": "CA Osasuna",
+      "league": "Ла Лига",
       "game": "Футбол"
     },
     {
       "startTime": 1798911000,
       "kickoff": "20:30",
-      "home": "Real Sociedad de Fútbol",
-      "away": "CA Osasuna",
-      "league": "Ла Лига",
+      "home": "Борнмут",
+      "away": "Астон Вилла",
+      "league": "АПЛ",
       "game": "Футбол"
     },
     {
@@ -251,6 +134,14 @@
       "home": "Монца",
       "away": "Милан",
       "league": "Серия А",
+      "game": "Футбол"
+    },
+    {
+      "startTime": 1798920000,
+      "kickoff": "23:00",
+      "home": "Toulouse",
+      "away": "Angers SCO",
+      "league": "Лига 1",
       "game": "Футбол"
     },
     {
@@ -286,14 +177,6 @@
       "game": "Футбол"
     },
     {
-      "startTime": 1798920000,
-      "kickoff": "23:00",
-      "home": "Toulouse",
-      "away": "Angers SCO",
-      "league": "Лига 1",
-      "game": "Футбол"
-    },
-    {
       "startTime": 1798921800,
       "kickoff": "23:30",
       "home": "Sporting Clube de Portugal",
@@ -320,6 +203,14 @@
     {
       "startTime": 1798984800,
       "kickoff": "17:00",
+      "home": "Como 1907",
+      "away": "Лечче",
+      "league": "Серия А",
+      "game": "Футбол"
+    },
+    {
+      "startTime": 1798984800,
+      "kickoff": "17:00",
       "home": "Udinese Calcio",
       "away": "Аталанта",
       "league": "Серия А",
@@ -339,14 +230,6 @@
       "home": "Челси",
       "away": "Ньюкасл",
       "league": "АПЛ",
-      "game": "Футбол"
-    },
-    {
-      "startTime": 1798984800,
-      "kickoff": "17:00",
-      "home": "Como 1907",
-      "away": "Лечче",
-      "league": "Серия А",
       "game": "Футбол"
     },
     {
@@ -416,17 +299,17 @@
     {
       "startTime": 1799005500,
       "kickoff": "22:45",
-      "home": "Болонья",
-      "away": "Ювентус",
-      "league": "Серия А",
+      "home": "Racing Club de Lens",
+      "away": "Paris Saint-Germain",
+      "league": "Лига 1",
       "game": "Футбол"
     },
     {
       "startTime": 1799005500,
       "kickoff": "22:45",
-      "home": "Racing Club de Lens",
-      "away": "Paris Saint-Germain",
-      "league": "Лига 1",
+      "home": "Болонья",
+      "away": "Ювентус",
+      "league": "Серия А",
       "game": "Футбол"
     },
     {
@@ -444,50 +327,26 @@
       "away": "Rio Ave",
       "league": "Примейра-лига",
       "game": "Футбол"
+    },
+    {
+      "startTime": 1799092800,
+      "kickoff": "23:00",
+      "home": "Real Betis Balompié",
+      "away": "Deportivo Alavés",
+      "league": "Ла Лига",
+      "game": "Футбол"
+    },
+    {
+      "startTime": 1799093700,
+      "kickoff": "23:15",
+      "home": "GD Estoril Praia",
+      "away": "CS Marítimo",
+      "league": "Примейра-лига",
+      "game": "Футбол"
     }
   ],
-  "footballDate": "2026-12-31",
+  "footballDate": "2027-01-01",
   "hockey": [
-    {
-      "startTime": 1798743600,
-      "kickoff": "22:00",
-      "home": "Оттава",
-      "away": "Питтсбург",
-      "league": "НХЛ",
-      "game": "Хоккей"
-    },
-    {
-      "startTime": 1798743600,
-      "kickoff": "22:00",
-      "home": "Детройт",
-      "away": "Каролина",
-      "league": "НХЛ",
-      "game": "Хоккей"
-    },
-    {
-      "startTime": 1798743600,
-      "kickoff": "22:00",
-      "home": "Тампа-Бэй",
-      "away": "Монреаль",
-      "league": "НХЛ",
-      "game": "Хоккей"
-    },
-    {
-      "startTime": 1798743600,
-      "kickoff": "22:00",
-      "home": "Коламбус",
-      "away": "Вашингтон",
-      "league": "НХЛ",
-      "game": "Хоккей"
-    },
-    {
-      "startTime": 1798747200,
-      "kickoff": "23:00",
-      "home": "Вегас",
-      "away": "Сент-Луис",
-      "league": "НХЛ",
-      "game": "Хоккей"
-    },
     {
       "startTime": 1798758000,
       "kickoff": "02:00",
@@ -671,7 +530,39 @@
       "away": "Эдмонтон",
       "league": "НХЛ",
       "game": "Хоккей"
+    },
+    {
+      "startTime": 1799017200,
+      "kickoff": "02:00",
+      "home": "Нью-Йорк Рейнджерс",
+      "away": "Коламбус",
+      "league": "НХЛ",
+      "game": "Хоккей"
+    },
+    {
+      "startTime": 1799020800,
+      "kickoff": "03:00",
+      "home": "Сент-Луис",
+      "away": "Калгари",
+      "league": "НХЛ",
+      "game": "Хоккей"
+    },
+    {
+      "startTime": 1799024400,
+      "kickoff": "04:00",
+      "home": "Анахайм",
+      "away": "Филадельфия",
+      "league": "НХЛ",
+      "game": "Хоккей"
+    },
+    {
+      "startTime": 1799024400,
+      "kickoff": "04:00",
+      "home": "Сиэтл",
+      "away": "Ванкувер",
+      "league": "НХЛ",
+      "game": "Хоккей"
     }
   ],
-  "hockeyDate": "2026-12-31"
+  "hockeyDate": "2027-01-01"
 }
