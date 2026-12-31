@@ -1,24 +1,6 @@
 {
   "football": [
     {
-      "startTime": 1798682400,
-      "kickoff": "05:00",
-      "home": "Картахинес",
-      "away": "Депортиво Саприсса",
-      "league": "Коста-Рика",
-      "game": "Футбол",
-      "line1x2": {
-        "values": [
-          3.2,
-          2.75,
-          2.4
-        ],
-        "book": "Фонбет",
-        "checked": 1798675685
-      },
-      "source": "sports"
-    },
-    {
       "startTime": 1798704000,
       "kickoff": "11:00",
       "home": "Сентрал Кост Маринерс",
@@ -28,11 +10,11 @@
       "line1x2": {
         "values": [
           4.7,
-          4.15,
-          1.63
+          4.1,
+          1.65
         ],
         "book": "Фонбет",
-        "checked": 1798675687
+        "checked": 1798686486
       },
       "source": "sports"
     },
@@ -95,7 +77,7 @@
           3.55
         ],
         "book": "Фонбет",
-        "checked": 1798675690
+        "checked": 1798686489
       },
       "source": "sports"
     },
@@ -135,12 +117,12 @@
       "game": "Футбол",
       "line1x2": {
         "values": [
-          1.97,
-          3.75,
+          1.95,
+          3.8,
           3.25
         ],
         "book": "Фонбет",
-        "checked": 1798675693
+        "checked": 1798686492
       },
       "source": "sports"
     },
@@ -198,12 +180,12 @@
       "game": "Футбол",
       "line1x2": {
         "values": [
-          1.47,
+          1.45,
           4.5,
           5.7
         ],
         "book": "Фонбет",
-        "checked": 1798675696
+        "checked": 1798686493
       },
       "source": "sports"
     },
@@ -267,14 +249,6 @@
     {
       "startTime": 1798902000,
       "kickoff": "18:00",
-      "home": "Сандерленд",
-      "away": "Халл Сити",
-      "league": "АПЛ",
-      "game": "Футбол"
-    },
-    {
-      "startTime": 1798902000,
-      "kickoff": "18:00",
       "home": "Брентфорд",
       "away": "Crystal Palace",
       "league": "АПЛ",
@@ -301,6 +275,14 @@
       "kickoff": "18:00",
       "home": "Ливерпуль",
       "away": "Coventry City",
+      "league": "АПЛ",
+      "game": "Футбол"
+    },
+    {
+      "startTime": 1798902000,
+      "kickoff": "18:00",
+      "home": "Сандерленд",
+      "away": "Халл Сити",
       "league": "АПЛ",
       "game": "Футбол"
     },
@@ -355,14 +337,6 @@
     {
       "startTime": 1798920000,
       "kickoff": "23:00",
-      "home": "Toulouse",
-      "away": "Angers SCO",
-      "league": "Лига 1",
-      "game": "Футбол"
-    },
-    {
-      "startTime": 1798920000,
-      "kickoff": "23:00",
       "home": "AS Monaco",
       "away": "OGC Nice",
       "league": "Лига 1",
@@ -393,6 +367,14 @@
       "game": "Футбол"
     },
     {
+      "startTime": 1798920000,
+      "kickoff": "23:00",
+      "home": "Toulouse",
+      "away": "Angers SCO",
+      "league": "Лига 1",
+      "game": "Футбол"
+    },
+    {
       "startTime": 1798921800,
       "kickoff": "23:30",
       "home": "Sporting Clube de Portugal",
@@ -419,22 +401,6 @@
     {
       "startTime": 1798984800,
       "kickoff": "17:00",
-      "home": "Челси",
-      "away": "Ньюкасл",
-      "league": "АПЛ",
-      "game": "Футбол"
-    },
-    {
-      "startTime": 1798984800,
-      "kickoff": "17:00",
-      "home": "Como 1907",
-      "away": "Лечче",
-      "league": "Серия А",
-      "game": "Футбол"
-    },
-    {
-      "startTime": 1798984800,
-      "kickoff": "17:00",
       "home": "Udinese Calcio",
       "away": "Аталанта",
       "league": "Серия А",
@@ -446,6 +412,22 @@
       "home": "Le Mans",
       "away": "Olympique Lyonnais",
       "league": "Лига 1",
+      "game": "Футбол"
+    },
+    {
+      "startTime": 1798984800,
+      "kickoff": "17:00",
+      "home": "Челси",
+      "away": "Ньюкасл",
+      "league": "АПЛ",
+      "game": "Футбол"
+    },
+    {
+      "startTime": 1798984800,
+      "kickoff": "17:00",
+      "home": "Como 1907",
+      "away": "Лечче",
+      "league": "Серия А",
       "game": "Футбол"
     },
     {
@@ -499,25 +481,17 @@
     {
       "startTime": 1798997400,
       "kickoff": "20:30",
-      "home": "Real Racing Club de Santander",
-      "away": "Атлетик Бильбао",
-      "league": "Ла Лига",
-      "game": "Футбол"
-    },
-    {
-      "startTime": 1798997400,
-      "kickoff": "20:30",
       "home": "Málaga CF",
       "away": "Elche CF",
       "league": "Ла Лига",
       "game": "Футбол"
     },
     {
-      "startTime": 1799005500,
-      "kickoff": "22:45",
-      "home": "Racing Club de Lens",
-      "away": "Paris Saint-Germain",
-      "league": "Лига 1",
+      "startTime": 1798997400,
+      "kickoff": "20:30",
+      "home": "Real Racing Club de Santander",
+      "away": "Атлетик Бильбао",
+      "league": "Ла Лига",
       "game": "Футбол"
     },
     {
@@ -526,6 +500,14 @@
       "home": "Болонья",
       "away": "Ювентус",
       "league": "Серия А",
+      "game": "Футбол"
+    },
+    {
+      "startTime": 1799005500,
+      "kickoff": "22:45",
+      "home": "Racing Club de Lens",
+      "away": "Paris Saint-Germain",
+      "league": "Лига 1",
       "game": "Футбол"
     },
     {
@@ -547,22 +529,6 @@
   ],
   "footballDate": "2026-12-31",
   "hockey": [
-    {
-      "startTime": 1798684200,
-      "kickoff": "05:30",
-      "home": "Ванкувер",
-      "away": "Сиэтл",
-      "league": "НХЛ",
-      "game": "Хоккей"
-    },
-    {
-      "startTime": 1798686000,
-      "kickoff": "06:00",
-      "home": "Лос-Анджелес",
-      "away": "Торонто",
-      "league": "НХЛ",
-      "game": "Хоккей"
-    },
     {
       "startTime": 1798743600,
       "kickoff": "22:00",
