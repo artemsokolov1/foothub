@@ -59,6 +59,14 @@
     {
       "startTime": 1798902000,
       "kickoff": "18:00",
+      "home": "Nottingham Forest",
+      "away": "Фулхэм",
+      "league": "АПЛ",
+      "game": "Футбол"
+    },
+    {
+      "startTime": 1798902000,
+      "kickoff": "18:00",
       "home": "Арсенал",
       "away": "Ипсвич Таун",
       "league": "АПЛ",
@@ -77,14 +85,6 @@
       "kickoff": "18:00",
       "home": "Брентфорд",
       "away": "Crystal Palace",
-      "league": "АПЛ",
-      "game": "Футбол"
-    },
-    {
-      "startTime": 1798902000,
-      "kickoff": "18:00",
-      "home": "Nottingham Forest",
-      "away": "Фулхэм",
       "league": "АПЛ",
       "game": "Футбол"
     },
@@ -139,6 +139,14 @@
     {
       "startTime": 1798920000,
       "kickoff": "23:00",
+      "home": "ES Troyes AC",
+      "away": "Stade Rennais FC 1901",
+      "league": "Лига 1",
+      "game": "Футбол"
+    },
+    {
+      "startTime": 1798920000,
+      "kickoff": "23:00",
       "home": "AS Monaco",
       "away": "OGC Nice",
       "league": "Лига 1",
@@ -157,14 +165,6 @@
       "kickoff": "23:00",
       "home": "Lorient",
       "away": "AJ Auxerre",
-      "league": "Лига 1",
-      "game": "Футбол"
-    },
-    {
-      "startTime": 1798920000,
-      "kickoff": "23:00",
-      "home": "ES Troyes AC",
-      "away": "Stade Rennais FC 1901",
       "league": "Лига 1",
       "game": "Футбол"
     },
@@ -251,16 +251,16 @@
     {
       "startTime": 1798992900,
       "kickoff": "19:15",
-      "home": "Paris",
-      "away": "Le Havre AC",
+      "home": "Lille OSC",
+      "away": "RC Strasbourg Alsace",
       "league": "Лига 1",
       "game": "Футбол"
     },
     {
       "startTime": 1798992900,
       "kickoff": "19:15",
-      "home": "Lille OSC",
-      "away": "RC Strasbourg Alsace",
+      "home": "Paris",
+      "away": "Le Havre AC",
       "league": "Лига 1",
       "game": "Футбол"
     },
