@@ -1,14 +1,6 @@
 {
   "football": [
     {
-      "startTime": 1798833600,
-      "kickoff": "23:00",
-      "home": "Лидс",
-      "away": "Эвертон",
-      "league": "АПЛ",
-      "game": "Футбол"
-    },
-    {
       "startTime": 1798889400,
       "kickoff": "14:30",
       "home": "Кальяри",
@@ -35,16 +27,16 @@
     {
       "startTime": 1798898400,
       "kickoff": "17:00",
-      "home": "Фиорентина",
-      "away": "Лацио",
+      "home": "Торино",
+      "away": "Venezia",
       "league": "Серия А",
       "game": "Футбол"
     },
     {
       "startTime": 1798898400,
       "kickoff": "17:00",
-      "home": "Торино",
-      "away": "Venezia",
+      "home": "Фиорентина",
+      "away": "Лацио",
       "league": "Серия А",
       "game": "Футбол"
     },
@@ -139,14 +131,6 @@
     {
       "startTime": 1798920000,
       "kickoff": "23:00",
-      "home": "Toulouse",
-      "away": "Angers SCO",
-      "league": "Лига 1",
-      "game": "Футбол"
-    },
-    {
-      "startTime": 1798920000,
-      "kickoff": "23:00",
       "home": "AS Monaco",
       "away": "OGC Nice",
       "league": "Лига 1",
@@ -173,6 +157,14 @@
       "kickoff": "23:00",
       "home": "ES Troyes AC",
       "away": "Stade Rennais FC 1901",
+      "league": "Лига 1",
+      "game": "Футбол"
+    },
+    {
+      "startTime": 1798920000,
+      "kickoff": "23:00",
+      "home": "Toulouse",
+      "away": "Angers SCO",
       "league": "Лига 1",
       "game": "Футбол"
     },
@@ -211,14 +203,6 @@
     {
       "startTime": 1798984800,
       "kickoff": "17:00",
-      "home": "Udinese Calcio",
-      "away": "Аталанта",
-      "league": "Серия А",
-      "game": "Футбол"
-    },
-    {
-      "startTime": 1798984800,
-      "kickoff": "17:00",
       "home": "Le Mans",
       "away": "Olympique Lyonnais",
       "league": "Лига 1",
@@ -230,6 +214,14 @@
       "home": "Челси",
       "away": "Ньюкасл",
       "league": "АПЛ",
+      "game": "Футбол"
+    },
+    {
+      "startTime": 1798984800,
+      "kickoff": "17:00",
+      "home": "Udinese Calcio",
+      "away": "Аталанта",
+      "league": "Серия А",
       "game": "Футбол"
     },
     {
@@ -283,16 +275,16 @@
     {
       "startTime": 1798997400,
       "kickoff": "20:30",
-      "home": "Málaga CF",
-      "away": "Elche CF",
+      "home": "Real Racing Club de Santander",
+      "away": "Атлетик Бильбао",
       "league": "Ла Лига",
       "game": "Футбол"
     },
     {
       "startTime": 1798997400,
       "kickoff": "20:30",
-      "home": "Real Racing Club de Santander",
-      "away": "Атлетик Бильбао",
+      "home": "Málaga CF",
+      "away": "Elche CF",
       "league": "Ла Лига",
       "game": "Футбол"
     },
@@ -343,42 +335,74 @@
       "away": "CS Marítimo",
       "league": "Примейра-лига",
       "game": "Футбол"
+    },
+    {
+      "startTime": 1799170200,
+      "kickoff": "20:30",
+      "home": "Дженоа",
+      "away": "Монца",
+      "league": "Серия А",
+      "game": "Футбол"
+    },
+    {
+      "startTime": 1799170200,
+      "kickoff": "20:30",
+      "home": "Venezia",
+      "away": "Рома",
+      "league": "Серия А",
+      "game": "Футбол"
+    },
+    {
+      "startTime": 1799177400,
+      "kickoff": "22:30",
+      "home": "Брайтон",
+      "away": "Борнмут",
+      "league": "АПЛ",
+      "game": "Футбол"
+    },
+    {
+      "startTime": 1799177400,
+      "kickoff": "22:30",
+      "home": "Эвертон",
+      "away": "Астон Вилла",
+      "league": "АПЛ",
+      "game": "Футбол"
+    },
+    {
+      "startTime": 1799177400,
+      "kickoff": "22:30",
+      "home": "Арсенал",
+      "away": "Брентфорд",
+      "league": "АПЛ",
+      "game": "Футбол"
+    },
+    {
+      "startTime": 1799177400,
+      "kickoff": "22:30",
+      "home": "Nottingham Forest",
+      "away": "Халл Сити",
+      "league": "АПЛ",
+      "game": "Футбол"
+    },
+    {
+      "startTime": 1799178300,
+      "kickoff": "22:45",
+      "home": "Милан",
+      "away": "Фиорентина",
+      "league": "Серия А",
+      "game": "Футбол"
+    },
+    {
+      "startTime": 1799180100,
+      "kickoff": "23:15",
+      "home": "Сандерленд",
+      "away": "Ливерпуль",
+      "league": "АПЛ",
+      "game": "Футбол"
     }
   ],
-  "footballDate": "2027-01-01",
+  "footballDate": "2027-01-02",
   "hockey": [
-    {
-      "startTime": 1798830000,
-      "kickoff": "22:00",
-      "home": "Нэшвилл",
-      "away": "Флорида",
-      "league": "НХЛ",
-      "game": "Хоккей"
-    },
-    {
-      "startTime": 1798833600,
-      "kickoff": "23:00",
-      "home": "Чикаго",
-      "away": "Бостон",
-      "league": "НХЛ",
-      "game": "Хоккей"
-    },
-    {
-      "startTime": 1798837200,
-      "kickoff": "00:00",
-      "home": "Анахайм",
-      "away": "Нью-Джерси",
-      "league": "НХЛ",
-      "game": "Хоккей"
-    },
-    {
-      "startTime": 1798837200,
-      "kickoff": "00:00",
-      "home": "Сан-Хосе",
-      "away": "Филадельфия",
-      "league": "НХЛ",
-      "game": "Хоккей"
-    },
     {
       "startTime": 1798844400,
       "kickoff": "02:00",
@@ -538,7 +562,63 @@
       "away": "Ванкувер",
       "league": "НХЛ",
       "game": "Хоккей"
+    },
+    {
+      "startTime": 1799109000,
+      "kickoff": "03:30",
+      "home": "Баффало",
+      "away": "Виннипег",
+      "league": "НХЛ",
+      "game": "Хоккей"
+    },
+    {
+      "startTime": 1799109000,
+      "kickoff": "03:30",
+      "home": "Монреаль",
+      "away": "Чикаго",
+      "league": "НХЛ",
+      "game": "Хоккей"
+    },
+    {
+      "startTime": 1799109000,
+      "kickoff": "03:30",
+      "home": "Вашингтон",
+      "away": "Торонто",
+      "league": "НХЛ",
+      "game": "Хоккей"
+    },
+    {
+      "startTime": 1799110800,
+      "kickoff": "04:00",
+      "home": "Даллас",
+      "away": "Детройт",
+      "league": "НХЛ",
+      "game": "Хоккей"
+    },
+    {
+      "startTime": 1799114400,
+      "kickoff": "05:00",
+      "home": "Колорадо",
+      "away": "Вегас",
+      "league": "НХЛ",
+      "game": "Хоккей"
+    },
+    {
+      "startTime": 1799118000,
+      "kickoff": "06:00",
+      "home": "Лос-Анджелес",
+      "away": "Филадельфия",
+      "league": "НХЛ",
+      "game": "Хоккей"
+    },
+    {
+      "startTime": 1799118000,
+      "kickoff": "06:00",
+      "home": "Сан-Хосе",
+      "away": "Нью-Джерси",
+      "league": "НХЛ",
+      "game": "Хоккей"
     }
   ],
-  "hockeyDate": "2027-01-01"
+  "hockeyDate": "2027-01-02"
 }
