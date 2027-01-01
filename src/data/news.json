@@ -3,34 +3,34 @@
   "source": "Спорт-Экспресс",
   "items": [
     {
+      "title": "Романо: «ПСЖ» готовит новые контракты для Дембеле и Кварацхелии с повышением зарплаты",
+      "url": "https://www.sport-express.ru/football/france/news/romano-pszh-gotovit-novye-kontrakty-dlya-dembele-i-kvarachelii-s-povysheniem-zarplaty-2491780/",
+      "source": "Спорт-Экспресс",
+      "hours": 0.8
+    },
+    {
       "title": "«Зенит» поздравил Романа Вегу с 23-летием",
       "url": "https://www.sport-express.ru/football/rfpl/news/zenit-pozdravil-romana-vegu-s-23-letiem-2491772/",
       "source": "Спорт-Экспресс",
-      "hours": 0.4
+      "hours": 1.2
     },
     {
       "title": "Экс-тренер «Реала» заявил, что Куртуа допустил всего три ошибки за пять лет",
       "url": "https://www.sport-express.ru/football/spain/news/eks-trener-reala-zayavil-chto-kurtua-dopustil-vsego-tri-oshibki-za-pyat-let-2491752/",
       "source": "Спорт-Экспресс",
-      "hours": 0.6
+      "hours": 1.4
     },
     {
       "title": "Синеоков назначен главным тренером «Нефтехимика»",
       "url": "https://www.sport-express.ru/football/rus_d1/news/sineokov-naznachen-glavnym-trenerom-neftehimika-2491768/",
       "source": "Спорт-Экспресс",
-      "hours": 1.3
+      "hours": 2.1
     },
     {
       "title": "Спортивный директор «Факела» Пименов: «Сделаем все, чтобы 2027 год стал успешным для клуба»",
       "url": "https://www.sport-express.ru/football/rfpl/news/sportivnyy-direktor-fakela-pimenov-sdelaem-vse-chtoby-2027-god-stal-uspeshnym-dlya-kluba-2491762/",
       "source": "Спорт-Экспресс",
-      "hours": 2.1
-    },
-    {
-      "title": "«Спартак» поздравил Даку с днем рождения",
-      "url": "https://www.sport-express.ru/football/rfpl/news/spartak-pozdravil-daku-s-dnem-rozhdeniya-2491759/",
-      "source": "Спорт-Экспресс",
-      "hours": 2.4
+      "hours": 2.9
     }
   ]
 }
