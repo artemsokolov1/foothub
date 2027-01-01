@@ -35,16 +35,16 @@
     {
       "startTime": 1798898400,
       "kickoff": "17:00",
-      "home": "Фиорентина",
-      "away": "Лацио",
+      "home": "Торино",
+      "away": "Venezia",
       "league": "Серия А",
       "game": "Футбол"
     },
     {
       "startTime": 1798898400,
       "kickoff": "17:00",
-      "home": "Торино",
-      "away": "Venezia",
+      "home": "Фиорентина",
+      "away": "Лацио",
       "league": "Серия А",
       "game": "Футбол"
     },
@@ -53,6 +53,14 @@
       "kickoff": "18:00",
       "home": "Сандерленд",
       "away": "Халл Сити",
+      "league": "АПЛ",
+      "game": "Футбол"
+    },
+    {
+      "startTime": 1798902000,
+      "kickoff": "18:00",
+      "home": "Ливерпуль",
+      "away": "Coventry City",
       "league": "АПЛ",
       "game": "Футбол"
     },
@@ -77,14 +85,6 @@
       "kickoff": "18:00",
       "home": "Арсенал",
       "away": "Ипсвич Таун",
-      "league": "АПЛ",
-      "game": "Футбол"
-    },
-    {
-      "startTime": 1798902000,
-      "kickoff": "18:00",
-      "home": "Ливерпуль",
-      "away": "Coventry City",
       "league": "АПЛ",
       "game": "Футбол"
     },
@@ -203,14 +203,6 @@
     {
       "startTime": 1798984800,
       "kickoff": "17:00",
-      "home": "Челси",
-      "away": "Ньюкасл",
-      "league": "АПЛ",
-      "game": "Футбол"
-    },
-    {
-      "startTime": 1798984800,
-      "kickoff": "17:00",
       "home": "Udinese Calcio",
       "away": "Аталанта",
       "league": "Серия А",
@@ -222,6 +214,14 @@
       "home": "Le Mans",
       "away": "Olympique Lyonnais",
       "league": "Лига 1",
+      "game": "Футбол"
+    },
+    {
+      "startTime": 1798984800,
+      "kickoff": "17:00",
+      "home": "Челси",
+      "away": "Ньюкасл",
+      "league": "АПЛ",
       "game": "Футбол"
     },
     {
@@ -251,16 +251,16 @@
     {
       "startTime": 1798992900,
       "kickoff": "19:15",
-      "home": "Lille OSC",
-      "away": "RC Strasbourg Alsace",
+      "home": "Paris",
+      "away": "Le Havre AC",
       "league": "Лига 1",
       "game": "Футбол"
     },
     {
       "startTime": 1798992900,
       "kickoff": "19:15",
-      "home": "Paris",
-      "away": "Le Havre AC",
+      "home": "Lille OSC",
+      "away": "RC Strasbourg Alsace",
       "league": "Лига 1",
       "game": "Футбол"
     },
