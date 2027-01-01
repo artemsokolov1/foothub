@@ -3,34 +3,34 @@
   "source": "Спорт-Экспресс",
   "items": [
     {
+      "title": "«Спартак» поздравил Даку с днем рождения",
+      "url": "https://www.sport-express.ru/football/rfpl/news/spartak-pozdravil-daku-s-dnem-rozhdeniya-2491759/",
+      "source": "Спорт-Экспресс",
+      "hours": 0.2
+    },
+    {
+      "title": "Холанн рассказал, почему Бекхэму не понравился его рождественский подарок",
+      "url": "https://www.sport-express.ru/football/news/holann-rasskazal-pochemu-bekhemu-ne-ponravilsya-ego-rozhdestvenskiy-podarok-2491749/",
+      "source": "Спорт-Экспресс",
+      "hours": 0.4
+    },
+    {
+      "title": "Лещенко пожелал «Динамо» чемпионства в 2027 году: «Команда к этому готова»",
+      "url": "https://www.sport-express.ru/football/rfpl/news/leschenko-pozhelal-dinamo-chempionstva-v-2027-godu-komanda-k-etomu-gotova-2491737/",
+      "source": "Спорт-Экспресс",
+      "hours": 2.1
+    },
+    {
+      "title": "Расписание матчей и трансляций 19-го тура АПЛ",
+      "url": "https://www.sport-express.ru/football/england/news/apl-2026-27-raspisanie-matchey-19-go-tura-chempionata-anglii-s-1-po-3-yanvarya-2027-goda-gde-smotret-translyacii-2490605/",
+      "source": "Спорт-Экспресс",
+      "hours": 2.3
+    },
+    {
       "title": "Аргентинский защитник Баэс перешел из «Атланта Юнайтед» в «Интер Майами»",
       "url": "https://www.sport-express.ru/football/mls/news/argentinskiy-zaschitnik-baes-pereshel-iz-atlanta-yunayted-v-inter-mayami-2491722/",
       "source": "Спорт-Экспресс",
-      "hours": 3.6
-    },
-    {
-      "title": "Сафонов пожелал болельщикам в новом году не бояться желать и стремиться к мечте",
-      "url": "https://www.sport-express.ru/football/france/news/safonov-pozhelal-bolelschikam-v-novom-godu-ne-boyatsya-zhelat-i-stremitsya-k-mechte-2491708/",
-      "source": "Спорт-Экспресс",
-      "hours": 8.0
-    },
-    {
-      "title": "Эндрик получил перелом и выбыл на несколько месяцев",
-      "url": "https://www.sport-express.ru/football/spain/news/endrik-poluchil-perelom-i-vybyl-na-neskolko-mesyacev-2491680/",
-      "source": "Спорт-Экспресс",
-      "hours": 12.7
-    },
-    {
-      "title": "«Реал» объявил о переходе 16-летнего Габриэла из «Манчестер Юнайтед»",
-      "url": "https://www.sport-express.ru/football/transfers/news/real-obyavil-o-perehode-16-letnego-gabriela-iz-manchester-yunayted-2491679/",
-      "source": "Спорт-Экспресс",
-      "hours": 12.8
-    },
-    {
-      "title": "Паредес опередил Месси в голосовании за звание лучшего футболиста года в Америке",
-      "url": "https://www.sport-express.ru/football/foreign/news/leandro-paredes-operedil-lionelya-messi-v-golosovanii-za-zvanie-luchshego-futbolista-2026-goda-v-amerike-2491673/",
-      "source": "Спорт-Экспресс",
-      "hours": 13.6
+      "hours": 6.6
     }
   ]
 }

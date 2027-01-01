@@ -17,17 +17,17 @@
         "slug": "01-01-2027-leeds-united-everton",
         "line1x2": {
           "values": [
-            1.83,
+            1.87,
             3.45,
-            4.7
+            4.5
           ],
           "book": "DraftKings",
-          "checked": 1798784454
+          "checked": 1798795202
         },
         "kickoffEpoch": 1798833600,
         "page": "/football/01-01-2027-leeds-united-everton",
         "pick": "Лидс победит",
-        "odd": 1.83
+        "odd": 1.87
       }
     ]
   },
