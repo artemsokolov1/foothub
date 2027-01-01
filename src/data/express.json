@@ -1,16 +1,38 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "football": {
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "kind": "football",
     "slug": "",
     "source": "api-football",
     "source_url": "",
     "parlays": [],
-    "matches": []
+    "matches": [
+      {
+        "home": "Лидс",
+        "away": "Эвертон",
+        "kickoff": "23:00",
+        "league": "Английская Премьер-лига",
+        "game": "Футбол",
+        "slug": "01-01-2027-leeds-united-everton",
+        "line1x2": {
+          "values": [
+            1.83,
+            3.45,
+            4.7
+          ],
+          "book": "DraftKings",
+          "checked": 1798784454
+        },
+        "kickoffEpoch": 1798833600,
+        "page": "/football/01-01-2027-leeds-united-everton",
+        "pick": "Лидс победит",
+        "odd": 1.83
+      }
+    ]
   },
   "hockey": {
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "kind": "hockey",
     "slug": "",
     "source": "api-football",
@@ -18,36 +40,20 @@
     "parlays": [],
     "matches": [
       {
-        "home": "Оттава",
-        "away": "Питтсбург",
+        "home": "Нэшвилл",
+        "away": "Флорида",
         "kickoff": "22:00",
         "league": "НХЛ",
         "game": "Хоккей",
-        "slug": "31-12-2026-ottava-pittsburg"
+        "slug": "01-01-2027-neshvill-florida"
       },
       {
-        "home": "Детройт",
-        "away": "Каролина",
-        "kickoff": "22:00",
+        "home": "Чикаго",
+        "away": "Бостон",
+        "kickoff": "23:00",
         "league": "НХЛ",
         "game": "Хоккей",
-        "slug": "31-12-2026-detroit-karolina"
-      },
-      {
-        "home": "Тампа-Бэй",
-        "away": "Монреаль",
-        "kickoff": "22:00",
-        "league": "НХЛ",
-        "game": "Хоккей",
-        "slug": "31-12-2026-tampabei-monreal"
-      },
-      {
-        "home": "Коламбус",
-        "away": "Вашингтон",
-        "kickoff": "22:00",
-        "league": "НХЛ",
-        "game": "Хоккей",
-        "slug": "31-12-2026-kolambus-vashington"
+        "slug": "01-01-2027-chikago-boston"
       }
     ]
   },

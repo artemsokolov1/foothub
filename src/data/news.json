@@ -1,36 +1,36 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "source": "Спорт-Экспресс",
   "items": [
     {
-      "title": "Вратарь «Реала» Куртуа выбыл на три недели из-за травмы голеностопа",
-      "url": "https://www.sport-express.ru/football/spain/news/vratar-reala-kurtua-vybyl-na-tri-nedeli-iz-za-travmy-golenostopa-2491641/",
+      "title": "Аргентинский защитник Баэс перешел из «Атланта Юнайтед» в «Интер Майами»",
+      "url": "https://www.sport-express.ru/football/mls/news/argentinskiy-zaschitnik-baes-pereshel-iz-atlanta-yunayted-v-inter-mayami-2491722/",
       "source": "Спорт-Экспресс",
-      "hours": 0.2
+      "hours": 3.6
     },
     {
-      "title": "«Сантос» продолжит выплачивать зарплату семье погибшего вратаря Диогенеса",
-      "url": "https://www.sport-express.ru/football/braziliya/news/santos-prodolzhit-vyplachivat-zarplatu-pogibshemu-vrataryu-diogenesu-2491637/",
+      "title": "Сафонов пожелал болельщикам в новом году не бояться желать и стремиться к мечте",
+      "url": "https://www.sport-express.ru/football/france/news/safonov-pozhelal-bolelschikam-v-novom-godu-ne-boyatsya-zhelat-i-stremitsya-k-mechte-2491708/",
       "source": "Спорт-Экспресс",
-      "hours": 0.6
+      "hours": 8.0
     },
     {
-      "title": "«Манчестер Юнайтед» сделал запрос о трансфере Влаховича",
-      "url": "https://www.sport-express.ru/football/england/news/manchester-yunayted-sdelal-zapros-o-transfere-vlahovicha-2491638/",
+      "title": "Эндрик получил перелом и выбыл на несколько месяцев",
+      "url": "https://www.sport-express.ru/football/spain/news/endrik-poluchil-perelom-i-vybyl-na-neskolko-mesyacev-2491680/",
       "source": "Спорт-Экспресс",
-      "hours": 0.6
+      "hours": 12.7
     },
     {
-      "title": "«Торпедо» подало апелляцию на решение КДК РФС о проведении матчей без зрителей",
-      "url": "https://www.sport-express.ru/football/rus_d1/news/torpedo-podalo-apellyaciyu-na-reshenie-kdk-rfs-o-provedenii-matchey-bez-zriteley-2491635/",
+      "title": "«Реал» объявил о переходе 16-летнего Габриэла из «Манчестер Юнайтед»",
+      "url": "https://www.sport-express.ru/football/transfers/news/real-obyavil-o-perehode-16-letnego-gabriela-iz-manchester-yunayted-2491679/",
       "source": "Спорт-Экспресс",
-      "hours": 0.8
+      "hours": 12.8
     },
     {
-      "title": "В Бахрейне исключили вероятность проведения матча со сборной России",
-      "url": "https://www.sport-express.ru/football/rusteam/news/v-bahreyne-isklyuchili-veroyatnost-provedeniya-matcha-so-sbornoy-rossii-2491634/",
+      "title": "Паредес опередил Месси в голосовании за звание лучшего футболиста года в Америке",
+      "url": "https://www.sport-express.ru/football/foreign/news/leandro-paredes-operedil-lionelya-messi-v-golosovanii-za-zvanie-luchshego-futbolista-2026-goda-v-amerike-2491673/",
       "source": "Спорт-Экспресс",
-      "hours": 1.0
+      "hours": 13.6
     }
   ]
 }
