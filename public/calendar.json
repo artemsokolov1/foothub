@@ -59,6 +59,14 @@
     {
       "startTime": 1798902000,
       "kickoff": "18:00",
+      "home": "Брентфорд",
+      "away": "Crystal Palace",
+      "league": "АПЛ",
+      "game": "Футбол"
+    },
+    {
+      "startTime": 1798902000,
+      "kickoff": "18:00",
       "home": "Nottingham Forest",
       "away": "Фулхэм",
       "league": "АПЛ",
@@ -77,14 +85,6 @@
       "kickoff": "18:00",
       "home": "Ливерпуль",
       "away": "Coventry City",
-      "league": "АПЛ",
-      "game": "Футбол"
-    },
-    {
-      "startTime": 1798902000,
-      "kickoff": "18:00",
-      "home": "Брентфорд",
-      "away": "Crystal Palace",
       "league": "АПЛ",
       "game": "Футбол"
     },
@@ -139,22 +139,6 @@
     {
       "startTime": 1798920000,
       "kickoff": "23:00",
-      "home": "ES Troyes AC",
-      "away": "Stade Rennais FC 1901",
-      "league": "Лига 1",
-      "game": "Футбол"
-    },
-    {
-      "startTime": 1798920000,
-      "kickoff": "23:00",
-      "home": "AS Monaco",
-      "away": "OGC Nice",
-      "league": "Лига 1",
-      "game": "Футбол"
-    },
-    {
-      "startTime": 1798920000,
-      "kickoff": "23:00",
       "home": "RCD Espanyol de Barcelona",
       "away": "Барселона",
       "league": "Ла Лига",
@@ -165,6 +149,22 @@
       "kickoff": "23:00",
       "home": "Lorient",
       "away": "AJ Auxerre",
+      "league": "Лига 1",
+      "game": "Футбол"
+    },
+    {
+      "startTime": 1798920000,
+      "kickoff": "23:00",
+      "home": "ES Troyes AC",
+      "away": "Stade Rennais FC 1901",
+      "league": "Лига 1",
+      "game": "Футбол"
+    },
+    {
+      "startTime": 1798920000,
+      "kickoff": "23:00",
+      "home": "AS Monaco",
+      "away": "OGC Nice",
       "league": "Лига 1",
       "game": "Футбол"
     },
@@ -203,6 +203,14 @@
     {
       "startTime": 1798984800,
       "kickoff": "17:00",
+      "home": "Челси",
+      "away": "Ньюкасл",
+      "league": "АПЛ",
+      "game": "Футбол"
+    },
+    {
+      "startTime": 1798984800,
+      "kickoff": "17:00",
       "home": "Udinese Calcio",
       "away": "Аталанта",
       "league": "Серия А",
@@ -214,14 +222,6 @@
       "home": "Le Mans",
       "away": "Olympique Lyonnais",
       "league": "Лига 1",
-      "game": "Футбол"
-    },
-    {
-      "startTime": 1798984800,
-      "kickoff": "17:00",
-      "home": "Челси",
-      "away": "Ньюкасл",
-      "league": "АПЛ",
       "game": "Футбол"
     },
     {
