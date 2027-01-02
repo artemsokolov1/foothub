@@ -1,46 +1,6 @@
 {
   "football": [
     {
-      "startTime": 1798902900,
-      "kickoff": "18:15",
-      "home": "Levante UD",
-      "away": "Valencia CF",
-      "league": "Ла Лига",
-      "game": "Футбол"
-    },
-    {
-      "startTime": 1798905600,
-      "kickoff": "19:00",
-      "home": "Stade Brestois 29",
-      "away": "Olympique de Marseille",
-      "league": "Лига 1",
-      "game": "Футбол"
-    },
-    {
-      "startTime": 1798909200,
-      "kickoff": "20:00",
-      "home": "Рома",
-      "away": "Frosinone Calcio",
-      "league": "Серия А",
-      "game": "Футбол"
-    },
-    {
-      "startTime": 1798911000,
-      "kickoff": "20:30",
-      "home": "Real Sociedad de Fútbol",
-      "away": "CA Osasuna",
-      "league": "Ла Лига",
-      "game": "Футбол"
-    },
-    {
-      "startTime": 1798911000,
-      "kickoff": "20:30",
-      "home": "Борнмут",
-      "away": "Астон Вилла",
-      "league": "АПЛ",
-      "game": "Футбол"
-    },
-    {
       "startTime": 1798919100,
       "kickoff": "22:45",
       "home": "Монца",
@@ -131,17 +91,17 @@
     {
       "startTime": 1798984800,
       "kickoff": "17:00",
-      "home": "Udinese Calcio",
-      "away": "Аталанта",
-      "league": "Серия А",
+      "home": "Челси",
+      "away": "Ньюкасл",
+      "league": "АПЛ",
       "game": "Футбол"
     },
     {
       "startTime": 1798984800,
       "kickoff": "17:00",
-      "home": "Челси",
-      "away": "Ньюкасл",
-      "league": "АПЛ",
+      "home": "Udinese Calcio",
+      "away": "Аталанта",
+      "league": "Серия А",
       "game": "Футбол"
     },
     {
@@ -323,14 +283,6 @@
   ],
   "footballDate": "2027-01-02",
   "hockey": [
-    {
-      "startTime": 1798912800,
-      "kickoff": "21:00",
-      "home": "Флорида",
-      "away": "Монреаль",
-      "league": "НХЛ",
-      "game": "Хоккей"
-    },
     {
       "startTime": 1798921800,
       "kickoff": "23:30",
