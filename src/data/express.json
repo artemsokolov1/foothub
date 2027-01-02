@@ -245,6 +245,28 @@
         "format": "Bo1",
         "source": "Liquipedia",
         "slug": "dota-1798963200-RyVex Esports-Team Kinetix"
+      },
+      {
+        "home": "Angry Birds",
+        "away": "Empty Space",
+        "game": "Dota 2",
+        "kickoff": "17:00",
+        "startTime": 1798984800,
+        "league": "DreamLeague S31 EEU OQ1",
+        "format": "Bo3",
+        "source": "Liquipedia",
+        "slug": "dota-1798984800-Angry Birds-Empty Space"
+      },
+      {
+        "home": "Team Lynx",
+        "away": "tuskMASTER",
+        "game": "Dota 2",
+        "kickoff": "18:00",
+        "startTime": 1798988400,
+        "league": "DreamLeague S31 WEU OQ1",
+        "format": "Bo3",
+        "source": "Liquipedia",
+        "slug": "dota-1798988400-Team Lynx-tuskMASTER"
       }
     ]
   }
