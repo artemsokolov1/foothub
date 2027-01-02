@@ -3,34 +3,34 @@
   "source": "Спорт-Экспресс",
   "items": [
     {
+      "title": "В Сербии отреагировали на назначение Станковича в «Пизу»: «В Италии он чувствует себя лучше всего»",
+      "url": "https://www.sport-express.ru/football/italy/news/v-serbii-otreagirovali-na-naznachenie-stankovicha-v-pizu-v-italii-on-chuvstvuet-sebya-luchshe-vsego-2491981/",
+      "source": "Спорт-Экспресс",
+      "hours": 0.3
+    },
+    {
+      "title": "Бывший главный тренер «Спартака» Станкович возглавил «Пизу»",
+      "url": "https://www.sport-express.ru/football/italy/news/byvshiy-glavnyy-trener-spartaka-stankovich-vozglavil-pizu-2491975/",
+      "source": "Спорт-Экспресс",
+      "hours": 0.8
+    },
+    {
       "title": "«Ипсвич» объявил о назначении Бенитеса главным тренером",
       "url": "https://www.sport-express.ru/football/england/news/ipsvich-obyavil-o-naznachenii-benitesa-glavnym-trenerom-2491974/",
       "source": "Спорт-Экспресс",
-      "hours": 0.2
+      "hours": 1.0
     },
     {
       "title": "Дюков считает возможным проведение товарищеского матча со сборной из Европы в 2027 году",
       "url": "https://www.sport-express.ru/football/rusteam/news/dyukov-schitaet-vozmozhnym-provedenie-tovarischeskogo-matcha-so-sbornoy-iz-evropy-v-2027-godu-2491965/",
       "source": "Спорт-Экспресс",
-      "hours": 1.7
+      "hours": 2.6
     },
     {
       "title": "«Крылья Советов» подписали белорусского защитника Калинина",
       "url": "https://www.sport-express.ru/football/rfpl/news/krylya-sovetov-podpisali-belorusskogo-zaschitnika-kalinina-2491956/",
       "source": "Спорт-Экспресс",
-      "hours": 2.3
-    },
-    {
-      "title": "Супруга игрока сборной Эквадора Альсивара погибла при обстреле в Манте",
-      "url": "https://www.sport-express.ru/football/foreign/news/supruga-igroka-sbornoy-ekvadora-alsivara-pogibla-pri-obstrele-v-mante-2491943/",
-      "source": "Спорт-Экспресс",
       "hours": 3.2
-    },
-    {
-      "title": "Кройф победил в голосовании за самого популярного игрока в истории чемпионата Нидерландов",
-      "url": "https://www.sport-express.ru/football/gollandiya/news/yohan-kroyf-pobedil-v-golosovanii-za-samogo-populyarnogo-igroka-v-istorii-chempionata-niderlandov-1-yanvarya-2027-2491957/",
-      "source": "Спорт-Экспресс",
-      "hours": 3.3
     }
   ]
 }
