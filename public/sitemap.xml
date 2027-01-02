@@ -46,37 +46,32 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/02-12-2026-aston-villa-everton/</loc>
+    <loc>https://foothub.ru/football/02-01-2027-afc-bournemouth-aston-villa/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/02-12-2026-brentford-arsenal/</loc>
+    <loc>https://foothub.ru/football/02-01-2027-brentford-crystal-palace/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/02-12-2026-chelsea-crystal-palace/</loc>
+    <loc>https://foothub.ru/football/02-01-2027-levante-valencia/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/02-12-2026-hull-city-nottingham-forest/</loc>
+    <loc>https://foothub.ru/football/02-01-2027-monza-ac-milan/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/02-12-2026-liverpool-sunderland/</loc>
+    <loc>https://foothub.ru/football/02-01-2027-nottingham-forest-fulham/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://foothub.ru/football/02-12-2026-manchester-city-leeds-united/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://foothub.ru/football/02-12-2026-newcastle-united-manchester-united/</loc>
+    <loc>https://foothub.ru/football/02-01-2027-sunderland-hull-city/</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>

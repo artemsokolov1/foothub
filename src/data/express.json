@@ -1,7 +1,7 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "football": {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "kind": "football",
     "slug": "",
     "source": "api-football",
@@ -9,30 +9,189 @@
     "parlays": [],
     "matches": [
       {
-        "home": "Лидс",
-        "away": "Эвертон",
-        "kickoff": "23:00",
+        "home": "Арсенал",
+        "away": "Ипсвич Таун",
+        "kickoff": "18:00",
         "league": "Английская Премьер-лига",
         "game": "Футбол",
-        "slug": "01-01-2027-leeds-united-everton",
+        "slug": "02-01-2027-arsenal-ipswich-town",
         "line1x2": {
           "values": [
-            1.83,
-            3.5,
-            4.6
+            1.14,
+            8.5,
+            18.0
           ],
           "book": "DraftKings",
-          "checked": 1798806002
+          "checked": 1798870977
         },
-        "kickoffEpoch": 1798833600,
-        "page": "/football/01-01-2027-leeds-united-everton",
-        "pick": "Лидс победит",
+        "kickoffEpoch": 1798902000
+      },
+      {
+        "home": "Ливерпуль",
+        "away": "Ковентри Сити",
+        "kickoff": "18:00",
+        "league": "Английская Премьер-лига",
+        "game": "Футбол",
+        "slug": "02-01-2027-liverpool-coventry-city",
+        "line1x2": {
+          "values": [
+            1.22,
+            7.0,
+            11.0
+          ],
+          "book": "DraftKings",
+          "checked": 1798870977
+        },
+        "kickoffEpoch": 1798902000
+      },
+      {
+        "home": "Брентфорд",
+        "away": "Кристал Пэлас",
+        "kickoff": "18:00",
+        "league": "Английская Премьер-лига",
+        "game": "Футбол",
+        "slug": "02-01-2027-brentford-crystal-palace",
+        "line1x2": {
+          "values": [
+            1.53,
+            4.4,
+            6.0
+          ],
+          "book": "DraftKings",
+          "checked": 1798870977
+        },
+        "kickoffEpoch": 1798902000,
+        "page": "/football/02-01-2027-brentford-crystal-palace",
+        "pick": "тотал больше 2.5",
+        "odd": 1.65
+      },
+      {
+        "home": "Ноттингем Форест",
+        "away": "Фулхэм",
+        "kickoff": "18:00",
+        "league": "Английская Премьер-лига",
+        "game": "Футбол",
+        "slug": "02-01-2027-nottingham-forest-fulham",
+        "line1x2": {
+          "values": [
+            1.91,
+            3.45,
+            4.3
+          ],
+          "book": "DraftKings",
+          "checked": 1798870977
+        },
+        "kickoffEpoch": 1798902000,
+        "page": "/football/02-01-2027-nottingham-forest-fulham",
+        "pick": "тотал меньше 2.5",
+        "odd": 1.8
+      },
+      {
+        "home": "Сандерленд",
+        "away": "Халл Сити",
+        "kickoff": "18:00",
+        "league": "Английская Премьер-лига",
+        "game": "Футбол",
+        "slug": "02-01-2027-sunderland-hull-city",
+        "line1x2": {
+          "values": [
+            2.05,
+            3.1,
+            4.3
+          ],
+          "book": "DraftKings",
+          "checked": 1798870977
+        },
+        "kickoffEpoch": 1798902000,
+        "page": "/football/02-01-2027-sunderland-hull-city",
+        "pick": "Сандерленд победит",
+        "odd": 2.05
+      },
+      {
+        "home": "Леванте",
+        "away": "Валенсия",
+        "kickoff": "18:15",
+        "league": "Ла Лига",
+        "game": "Футбол",
+        "slug": "02-01-2027-levante-valencia",
+        "line1x2": {
+          "values": [
+            2.7,
+            3.2,
+            2.7
+          ],
+          "book": "DraftKings",
+          "checked": 1798870977
+        },
+        "kickoffEpoch": 1798902900,
+        "page": "/football/02-01-2027-levante-valencia",
+        "pick": "тотал меньше 2.5",
+        "odd": 1.74
+      },
+      {
+        "home": "Борнмут",
+        "away": "Астон Вилла",
+        "kickoff": "20:30",
+        "league": "Английская Премьер-лига",
+        "game": "Футбол",
+        "slug": "02-01-2027-afc-bournemouth-aston-villa",
+        "line1x2": {
+          "values": [
+            2.2,
+            3.65,
+            3.1
+          ],
+          "book": "DraftKings",
+          "checked": 1798870977
+        },
+        "kickoffEpoch": 1798911000,
+        "page": "/football/02-01-2027-afc-bournemouth-aston-villa",
+        "pick": "тотал больше 2.5",
+        "odd": 1.59
+      },
+      {
+        "home": "Монца",
+        "away": "Милан",
+        "kickoff": "22:45",
+        "league": "Серия А",
+        "game": "Футбол",
+        "slug": "02-01-2027-monza-ac-milan",
+        "line1x2": {
+          "values": [
+            3.95,
+            3.5,
+            1.83
+          ],
+          "book": "DraftKings",
+          "checked": 1798870977
+        },
+        "kickoffEpoch": 1798919100,
+        "page": "/football/02-01-2027-monza-ac-milan",
+        "pick": "Милан победит",
         "odd": 1.83
+      },
+      {
+        "home": "Эспаньол",
+        "away": "Барселона",
+        "kickoff": "23:00",
+        "league": "Ла Лига",
+        "game": "Футбол",
+        "slug": "02-01-2027-espanyol-barcelona",
+        "line1x2": {
+          "values": [
+            13.0,
+            8.0,
+            1.19
+          ],
+          "book": "DraftKings",
+          "checked": 1798870977
+        },
+        "kickoffEpoch": 1798920000
       }
     ]
   },
   "hockey": {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "kind": "hockey",
     "slug": "",
     "source": "api-football",
@@ -40,20 +199,20 @@
     "parlays": [],
     "matches": [
       {
-        "home": "Нэшвилл",
-        "away": "Флорида",
-        "kickoff": "22:00",
+        "home": "Флорида",
+        "away": "Монреаль",
+        "kickoff": "21:00",
         "league": "НХЛ",
         "game": "Хоккей",
-        "slug": "01-01-2027-neshvill-florida"
+        "slug": "02-01-2027-florida-monreal"
       },
       {
-        "home": "Чикаго",
-        "away": "Бостон",
-        "kickoff": "23:00",
+        "home": "Детройт",
+        "away": "Эдмонтон",
+        "kickoff": "23:30",
         "league": "НХЛ",
         "game": "Хоккей",
-        "slug": "01-01-2027-chikago-boston"
+        "slug": "02-01-2027-detroit-edmonton"
       }
     ]
   },

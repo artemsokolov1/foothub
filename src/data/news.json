@@ -1,36 +1,36 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "source": "Спорт-Экспресс",
   "items": [
     {
-      "title": "Романо: «ПСЖ» готовит новые контракты для Дембеле и Кварацхелии с повышением зарплаты",
-      "url": "https://www.sport-express.ru/football/france/news/romano-pszh-gotovit-novye-kontrakty-dlya-dembele-i-kvarachelii-s-povysheniem-zarplaty-2491780/",
+      "title": "Инфантино выразил соболезнования в связи со смертью бразильского форварда Салеса",
+      "url": "https://www.sport-express.ru/football/braziliya/news/infantino-vyrazil-soboleznovaniya-v-svyazi-so-smertyu-brazilskogo-forvarda-salesa-2491916/",
       "source": "Спорт-Экспресс",
-      "hours": 0.8
+      "hours": 0.3
     },
     {
-      "title": "«Зенит» поздравил Романа Вегу с 23-летием",
-      "url": "https://www.sport-express.ru/football/rfpl/news/zenit-pozdravil-romana-vegu-s-23-letiem-2491772/",
+      "title": "Расписание матчей и трансляций 15-го тура Лиги 1 сезона-2026/27",
+      "url": "https://www.sport-express.ru/football/france/news/raspisanie-matchey-i-translyaciy-15-go-tura-ligi-1-sezona-2026-27-2489478/",
       "source": "Спорт-Экспресс",
-      "hours": 1.2
+      "hours": 0.4
     },
     {
-      "title": "Экс-тренер «Реала» заявил, что Куртуа допустил всего три ошибки за пять лет",
-      "url": "https://www.sport-express.ru/football/spain/news/eks-trener-reala-zayavil-chto-kurtua-dopustil-vsego-tri-oshibki-za-pyat-let-2491752/",
+      "title": "Teamtalk: «Байер» отклонил новый запрос «МЮ» по защитнику Куансе",
+      "url": "https://www.sport-express.ru/football/transfers/news/teamtalk-bayer-otklonil-novyy-zapros-myu-po-zaschitniku-kuanse-2491895/",
       "source": "Спорт-Экспресс",
-      "hours": 1.4
+      "hours": 1.7
     },
     {
-      "title": "Синеоков назначен главным тренером «Нефтехимика»",
-      "url": "https://www.sport-express.ru/football/rus_d1/news/sineokov-naznachen-glavnym-trenerom-neftehimika-2491768/",
+      "title": "«Бенфика» вернула нападающего Ивановича из аренды в «Лансе»",
+      "url": "https://www.sport-express.ru/football/transfers/news/benfika-vernula-napadayuschego-ivanovicha-iz-arendy-v-lanse-2491893/",
       "source": "Спорт-Экспресс",
-      "hours": 2.1
+      "hours": 2.3
     },
     {
-      "title": "Спортивный директор «Факела» Пименов: «Сделаем все, чтобы 2027 год стал успешным для клуба»",
-      "url": "https://www.sport-express.ru/football/rfpl/news/sportivnyy-direktor-fakela-pimenov-sdelaem-vse-chtoby-2027-god-stal-uspeshnym-dlya-kluba-2491762/",
+      "title": "Мойес: «Эвертон» утратил ту стойкость, которая у него была. Нам забивали слишком легко»",
+      "url": "https://www.sport-express.ru/football/england/news/trener-devid-moyes-everton-utratil-tu-stoykost-kotoraya-u-nego-byla-nam-zabivali-slishkom-legko-2491892/",
       "source": "Спорт-Экспресс",
-      "hours": 2.9
+      "hours": 2.4
     }
   ]
 }
