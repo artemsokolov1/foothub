@@ -27,24 +27,24 @@
     {
       "startTime": 1798898400,
       "kickoff": "17:00",
-      "home": "Торино",
-      "away": "Venezia",
-      "league": "Серия А",
-      "game": "Футбол"
-    },
-    {
-      "startTime": 1798898400,
-      "kickoff": "17:00",
       "home": "Фиорентина",
       "away": "Лацио",
       "league": "Серия А",
       "game": "Футбол"
     },
     {
+      "startTime": 1798898400,
+      "kickoff": "17:00",
+      "home": "Торино",
+      "away": "Venezia",
+      "league": "Серия А",
+      "game": "Футбол"
+    },
+    {
       "startTime": 1798902000,
       "kickoff": "18:00",
-      "home": "Ливерпуль",
-      "away": "Coventry City",
+      "home": "Сандерленд",
+      "away": "Халл Сити",
       "league": "АПЛ",
       "game": "Футбол"
     },
@@ -75,8 +75,8 @@
     {
       "startTime": 1798902000,
       "kickoff": "18:00",
-      "home": "Сандерленд",
-      "away": "Халл Сити",
+      "home": "Ливерпуль",
+      "away": "Coventry City",
       "league": "АПЛ",
       "game": "Футбол"
     },
@@ -107,17 +107,17 @@
     {
       "startTime": 1798911000,
       "kickoff": "20:30",
-      "home": "Real Sociedad de Fútbol",
-      "away": "CA Osasuna",
-      "league": "Ла Лига",
+      "home": "Борнмут",
+      "away": "Астон Вилла",
+      "league": "АПЛ",
       "game": "Футбол"
     },
     {
       "startTime": 1798911000,
       "kickoff": "20:30",
-      "home": "Борнмут",
-      "away": "Астон Вилла",
-      "league": "АПЛ",
+      "home": "Real Sociedad de Fútbol",
+      "away": "CA Osasuna",
+      "league": "Ла Лига",
       "game": "Футбол"
     },
     {
@@ -126,6 +126,14 @@
       "home": "Монца",
       "away": "Милан",
       "league": "Серия А",
+      "game": "Футбол"
+    },
+    {
+      "startTime": 1798920000,
+      "kickoff": "23:00",
+      "home": "Toulouse",
+      "away": "Angers SCO",
+      "league": "Лига 1",
       "game": "Футбол"
     },
     {
@@ -161,14 +169,6 @@
       "game": "Футбол"
     },
     {
-      "startTime": 1798920000,
-      "kickoff": "23:00",
-      "home": "Toulouse",
-      "away": "Angers SCO",
-      "league": "Лига 1",
-      "game": "Футбол"
-    },
-    {
       "startTime": 1798921800,
       "kickoff": "23:30",
       "home": "Sporting Clube de Portugal",
@@ -195,8 +195,16 @@
     {
       "startTime": 1798984800,
       "kickoff": "17:00",
-      "home": "Como 1907",
-      "away": "Лечче",
+      "home": "Челси",
+      "away": "Ньюкасл",
+      "league": "АПЛ",
+      "game": "Футбол"
+    },
+    {
+      "startTime": 1798984800,
+      "kickoff": "17:00",
+      "home": "Udinese Calcio",
+      "away": "Аталанта",
       "league": "Серия А",
       "game": "Футбол"
     },
@@ -211,16 +219,8 @@
     {
       "startTime": 1798984800,
       "kickoff": "17:00",
-      "home": "Челси",
-      "away": "Ньюкасл",
-      "league": "АПЛ",
-      "game": "Футбол"
-    },
-    {
-      "startTime": 1798984800,
-      "kickoff": "17:00",
-      "home": "Udinese Calcio",
-      "away": "Аталанта",
+      "home": "Como 1907",
+      "away": "Лечче",
       "league": "Серия А",
       "game": "Футбол"
     },
@@ -275,16 +275,16 @@
     {
       "startTime": 1798997400,
       "kickoff": "20:30",
-      "home": "Real Racing Club de Santander",
-      "away": "Атлетик Бильбао",
+      "home": "Málaga CF",
+      "away": "Elche CF",
       "league": "Ла Лига",
       "game": "Футбол"
     },
     {
       "startTime": 1798997400,
       "kickoff": "20:30",
-      "home": "Málaga CF",
-      "away": "Elche CF",
+      "home": "Real Racing Club de Santander",
+      "away": "Атлетик Бильбао",
       "league": "Ла Лига",
       "game": "Футбол"
     },
@@ -339,17 +339,33 @@
     {
       "startTime": 1799170200,
       "kickoff": "20:30",
-      "home": "Дженоа",
-      "away": "Монца",
+      "home": "Venezia",
+      "away": "Рома",
       "league": "Серия А",
       "game": "Футбол"
     },
     {
       "startTime": 1799170200,
       "kickoff": "20:30",
-      "home": "Venezia",
-      "away": "Рома",
+      "home": "Дженоа",
+      "away": "Монца",
       "league": "Серия А",
+      "game": "Футбол"
+    },
+    {
+      "startTime": 1799177400,
+      "kickoff": "22:30",
+      "home": "Nottingham Forest",
+      "away": "Халл Сити",
+      "league": "АПЛ",
+      "game": "Футбол"
+    },
+    {
+      "startTime": 1799177400,
+      "kickoff": "22:30",
+      "home": "Арсенал",
+      "away": "Брентфорд",
+      "league": "АПЛ",
       "game": "Футбол"
     },
     {
@@ -365,22 +381,6 @@
       "kickoff": "22:30",
       "home": "Эвертон",
       "away": "Астон Вилла",
-      "league": "АПЛ",
-      "game": "Футбол"
-    },
-    {
-      "startTime": 1799177400,
-      "kickoff": "22:30",
-      "home": "Арсенал",
-      "away": "Брентфорд",
-      "league": "АПЛ",
-      "game": "Футбол"
-    },
-    {
-      "startTime": 1799177400,
-      "kickoff": "22:30",
-      "home": "Nottingham Forest",
-      "away": "Халл Сити",
       "league": "АПЛ",
       "game": "Футбол"
     },
@@ -403,14 +403,6 @@
   ],
   "footballDate": "2027-01-02",
   "hockey": [
-    {
-      "startTime": 1798844400,
-      "kickoff": "02:00",
-      "home": "Питтсбург",
-      "away": "Миннесота",
-      "league": "НХЛ",
-      "game": "Хоккей"
-    },
     {
       "startTime": 1798912800,
       "kickoff": "21:00",
