@@ -3,34 +3,34 @@
   "source": "Спорт-Экспресс",
   "items": [
     {
-      "title": "«Крылья Советов» подписали белорусского защитника Калинина",
-      "url": "https://www.sport-express.ru/football/rfpl/news/krylya-sovetov-podpisali-belorusskogo-zaschitnika-kalinina-2491956/",
+      "title": "«Ипсвич» объявил о назначении Бенитеса главным тренером",
+      "url": "https://www.sport-express.ru/football/england/news/ipsvich-obyavil-o-naznachenii-benitesa-glavnym-trenerom-2491974/",
       "source": "Спорт-Экспресс",
       "hours": 0.2
     },
     {
-      "title": "Кройф победил в голосовании за самого популярного игрока в истории чемпионата Нидерландов",
-      "url": "https://www.sport-express.ru/football/gollandiya/news/yohan-kroyf-pobedil-v-golosovanii-za-samogo-populyarnogo-igroka-v-istorii-chempionata-niderlandov-1-yanvarya-2027-2491957/",
+      "title": "Дюков считает возможным проведение товарищеского матча со сборной из Европы в 2027 году",
+      "url": "https://www.sport-express.ru/football/rusteam/news/dyukov-schitaet-vozmozhnym-provedenie-tovarischeskogo-matcha-so-sbornoy-iz-evropy-v-2027-godu-2491965/",
       "source": "Спорт-Экспресс",
-      "hours": 0.8
+      "hours": 1.7
+    },
+    {
+      "title": "«Крылья Советов» подписали белорусского защитника Калинина",
+      "url": "https://www.sport-express.ru/football/rfpl/news/krylya-sovetov-podpisali-belorusskogo-zaschitnika-kalinina-2491956/",
+      "source": "Спорт-Экспресс",
+      "hours": 2.3
     },
     {
       "title": "Супруга игрока сборной Эквадора Альсивара погибла при обстреле в Манте",
       "url": "https://www.sport-express.ru/football/foreign/news/supruga-igroka-sbornoy-ekvadora-alsivara-pogibla-pri-obstrele-v-mante-2491943/",
       "source": "Спорт-Экспресс",
-      "hours": 1.1
+      "hours": 3.2
     },
     {
-      "title": "Источник: ЦСКА и «Галатасарай» завершат переговоры по Кисляку в течение двух-трех дней",
-      "url": "https://www.sport-express.ru/football/rfpl/news/istochnik-cska-i-galatasaray-zavershat-peregovory-po-kislyaku-v-techenie-dvuh-treh-dney-2491941/",
+      "title": "Кройф победил в голосовании за самого популярного игрока в истории чемпионата Нидерландов",
+      "url": "https://www.sport-express.ru/football/gollandiya/news/yohan-kroyf-pobedil-v-golosovanii-za-samogo-populyarnogo-igroka-v-istorii-chempionata-niderlandov-1-yanvarya-2027-2491957/",
       "source": "Спорт-Экспресс",
-      "hours": 1.3
-    },
-    {
-      "title": "Легков заявил, что Глушаков готовится к «Гонке Легкова-2027»: «Катается на лыжах, насколько может»",
-      "url": "https://www.sport-express.ru/skiing/news/legkov-zayavil-chto-glushakov-gotovitsya-k-gonke-legkova-2027-kataetsya-na-lyzhah-naskolko-mozhet-2491940/",
-      "source": "Спорт-Экспресс",
-      "hours": 1.5
+      "hours": 3.3
     }
   ]
 }
