@@ -51,6 +51,14 @@
     {
       "startTime": 1798902000,
       "kickoff": "18:00",
+      "home": "Арсенал",
+      "away": "Ипсвич Таун",
+      "league": "АПЛ",
+      "game": "Футбол"
+    },
+    {
+      "startTime": 1798902000,
+      "kickoff": "18:00",
       "home": "Ливерпуль",
       "away": "Coventry City",
       "league": "АПЛ",
@@ -69,14 +77,6 @@
       "kickoff": "18:00",
       "home": "Nottingham Forest",
       "away": "Фулхэм",
-      "league": "АПЛ",
-      "game": "Футбол"
-    },
-    {
-      "startTime": 1798902000,
-      "kickoff": "18:00",
-      "home": "Арсенал",
-      "away": "Ипсвич Таун",
       "league": "АПЛ",
       "game": "Футбол"
     },
@@ -139,22 +139,6 @@
     {
       "startTime": 1798920000,
       "kickoff": "23:00",
-      "home": "ES Troyes AC",
-      "away": "Stade Rennais FC 1901",
-      "league": "Лига 1",
-      "game": "Футбол"
-    },
-    {
-      "startTime": 1798920000,
-      "kickoff": "23:00",
-      "home": "AS Monaco",
-      "away": "OGC Nice",
-      "league": "Лига 1",
-      "game": "Футбол"
-    },
-    {
-      "startTime": 1798920000,
-      "kickoff": "23:00",
       "home": "RCD Espanyol de Barcelona",
       "away": "Барселона",
       "league": "Ла Лига",
@@ -165,6 +149,22 @@
       "kickoff": "23:00",
       "home": "Lorient",
       "away": "AJ Auxerre",
+      "league": "Лига 1",
+      "game": "Футбол"
+    },
+    {
+      "startTime": 1798920000,
+      "kickoff": "23:00",
+      "home": "ES Troyes AC",
+      "away": "Stade Rennais FC 1901",
+      "league": "Лига 1",
+      "game": "Футбол"
+    },
+    {
+      "startTime": 1798920000,
+      "kickoff": "23:00",
+      "home": "AS Monaco",
+      "away": "OGC Nice",
       "league": "Лига 1",
       "game": "Футбол"
     },
@@ -291,17 +291,17 @@
     {
       "startTime": 1799005500,
       "kickoff": "22:45",
-      "home": "Racing Club de Lens",
-      "away": "Paris Saint-Germain",
-      "league": "Лига 1",
+      "home": "Болонья",
+      "away": "Ювентус",
+      "league": "Серия А",
       "game": "Футбол"
     },
     {
       "startTime": 1799005500,
       "kickoff": "22:45",
-      "home": "Болонья",
-      "away": "Ювентус",
-      "league": "Серия А",
+      "home": "Racing Club de Lens",
+      "away": "Paris Saint-Germain",
+      "league": "Лига 1",
       "game": "Футбол"
     },
     {
